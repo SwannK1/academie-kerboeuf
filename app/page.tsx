@@ -11,10 +11,10 @@ const TODAY_ACTIONS: { href: string; title: string; text: string; icon: IconName
   { href: "/enseigner/periode", title: "Voir ma progression", text: "Ce qui est prévu, commencé, travaillé.", icon: "check-circle" },
 ];
 
-const LEVEL_GROUPS: { title: string; levels: string[]; detail: string; href: string }[] = [
-  { title: "Maternelle", levels: ["ps", "ms", "gs"], detail: "PS · MS · GS", href: "/ressources?niveau=ms" },
-  { title: "Élémentaire", levels: ["cp", "ce1", "ce2", "cm1", "cm2"], detail: "CP · CE1 · CE2 · CM1 · CM2", href: "/ressources?niveau=ce1" },
-  { title: "Collège", levels: ["6e", "5e", "4e", "3e"], detail: "6e · 5e · 4e · 3e", href: "/ressources?niveau=6e" },
+const LEVEL_GROUPS: { title: string; levels: string[] }[] = [
+  { title: "Maternelle", levels: ["ps", "ms", "gs"] },
+  { title: "Élémentaire", levels: ["cp", "ce1", "ce2", "cm1", "cm2"] },
+  { title: "Collège", levels: ["6e", "5e", "4e", "3e"] },
 ];
 
 export default function Home() {
@@ -78,11 +78,24 @@ export default function Home() {
           <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {LEVEL_GROUPS.map((group) => (
               <li key={group.title}>
-                <Link href={group.href} className="flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5 transition hover:border-ink/25">
-                  <span className="font-serif text-xl font-semibold">{group.title}</span>
-                  <span className="mt-1 text-sm text-muted">{group.detail}</span>
-                  <span className="mt-4 text-sm font-medium text-gold">{count(group.levels)} PDF disponibles</span>
-                </Link>
+                <section aria-label={group.title} className="flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5">
+                  <h3 className="font-serif text-xl font-semibold">{group.title}</h3>
+                  <ul className="mt-3 flex flex-wrap gap-2">
+                    {group.levels.map((level) => {
+                      const label = level.endsWith("e") ? level : level.toUpperCase();
+                      return (
+                        <li key={level}>
+                          <Link href={{ pathname: "/ressources", query: { niveau: level } }} prefetch={false}
+                            aria-label={`Ressources pour le niveau ${label}`}
+                            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-line bg-panel px-3 text-sm font-semibold text-ink hover:underline focus-visible:outline-2 focus-visible:outline-offset-2">
+                            {label}
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                  <span className="mt-4 text-sm font-medium text-ink">{count(group.levels)} PDF pour ce cycle</span>
+                </section>
               </li>
             ))}
             {liaison ? (
