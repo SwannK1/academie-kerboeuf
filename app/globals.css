@@ -722,3 +722,13 @@ a {
   .group:hover .hover-reveal,
   .group:focus-within .hover-reveal { opacity: 1; }
 }
+
+/* Confort de navigation à l’écran */
+@media screen {
+header a[href="/"],header button[class*="size-10"],header button[class*="h-10"],header nav a,header a.h-10,main button.chip,footer a,main .btn,main a.text-muted.underline,main a.underline[class*="decoration-ink"],a[href="#main"],a[href="#contenu"]{min-width:44px;min-height:44px}
+header nav a.relative,footer a,main a.text-muted.underline,main a.underline[class*="decoration-ink"],a[href="#main"],a[href="#contenu"]{display:inline-flex;align-items:center}
+footer .grid.gap-3:has(>a){row-gap:2px}
+header a[href="/"]{justify-content:center}
+body>a.fixed:focus-visible{min-height:44px;display:inline-flex;align-items:center}
+header a:focus-visible,header button:focus-visible,footer a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+}
