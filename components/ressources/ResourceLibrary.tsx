@@ -63,7 +63,8 @@ export function ResourceLibrary() {
       if (value === null) next.delete(key);
       else next.set(key, value);
     }
-    setLimit(PAGE);
+    // Une prévisualisation ne change pas les résultats déjà affichés avec « Voir plus ».
+    if (Object.keys(patch).some((key) => key !== "voir")) setLimit(PAGE);
     router.replace(`/ressources?${next.toString()}`, { scroll: false });
   }
 
@@ -90,6 +91,7 @@ export function ResourceLibrary() {
     }
     return searchResources({ q, level, subject, type, collection });
   }, [notion, q, level, subject, type, collection]);
+  const levelName = level ? levelLabel(level) : inferred.level ? levelLabel(inferred.level) : "Tous niveaux";
   const objectsFirst = Boolean(profile?.level);
   const favoriteIds = new Set(activity?.favorites.filter((f) => f.kind === "ressource").map((f) => f.id));
   const recentIds = (activity?.recents ?? []).filter((r) => r.kind === "ressource").map((r) => r.id);
@@ -155,11 +157,11 @@ export function ResourceLibrary() {
         />
         <div className="flex flex-wrap items-center gap-2">
           <ActionMenu
-            label="Changer de niveau"
+            label={`Changer de niveau · ${levelName}`}
             align="left"
             triggerContent={
               <span className="chip chip-sm">
-                {level ? levelLabel(level) : inferred.level ? levelLabel(inferred.level) : "Tous niveaux"}
+                {levelName}
                 <Icon name="chevron-right" className="h-3.5 w-3.5 rotate-90" />
               </span>
             }
@@ -257,11 +259,11 @@ export function ResourceLibrary() {
         />
         <div className="flex flex-wrap items-center gap-2">
           <ActionMenu
-            label="Changer de niveau"
+            label={`Changer de niveau · ${levelName}`}
             align="left"
             triggerContent={
               <span className="chip chip-sm">
-                {level ? levelLabel(level) : inferred.level ? levelLabel(inferred.level) : "Tous niveaux"}
+                {levelName}
                 <Icon name="chevron-right" className="h-3.5 w-3.5 rotate-90" />
               </span>
             }
@@ -327,9 +329,9 @@ export function ResourceLibrary() {
         {q ? ` pour « ${q} »` : ""}
       </p>
 
-      <ul className="mt-3 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+      <ul className="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {shown.slice(0, limit).map((unit) => (
-          <li key={unit.id}>
+          <li key={unit.id} className="min-w-0">
             <ResourceCard unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} />
           </li>
         ))}
@@ -375,7 +377,7 @@ function ResourceCard({ unit, favorite, onOpen }: { unit: ResourceUnit; favorite
         draggable
         onDragStart={(event) => event.dataTransfer.setData(RESOURCE_DRAG, unit.id)}
         onClick={onOpen}
-        className="flex flex-1 flex-col text-left"
+        className="flex min-w-0 flex-1 flex-col text-left"
       >
         <span className="relative block aspect-[4/3] w-full overflow-hidden border-b border-line bg-white">
           {unit.preview ? (
@@ -393,10 +395,15 @@ function ResourceCard({ unit, favorite, onOpen }: { unit: ResourceUnit; favorite
             {levelLabel(unit.level)} · {subjectLabel(unit.subject)}
           </span>
           <span className="mt-1 line-clamp-2 font-medium leading-snug text-foreground">{unit.title}</span>
-          <span className="mt-auto pt-2 text-xs text-muted">{unit.files.map((f) => FILE_TYPE_LABELS[f.type]).join(" · ")}</span>
+          <span className="mt-auto pt-2 text-xs text-muted">
+            {unit.files.map((f) => FILE_TYPE_LABELS[f.type]).join(" · ")}
+            {unit.files.length === 1 && printFile && printFile.pages > 0
+              ? ` · ${printFile.pages} page${printFile.pages > 1 ? "s" : ""}`
+              : null}
+          </span>
         </span>
       </button>
-      <div className="flex items-center gap-1 border-t border-line px-2 py-1.5 transition hover-reveal">
+      <div className="resource-card-actions flex flex-wrap items-center justify-center gap-1 border-t border-line px-2 py-1.5 transition hover-reveal">
         <button type="button" onClick={onOpen} className="btn btn-quiet min-h-11 flex-1 px-2 text-[13px] md:min-h-9" aria-label={`Aperçu : ${unit.title}`}>
           <Icon name="image" className="h-4 w-4" /> Aperçu
         </button>
