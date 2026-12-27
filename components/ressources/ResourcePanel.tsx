@@ -308,7 +308,7 @@ export function ResourcePanel({
               <iframe key={file.href} src={`${file.href}#view=FitH&toolbar=0`} title={`Aperçu : ${unit.title} (${FILE_TYPE_LABELS[file.type]})`} className="h-[55vh] w-full sm:h-[62vh]" />
             </div>
             <p className="text-xs text-muted">
-              PDF A4 · {file.pages} page{file.pages > 1 ? "s" : ""}
+              PDF · {file.pages} page{file.pages > 1 ? "s" : ""}
               {unit.objective ? <span className="mt-1 block text-sm leading-6">{unit.objective}</span> : null}
             </p>
 
