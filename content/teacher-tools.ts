@@ -14,6 +14,7 @@ export const TEACHER_TOOLS: { group: string; items: { title: string; href: strin
   {
     group: "Au quotidien",
     items: [
+      { title:"Atelier de classe", href:"/atelier-outils", icon:"repeat", text:"Minuteur, fluence et calcul mental à imprimer." },
       { title: "APC", href: "/enseignants/apc", icon: "target", text: "Cycles et séances d'APC." },
       { title: "Rituels", href: "/enseignants/rituels", icon: "repeat", text: "Une bibliothèque de rituels." },
       { title: "Photocopies", href: "/enseignants/photocopies", icon: "printer", text: "La file des documents à reproduire." },

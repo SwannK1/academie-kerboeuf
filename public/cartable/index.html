@@ -1,0 +1,17 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Mon cartable · Académie Kerboeuf</title><link rel="manifest" href="/cartable/app.webmanifest">
+<style>body{background:#faf7ed;color:#153f35;font:1.05rem/1.6 system-ui;margin:6vh auto;padding:1rem;max-width:42rem}h1{font: bold 2.4rem Georgia}a{color:inherit}li{padding:1rem 0;border-bottom:1px solid #bbb;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}button{background:#153f35;color:white;border:0;border-radius:12px;padding:14px;font:inherit}ul{padding:0}</style>
+<main><a href="/pochette">Ma pochette en ligne</a><h1>Mon cartable hors connexion</h1>
+<p>Seuls les PDF enregistrés sur cet appareil sont ici. Pour actualiser une fiche, enregistrez-la de nouveau depuis la pochette.</p>
+<p role="status" id="state"></p><ul id="files"></ul>
+<details><summary>Installer le cartable</summary><p>Dans le menu de Chrome ou Edge, choisissez l’installation de l’application si elle est proposée. Dans Safari sur iPhone ou iPad, utilisez Partager puis Sur l’écran d’accueil. Vérifiez vos fichiers dans la fenêtre installée avant de partir.</p></details></main>
+<script>
+async function list(){
+ const c=await caches.open("ak-pdf-1"),keys=await c.keys();
+ document.querySelector("#files").replaceChildren();
+ document.querySelector("#state").textContent=keys.length+" PDF dans le cartable";
+ for(const k of keys){
+ const li=document.createElement("li"),a=document.createElement("a"),b=document.createElement("button"),r=await c.match(k);
+ a.textContent=decodeURIComponent(r.headers.get("x-label")||"PDF");a.href=URL.createObjectURL(await r.blob());a.download=a.textContent+".pdf";b.textContent="Retirer";b.onclick=async()=>{await c.delete(k);location.reload()};li.append(a,b);document.querySelector("#files").append(li);
+ }}
+navigator.serviceWorker.register("/cartable/sw.js").then(list).catch(()=>document.querySelector("#state").textContent="Stockage indisponible dans ce navigateur.");
+</script></html>

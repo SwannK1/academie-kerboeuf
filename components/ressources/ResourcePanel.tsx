@@ -1,5 +1,6 @@
 "use client";
 
+import { Pick } from "./Pocket";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { Icon } from "@/components/icons/Icon";
@@ -304,8 +305,10 @@ export function ResourcePanel({
                 </button>
               </span>
             </div>
+            <div className="flex flex-wrap items-center gap-3"><Pick href={file.href}/><a className="underline" download href={file.href}>Télécharger le PDF</a>
+              {unit.transcript && <Link className="underline" href={"/fiches/"+unit.id}>Aperçu, image et guide</Link>}</div>
             <div className="overflow-hidden rounded-xl border border-line bg-white">
-              <iframe key={file.href} src={`${file.href}#view=FitH&toolbar=0`} title={`Aperçu : ${unit.title} (${FILE_TYPE_LABELS[file.type]})`} className="h-[55vh] w-full sm:h-[62vh]" />
+              {unit.transcript ? <object type="image/jpeg" aria-label={unit.title} className="mx-auto w-full max-w-sm" data={file.href.replace(".pdf",".jpg")}/> : <iframe key={file.href} src={`${file.href}#view=FitH&toolbar=0`} title={`Aperçu : ${unit.title} (${FILE_TYPE_LABELS[file.type]})`} className="h-[55vh] w-full sm:h-[62vh]" />}
             </div>
             <p className="text-xs text-muted">
               PDF · {file.pages} page{file.pages > 1 ? "s" : ""}

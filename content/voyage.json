@@ -1,0 +1,197 @@
+[
+  {
+    "id": "voyage-marseille",
+    "level": "ce1",
+    "cycle": "Cycle 2",
+    "subject": "francais",
+    "domain": "Orthographe",
+    "title": "Le port de Marseille",
+    "objective": "Lire et écrire les mots de la dictée d’Esteban et Gaston.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/voyage/marseille.pdf",
+        "pages": 1
+      }
+    ],
+    "preview": "/voyage/marseille.jpg",
+    "collections": [
+      "voyage"
+    ],
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "transcript": [
+      [
+        "Lis les mots.",
+        "port   ·   bateau   ·   carte   ·   petit   ·   avec"
+      ],
+      [
+        "Observe les lettres.",
+        "Entoure les trois lettres du son [o] dans bateau."
+      ],
+      [
+        "Cache les mots. Écris la dictée.",
+        ""
+      ],
+      [
+        "Relis-toi.",
+        "Vérifie les majuscules, les espaces et les points."
+      ]
+    ],
+    "keywords": "Esteban Gaston fiche fiches A5 PNG PDF 15 minutes lecture dictée port bateau carte petit avec"
+  },
+  {
+    "id": "voyage-atlas",
+    "level": "ce1",
+    "cycle": "Cycle 2",
+    "subject": "francais",
+    "domain": "Orthographe",
+    "title": "Un chemin dans l’Atlas",
+    "objective": "Lire et écrire les mots de la dictée d’Esteban et Gaston.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/voyage/atlas.pdf",
+        "pages": 1
+      }
+    ],
+    "preview": "/voyage/atlas.jpg",
+    "collections": [
+      "voyage"
+    ],
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "transcript": [
+      [
+        "Lis les mots.",
+        "montagne   ·   chemin   ·   grand   ·   dans"
+      ],
+      [
+        "Observe les lettres.",
+        "Souligne gn dans montagne. Entoure in dans chemin."
+      ],
+      [
+        "Cache les mots. Écris la dictée.",
+        ""
+      ],
+      [
+        "Relis-toi.",
+        "Vérifie les majuscules, les espaces et les points."
+      ]
+    ],
+    "keywords": "Esteban Gaston fiche fiches A5 PNG PDF 15 minutes lecture dictée montagne chemin grand dans"
+  },
+  {
+    "id": "voyage-dakar",
+    "level": "ce1",
+    "cycle": "Cycle 2",
+    "subject": "francais",
+    "domain": "Orthographe",
+    "title": "La bibliothèque de Dakar",
+    "objective": "Lire et écrire les mots de la dictée d’Esteban et Gaston.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/voyage/dakar.pdf",
+        "pages": 1
+      }
+    ],
+    "preview": "/voyage/dakar.jpg",
+    "collections": [
+      "voyage"
+    ],
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "transcript": [
+      [
+        "Lis les mots.",
+        "ville   ·   livre   ·   porte   ·   bleu   ·   ici"
+      ],
+      [
+        "Observe les lettres.",
+        "Entoure eu dans bleu. Souligne les deux l de ville."
+      ],
+      [
+        "Cache les mots. Écris la dictée.",
+        ""
+      ],
+      [
+        "Relis-toi.",
+        "Vérifie les majuscules, les espaces et les points."
+      ]
+    ],
+    "keywords": "Esteban Gaston fiche fiches A5 PNG PDF 15 minutes lecture dictée ville livre porte bleu ici"
+  },
+  {
+    "id": "voyage-port-calcul",
+    "level": "ce1",
+    "cycle": "Cycle 2",
+    "subject": "maths",
+    "domain": "Calcul",
+    "title": "Les caisses du port",
+    "objective": "Poser des additions avec retenue et résoudre un problème.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/voyage/port-calcul.pdf",
+        "pages": 1
+      }
+    ],
+    "preview": "/voyage/port-calcul.jpg",
+    "collections": [
+      "voyage"
+    ],
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "transcript": [
+      [
+        "Pose les additions. Calcule.",
+        "28 + 17      36 + 25      49 + 34"
+      ],
+      [
+        "Résous le problème.",
+        "Esteban charge 28 caisses. Gaston en ajoute 17. Combien de caisses ont-ils chargées en tout ?"
+      ],
+      [
+        "Écris ta réponse.",
+        ""
+      ]
+    ],
+    "keywords": "Esteban Gaston fiche fiches A5 PNG PDF 15 minutes addition retenue"
+  },
+  {
+    "id": "cm2-millions",
+    "level": "cm2",
+    "cycle": "Cycle 3",
+    "subject": "maths",
+    "domain": "Numération",
+    "title": "Les classes des grands nombres",
+    "objective": "Grouper les chiffres par classes et écrire les grands nombres.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/voyage/millions.pdf",
+        "pages": 1
+      }
+    ],
+    "preview": "/voyage/millions.jpg",
+    "collections": [],
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "transcript": [
+      [
+        "Observe le modèle.",
+        "2 450 000 se lit deux millions quatre cent cinquante mille. Classes des millions, des milliers et des unités, dans cet ordre : 2 | 450 | 000."
+      ],
+      [
+        "Sépare les classes par un espace.",
+        "Pars de la droite. Forme des groupes de trois chiffres. Puis lis chaque nombre de gauche à droite. Nombres à recopier : 5704002 et 32006040."
+      ],
+      [
+        "Écris en chiffres.",
+        "Trois millions huit mille vingt."
+      ]
+    ],
+    "keywords": "Félix Hector millions fiche fiches A5 PNG PDF 15 minutes"
+  }
+]

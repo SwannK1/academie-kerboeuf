@@ -7,6 +7,8 @@
  * pour le travail éditorial mais ne sortent jamais d'ici.
  */
 
+import voyage from "@/content/voyage.json";
+import studio from "@/content/studio.json";
 import rawIndex from "@/content/resource-index.generated.json";
 import { RESOURCE_LEVELS, type ResourceLevel } from "@/lib/workspace/curriculum";
 
@@ -36,10 +38,13 @@ export type ResourceUnit = {
   preview: string | null;
   collections: string[];
   status: ResourceStatus;
+  transcript?: string[][];
+  keywords?: string;
+  collectionTitle?: string;
   validatedAt: string;
 };
 
-const ALL = rawIndex as ResourceUnit[];
+const ALL = [...voyage, ...studio, ...rawIndex] as ResourceUnit[];
 
 export const publishedResources: ResourceUnit[] = ALL.filter(
   (unit) => unit.status === "publiee" && unit.files.length > 0,
@@ -100,6 +105,8 @@ export type Collection = {
  * pour que leur intégration se limite à déposer les PDF et relancer l'index.
  */
 export const COLLECTIONS: Collection[] = [
+  {id:"voyage",title:"Le grand voyage d’Esteban et Gaston",description:"Trois dictées puis un défi de calcul au port.",match:unit=>unit.collections.includes("voyage")},
+  ...Array.from(new Map((studio as ResourceUnit[]).filter(u=>u.collectionTitle && u.collections.length).map(u=>[u.collections[0],u.collectionTitle!])).entries()).map(([id,title])=>({id,title,description:title,match:(unit:ResourceUnit)=>unit.collections.includes(id)})),
   {
     id: "liaison-cm2-6e",
     title: "Liaison CM2 → 6e",
@@ -189,7 +196,7 @@ const INDEXED: Indexed[] = publishedResources.map((unit) => ({
   unit,
   title: normalize(unit.title),
   haystack: normalize(
-    [unit.title, unit.domain, unit.objective, subjectLabel(unit.subject), unit.level].join(" "),
+    [unit.title, unit.domain, unit.objective, subjectLabel(unit.subject), unit.level, unit.keywords, unit.collectionTitle, "pdf"].join(" "),
   ),
 }));
 
@@ -208,7 +215,7 @@ export function searchResources(query: ResourceQuery): {
     if (!query.level && !inferred.level && LEVEL_ALIASES[word]) inferred.level = LEVEL_ALIASES[word];
     else if (!query.subject && !inferred.subject && SUBJECT_ALIASES[word]) inferred.subject = SUBJECT_ALIASES[word];
     else if (!query.type && !inferred.type && TYPE_ALIASES[word]) inferred.type = TYPE_ALIASES[word];
-    else if (word.length > 1 && !["le", "la", "les", "de", "des", "du", "un", "une", "en", "et"].includes(word)) words.push(word);
+    else if (word.length > 1 && !["le", "la", "les", "de", "des", "du", "un", "une", "en", "et", "avec", "fiche", "fiches"].includes(word)) words.push(word);
   }
   const level = query.level ?? inferred.level;
   const subject = query.subject ?? inferred.subject;
@@ -225,7 +232,7 @@ export function searchResources(query: ResourceQuery): {
     let score = 0;
     let matchedAll = true;
     for (const word of words) {
-      const stem = word.length > 4 ? word.slice(0, -1) : word; // pluriels simples
+      const stem = word.length > 4 && word.endsWith("s") ? word.slice(0, -1) : word; // pluriels simples
       if (item.title.includes(stem)) score += 3;
       else if (item.haystack.includes(stem)) score += 1;
       else {

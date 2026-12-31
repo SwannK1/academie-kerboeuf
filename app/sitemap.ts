@@ -1,3 +1,4 @@
+import voyage from "@/content/voyage.json";
 import type { MetadataRoute } from "next";
 import { cm2Subjects } from "@/content/cm2-subjects";
 import { cpSubjects } from "@/content/cp-subjects";
@@ -30,6 +31,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   ].map((path) => ({ url: getAbsoluteUrl(path), priority: 0.6 }));
 
   return [
+    ...["/voyage","/atelier-outils","/a-propos-academie", ...voyage.map(u=>"/fiches/"+u.id)].map(path=>({url:getAbsoluteUrl(path),priority:0.8})),
     { url: getAbsoluteUrl("/"), priority: 1.0 },
     { url: getAbsoluteUrl("/ressources"), priority: 0.95 },
     { url: getAbsoluteUrl("/enseigner"), priority: 0.9 },

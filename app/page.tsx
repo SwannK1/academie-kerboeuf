@@ -33,6 +33,15 @@ export default function Home() {
           Préparer sa classe. Piloter son école. Trouver les bonnes ressources.
         </h1>
 
+        <form action="/ressources" role="search" className="mt-6 flex max-w-2xl flex-wrap gap-2">
+          <input name="q" aria-label="Rechercher une ressource" className="min-w-0 flex-1 rounded-xl border border-line bg-panel-soft px-4 py-3" placeholder="Dictée CE1, conjugaison CM2…" />
+          <button className="btn btn-primary px-4">Chercher</button>
+        </form>
+        <div className="mt-4 flex flex-wrap gap-x-6 text-sm font-semibold text-jade">
+        <Link className="py-3 underline" href="/voyage">Le grand voyage · CE1</Link>
+        <Link className="py-3 underline" href="/atelier-outils">Outils de classe</Link>
+        <Link className="py-3 underline" href="/pochette">Ma pochette</Link>
+        <Link className="py-3 underline" href="/a-propos-academie">À propos</Link></div>
         <section aria-labelledby="aujourdhui" className="mt-10">
           <h2 id="aujourdhui" className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
             Pour enseigner aujourd&apos;hui

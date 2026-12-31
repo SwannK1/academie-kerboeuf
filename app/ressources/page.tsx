@@ -19,7 +19,11 @@ export default function RessourcesPage() {
       <div className="mx-auto max-w-7xl">
         <h1 className="font-serif text-3xl font-semibold text-foreground sm:text-4xl">Ressources</h1>
         <p className="mt-2 max-w-2xl text-muted">
-          {files} PDF prêts à imprimer.
+          {publishedResources.length} ressources · {files} PDF
+          </p><p className="flex flex-wrap gap-x-5 font-semibold text-jade">
+          <Link className="py-3 underline" href="/voyage">Le grand voyage</Link>
+          <Link className="py-3 underline" href="/pochette">Ma pochette</Link>
+          <Link className="py-3 underline" href="/atelier-outils">Outils de classe</Link>
         </p>
         <div className="mt-6">
           <Suspense fallback={<Skeleton className="h-14" />}>
