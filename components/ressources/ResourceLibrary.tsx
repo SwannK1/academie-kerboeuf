@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useRouter, useSearchParams } from "next/navigation";
+import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { defaultPrintFile, defaultProjectFile, printPdf } from "./print";
 import dynamic from "next/dynamic";
@@ -59,7 +59,7 @@ export function LibraryResults({params,notion,session}:{
  session?: {date:string;id:string;title:string}|null;
 }) {
 
-  const router = useRouter();
+  const typing = useRef(false);
   const profile = useProfile();
   const activity = useActivity();
   const [query, setQuery] = useState(params.get("q") ?? "");
@@ -86,8 +86,15 @@ export function LibraryResults({params,notion,session}:{
       ? profile.level
       : levelParam;
 
+  function resetFilters(search: string) {
+    typing.current = false;
+    setLimit(PAGE);
+    setQuery("");
+    window.history.replaceState(null, "", "/ressources?" + search);
+  }
+
   function setParam(patch: Record<string, string | null>) {
-    const next = new URLSearchParams(params.toString());
+    const next = new URLSearchParams(window.location.search);
     for (const [key, value] of Object.entries(patch)) {
       if (value === null) next.delete(key);
       else next.set(key, value);
@@ -99,9 +106,11 @@ export function LibraryResults({params,notion,session}:{
   }
 
   useEffect(() => {
-    if (query === q) return;
+    if (!typing.current || query === q) return;
     const handle = setTimeout(() => {
-      if (query !== q) setParam({ q: query || null, voir: null });
+      if (!typing.current) return;
+      typing.current = false;
+      setParam({ q: query || null, voir: null });
     }, 250);
     return () => clearTimeout(handle);
     // eslint-disable-next-line react-hooks/exhaustive-deps -- déclenché par la saisie uniquement
@@ -227,6 +236,7 @@ export function LibraryResults({params,notion,session}:{
         role="search"
         onSubmit={(event) => {
           event.preventDefault();
+          typing.current = false;
           setParam({ q: query || null });
           inputRef.current?.blur();
         }}
@@ -237,7 +247,7 @@ export function LibraryResults({params,notion,session}:{
           ref={inputRef}
           type="search" name="q"
           value={query}
-          onChange={(event) => setQuery(event.target.value)}
+          onChange={(event) => { typing.current = true; setQuery(event.target.value); }}
           aria-label="Que cherchez-vous ?"
           placeholder={objectsFirst ? "Rechercher une notion…" : "Que cherchez-vous ? « soustraction CE1 », « imparfait »…"}
           className={`w-full border border-line bg-panel-soft pl-12 pr-4 text-base placeholder:text-muted/70 focus:outline-2 focus:outline-gold ${objectsFirst ? "h-12 rounded-xl" : "h-14 rounded-2xl shadow-[0_12px_30px_-24px_rgba(43,36,32,0.5)]"}`}
@@ -251,6 +261,7 @@ export function LibraryResults({params,notion,session}:{
         role="search"
         onSubmit={(event) => {
           event.preventDefault();
+          typing.current = false;
           setParam({ q: query || null });
           inputRef.current?.blur();
         }}
@@ -261,7 +272,7 @@ export function LibraryResults({params,notion,session}:{
           ref={inputRef}
           type="search" name="q"
           value={query}
-          onChange={(event) => setQuery(event.target.value)}
+          onChange={(event) => { typing.current = true; setQuery(event.target.value); }}
           aria-label="Que cherchez-vous ?"
           placeholder={objectsFirst ? "Rechercher une notion…" : "Que cherchez-vous ? « soustraction CE1 », « imparfait »…"}
           className={`w-full border border-line bg-panel-soft pl-12 pr-4 text-base placeholder:text-muted/70 focus:outline-2 focus:outline-gold ${objectsFirst ? "h-12 rounded-xl" : "h-14 rounded-2xl shadow-[0_12px_30px_-24px_rgba(43,36,32,0.5)]"}`}
@@ -341,7 +352,7 @@ export function LibraryResults({params,notion,session}:{
             <option value="duo">Deux fiches sur A4</option><option value="guide">Avec guide séparé</option>
           </select>
         </label>
-        <button type="button" className="btn btn-quiet min-h-11" onClick={()=>{setQuery("");router.replace("/ressources?tous=1",{scroll:false})}}>Tout effacer</button>
+        <button type="button" className="btn btn-quiet min-h-11" onClick={()=>{resetFilters("tous=1")}}>Tout effacer</button>
       </div>
       {collection ? (
         <div className="mt-6 flex items-center gap-3 text-sm">
@@ -375,16 +386,16 @@ export function LibraryResults({params,notion,session}:{
           <p className="text-foreground">Pas encore de fiche ici.</p>
           <div className="mt-4 flex flex-wrap justify-center gap-2">
             {level ? (
-              <button type="button" className="btn btn-secondary" onClick={() => router.replace(`/ressources?niveau=${level}`)}>
+              <button type="button" className="btn btn-secondary" onClick={() => resetFilters(`niveau=${level}`)}>
                 Toutes les ressources {levelLabel(level)}
               </button>
             ) : null}
             {subject ? (
-              <button type="button" className="btn btn-secondary" onClick={() => router.replace(`/ressources?matiere=${subject}&tous=1`)}>
+              <button type="button" className="btn btn-secondary" onClick={() => resetFilters(`matiere=${subject}&tous=1`)}>
                 Toutes les ressources {subjectLabel(subject)}
               </button>
             ) : null}
-            <button type="button" className="btn btn-quiet" onClick={() => {setQuery("");router.replace("/ressources?tous=1")}}>
+            <button type="button" className="btn btn-quiet" onClick={() => {resetFilters("tous=1")}}>
               Effacer les filtres
             </button>
           </div>

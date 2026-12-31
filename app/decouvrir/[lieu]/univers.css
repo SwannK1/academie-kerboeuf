@@ -83,3 +83,6 @@
  .voy-medals a{padding:14px 7px}.voy-list button{min-height:46px}.voy-world article,.voy-mission{padding:15px}
 }
 @media print{body:has(.voy) :is(.ak-mast,footer,.voy>nav,.voy-between,.voy-privacy,.voy-choices){display:none!important}.voy{padding:0}.voy>header{background:white;color:black;padding:5px}.voy>header small{color:black}.voy>header img,.voy>header:before{display:none}.voy-medals{grid-template-columns:repeat(4,1fr)}.voy article,.voy-medals{break-inside:avoid}.voy-books{grid-template-columns:1fr 1fr}}
+.voy>header>img[src$="/esteban.webp"],.voy-world article img[src$="/esteban.webp"],.voy-mission img[src$="/esteban.webp"]{object-position:center 20%}
+@media(max-width:720px){.voy-school{aspect-ratio:.77}.voy-door img{width:63%}.door0,.door2{top:18%}.door3,.door4{top:82%}}
+@media(max-width:360px){.voy-school{aspect-ratio:.72}.voy-door strong{font-size:.84rem;padding:10px 5px}}
