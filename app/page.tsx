@@ -1,6 +1,7 @@
+import {Frontispiece} from "@/components/academy/Univers";
 import Link from "next/link";
 import { Icon, type IconName } from "@/components/icons/Icon";
-import { Onboarding } from "@/components/workspace/Onboarding";
+import { StartWhenVisible } from "@/components/workspace/StartWhenVisible";
 import { HomeSwitch } from "@/components/workspace/HomeSwitch";
 import { getVisibleCollections, publishedResources } from "@/lib/resources/library";
 
@@ -23,27 +24,12 @@ export default function Home() {
   const liaison = getVisibleCollections().find((c) => c.id === "liaison-cm2-6e");
 
   return (
-    <main id="contenu-principal" className="px-4 pb-20 pt-24 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-6xl">
+    <main id="contenu-principal" className="ak-home px-4 pb-20 pt-24 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-7xl">
         <HomeSwitch
           landing={
             <>
-        <p className="text-sm font-semibold uppercase tracking-[0.22em] text-gold">Académie Kerboeuf</p>
-        <h1 className="mt-3 max-w-3xl font-serif text-[2.1rem] font-semibold leading-[1.12] text-foreground sm:text-5xl">
-          Préparer sa classe. Piloter son école. Trouver les bonnes ressources.
-        </h1>
-
-        <form action="/ressources" role="search" className="mt-6 flex max-w-2xl flex-wrap gap-2">
-          <input name="q" aria-label="Rechercher une ressource" className="min-w-0 flex-1 rounded-xl border border-line bg-panel-soft px-4 py-3" placeholder="Dictée CE1, conjugaison CM2…" />
-          <button className="btn btn-primary px-4">Chercher</button>
-        </form>
-        <div className="mt-4 flex flex-wrap gap-x-6 text-sm font-semibold text-jade">
-        <Link prefetch={false} className="py-3 underline" href="/voyage">Le grand voyage · CE1</Link>
-        <Link prefetch={false} className="py-3 underline" href="/ressources?collection=ce1-esteban-et-gaston-la-carte-oubliee">La carte oubliée · CE1</Link>
-        <Link prefetch={false} className="py-3 underline" href="/ressources?collection=felix-hector">Félix et Hector · CM2</Link>
-        <Link prefetch={false} className="py-3 underline" href="/atelier-outils">Outils de classe</Link>
-        <Link prefetch={false} className="py-3 underline" href="/pochette">Ma pochette</Link>
-        <Link prefetch={false} className="py-3 underline" href="/a-propos-academie">À propos</Link></div>
+        <Frontispiece count={publishedResources.length}/>
         <section aria-labelledby="aujourdhui" className="mt-10">
           <h2 id="aujourdhui" className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
             Pour enseigner aujourd&apos;hui
@@ -67,7 +53,7 @@ export default function Home() {
         </section>
 
         <div className="mt-10">
-          <Onboarding />
+          <StartWhenVisible />
         </div>
 
         <section aria-labelledby="diriger" className="mt-10 rounded-2xl border border-line p-5 sm:p-6">
@@ -89,7 +75,7 @@ export default function Home() {
           <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {LEVEL_GROUPS.map((group) => (
               <li key={group.title}>
-                <section aria-label={group.title} className="flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5">
+                <section aria-label={group.title} className="ak-level flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5">
                   <h3 className="font-serif text-xl font-semibold">{group.title}</h3>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {group.levels.filter(l=>publishedResources.some(u=>u.level===l)).map((level) => {

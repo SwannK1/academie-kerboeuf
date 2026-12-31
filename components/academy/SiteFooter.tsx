@@ -47,13 +47,13 @@ export function SiteFooter() {
             </h2>
             <div className="mt-4 grid gap-3">
               {section.links.map((link) => (
-                <Link prefetch={false}
+                <a
                   key={link.href}
                   href={link.href}
                   className="rounded-sm text-sm font-medium text-muted transition hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
                 >
                   {link.label}
-                </Link>
+                </a>
               ))}
             </div>
           </nav>

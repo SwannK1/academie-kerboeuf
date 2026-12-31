@@ -1,3 +1,4 @@
+import {Chapter} from "@/components/academy/Univers";
 import Link from "next/link";
 import { buildPageMetadata } from "@/content/seo";
 import { Timer, Fluence, Calcul } from "./Atelier";
@@ -13,7 +14,7 @@ export default function AtelierPage() {
     <main id="contenu-principal" className="mx-auto max-w-5xl px-4 pb-20 pt-24 sm:px-8">
       <div className="mb-7 print:hidden">
         <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-gold underline" href="/enseigner/outils">← Outils enseignants</Link>
-        <h1 className="font-serif text-4xl font-semibold sm:text-5xl">Atelier de classe</h1>
+        <Chapter art="explorer" label="Le bureau des expériences"><h1 className="font-serif text-4xl font-semibold sm:text-5xl">Atelier de classe</h1></Chapter>
         <nav aria-label="Dans l’atelier" className="mt-4 flex flex-wrap gap-2">
           <a className="btn btn-secondary" href="#minuteur">Minuteur</a>
           <a className="btn btn-secondary" href="#fluence">Fluence</a>

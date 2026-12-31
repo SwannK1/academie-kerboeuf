@@ -738,3 +738,85 @@ header a:focus-visible,header button:focus-visible,footer a:focus-visible{outlin
   body > footer { content-visibility: auto; contain-intrinsic-block-size: auto 340px; }
   .library-card:nth-child(n+5) { content-visibility: auto; contain-intrinsic-block-size: auto 390px; }
 }
+
+/* Académie — couverture et chapitres illustrés */
+:root{--ak-pine:#133e36;--ak-honey:#ffda8c;--ak-paper:#fffcf4}
+.ak-mast{background:#fffcf6;border-color:#e4d7bf;box-shadow:0 2px 12px #50301908}
+.ak-mast nav>a:first-child{color:var(--ak-pine)}
+.ak-mast nav>a:first-child>span:first-child{background:var(--ak-pine);color:var(--ak-honey);border-radius:50% 50% 45% 45%;box-shadow:inset 0 0 0 3px var(--ak-pine),inset 0 0 0 4px #f7d58b7d}
+.ak-mast nav>a:first-child>span:nth-child(2){gap:4px}
+.ak-home{padding-top:5.25rem}
+.ak-cover,.ak-chapter,.ak-route{isolation:isolate;position:relative;overflow:hidden;background:var(--ak-pine);color:#fffaf0;border-radius:26px;box-shadow:0 12px 30px -18px #412d19a3}
+.ak-cover picture,.ak-chapter>img{position:absolute;inset:0 0 0 auto;width:70%;height:100%;z-index:-2}
+.ak-cover picture img,.ak-chapter>img,.ak-photo img{width:100%;height:100%;object-fit:cover}
+.ak-cover picture img{object-position:52% 47%}
+.ak-cover:before,.ak-chapter:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#103932 0%,#133e36 30%,#133e36ee 35%,#133e36a1 40%,#133e3600 53%)}
+.ak-cover:after,.ak-chapter:after,.ak-route:after{content:"";position:absolute;inset:9px;pointer-events:none;border-radius:19px;border:1px solid #ffdfa164}
+.ak-caption{width:43%;padding:clamp(38px,3.8vw,56px) 0 32px 4.5%}
+.ak-label{font-size:.72rem;display:flex;align-items:center;gap:10px;font-weight:650;letter-spacing:.13em;text-transform:uppercase;color:var(--ak-honey)}
+.ak-caption h1{font-size:clamp(3.1rem,5.5vw,5rem);line-height:.98;font-weight:550;letter-spacing:-.05em;margin:19px 0}
+.ak-caption h1 em{color:var(--ak-honey);font-weight:500;letter-spacing:-.035em}
+.ak-intro{max-width:22em;font-size:clamp(1rem,1.3vw,1.16rem);line-height:1.55;text-wrap:pretty;color:#fff9e9}
+.ak-caption form{display:flex;align-items:center;gap:10px;border-radius:15px;background:var(--ak-paper);margin-top:24px;padding:6px 6px 6px 16px;color:var(--ak-pine);max-width:420px;box-shadow:0 4px 12px #0001}
+.ak-caption input{width:100%;min-width:0;font:inherit;outline:0}
+.ak-caption input::placeholder{color:#5d645e}
+.ak-caption form:focus-within{outline:3px solid var(--ak-honey);outline-offset:3px}
+.ak-caption button{background:#f9c96e;display:grid;place-items:center;min-width:44px;height:44px;border-radius:11px;cursor:pointer}
+.ak-caption button:hover{background:#ffda89}
+.ak-shelf{display:inline-flex;gap:12px;align-items:center;font-size:.94rem;color:#fff4d8;font-weight:600;min-height:44px;margin-top:5px}
+.ak-shelf span{color:var(--ak-honey);font-size:1.25rem}
+.ak-shelf:hover,.ak-heading a:hover{text-decoration:underline}
+.ak-shelf:focus-visible,.ak-chapter a:focus-visible{outline-color:var(--ak-honey)}
+.ak-heading{display:flex;gap:20px;align-items:center;margin:32px 0 18px;color:var(--ak-pine)}
+.ak-heading h2{font-size:clamp(1.6rem,2.4vw,2.1rem);font-weight:600;line-height:1.15;letter-spacing:-.025em}
+.ak-heading i{flex:1;background:#dccba8;height:1px;position:relative}
+.ak-heading i:after{content:"✦";position:absolute;color:#a37435;background:#fcf9f1;left:50%;top:50%;transform:translate(-50%,-50%);padding:0 8px}
+.ak-heading a{font-size:.94rem;font-weight:650;white-space:nowrap;display:inline-flex;align-items:center;gap:9px;min-height:44px}
+.ak-tales ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.ak-tales li>a{display:block;height:100%;overflow:hidden;border:1px solid #e5d6bb;background:var(--ak-paper);border-radius:18px;box-shadow:0 5px 15px #5231120b}
+.ak-photo{display:block;position:relative;aspect-ratio:1.86;overflow:hidden}
+.ak-photo img{object-position:50% 38%;transition:transform .35s ease}
+.ak-photo span{position:absolute;top:0;left:16px;background:#153e36;color:var(--ak-honey);font:600 1rem var(--font-serif);padding:8px 8px 16px;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%)}
+.ak-card-text{display:grid;gap:5px;padding:16px 18px 20px}
+.ak-card-text strong{font:650 clamp(1.1rem,1.6vw,1.4rem)/1.17 var(--font-serif);letter-spacing:-.025em;color:var(--ak-pine)}
+.ak-card-text small{font-size:.9rem;color:var(--muted)}
+.ak-tales a:hover .ak-card-text strong{text-decoration:underline;text-underline-offset:4px}
+@media (prefers-reduced-motion:no-preference) and (hover:hover){.ak-tales a:hover img{transform:scale(1.045)}}
+.ak-level{overflow:hidden}
+.ak-level:before{content:"";display:block;margin:-20px -20px 16px;aspect-ratio:2.55;background:center 40%/cover}
+#niveaux>ul>li:nth-child(1) .ak-level:before{background-image:url(/univers/formes.webp)}
+#niveaux>ul>li:nth-child(2) .ak-level:before{background-image:url(/univers/arts.webp)}
+#niveaux>ul>li:nth-child(3) .ak-level:before{background-image:url(/univers/college.webp)}
+.ak-chapter{min-height:164px;display:flex;align-items:center;margin:12px 0 20px}
+.ak-chapter>img{width:50%;object-position:center 42%}
+.ak-chapter:before{background:linear-gradient(90deg,var(--ak-pine) 50%,transparent 73%)}
+.ak-chapter>div{padding:28px 4%;width:63%}
+.ak-chapter .ak-label{margin-bottom:6px}
+.ak-chapter h1{color:var(--ak-paper);line-height:1.08;letter-spacing:-.03em}
+.ak-chapter .text-muted{color:#fff3d4}
+.ak-leaf{background:var(--ak-paper);padding:clamp(16px,2.5vw,32px);border:1px solid #e2d4b8;border-radius:24px;box-shadow:0 14px 40px -28px #58391f88}
+.ak-leaf h1{color:var(--ak-pine);font-weight:600}
+.ak-keeper{display:flex;gap:15px;align-items:center;color:#79541c;font:italic 600 1.18rem var(--font-serif)}
+.ak-keeper img{width:76px;height:76px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #fff,0 0 0 4px #b58b50}
+.ak-route img{border:1px solid #eace93a1}
+.ak-stops a:hover{background:#fff8e6}
+@media(max-width:980px){
+ .ak-caption{width:49%}.ak-cover picture{width:60%}.ak-cover:before{background:linear-gradient(90deg,#133e36 40%,#133e36cc 45%,transparent 60%)}.ak-label{font-size:.66rem}.ak-tales ul{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+ .ak-home{padding-top:76px}.ak-cover picture{width:100%;height:auto;inset:0 0 auto;aspect-ratio:2;position:relative;display:block}
+ .ak-cover:before{display:none}.ak-cover picture:after{content:"";position:absolute;inset:65% 0 0;background:linear-gradient(transparent,var(--ak-pine))}
+ .ak-caption{width:100%;padding:0 23px 15px;margin-top:-3%;position:relative}
+ .ak-caption h1{font-size:clamp(2.2rem,7.6vw,3rem);line-height:1.05;margin:10px 0}
+ .ak-caption h1 br{display:none}.ak-caption h1 em:before{content:" "}
+ .ak-intro{font-size:.96rem;max-width:34em}.ak-caption form{margin-top:15px;max-width:none;gap:6px;padding-left:9px}
+ .ak-caption input{font-size:1rem}.ak-caption .ak-label{letter-spacing:.075em}
+ .ak-shelf{font-size:.86rem}.ak-heading{gap:10px;margin:20px 0 12px;justify-content:space-between}.ak-heading h2{font-size:1.45rem}.ak-heading i{display:none}.ak-heading a{font-size:.82rem}
+ .ak-tales ul{gap:11px}.ak-card-text{padding:11px}.ak-card-text small{font-size:.8rem}
+ .ak-photo{aspect-ratio:1.35}.ak-photo span{font-size:.83rem;padding:5px 6px 12px;left:10px}
+ .ak-chapter{min-height:138px}.ak-chapter>div{padding:22px;width:70%}.ak-chapter>img{width:44%}.ak-chapter:before{background:linear-gradient(90deg,var(--ak-pine) 56%,transparent 81%)}
+ .ak-chapter h1{font-size:clamp(1.55rem,5.6vw,2rem);overflow-wrap:anywhere}.ak-chapter .ak-label{font-size:.57rem;letter-spacing:.08em}
+ .ak-chapter .text-muted{font-size:.84rem}
+}
+@media (max-width:410px){.ak-caption h1 br{display:block}.ak-caption h1 em:before{content:""}.ak-caption h1{font-size:2.55rem}.ak-caption .ak-label{font-size:.55rem}.ak-caption input::placeholder{font-size:.8rem}}
+@media print{.ak-cover,.ak-chapter,.ak-route,.ak-leaf{color:#111;background:white;box-shadow:none}.ak-chapter>img,.ak-cover picture,.ak-cover:before,.ak-chapter:before{display:none}.ak-chapter h1,.ak-chapter .text-muted,.ak-caption *{color:#111}}

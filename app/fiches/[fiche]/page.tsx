@@ -18,7 +18,8 @@ export default async function Page(props:Props){
  return <main className="mx-auto max-w-5xl px-5 pt-28 pb-24" id="contenu-principal">
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"LearningResource",name:u.title,description:u.objective,inLanguage:"fr",educationalLevel:u.level.toUpperCase(),url:getAbsoluteUrl("/fiches/"+u.id)})}}/>
  <Link prefetch={false} href={back} className="underline">{ce?"Le grand voyage":u.collectionTitle??"Ressources "+u.level.toUpperCase()}</Link>
- <div className="mt-5 grid gap-7 md:grid-cols-2"><section className="space-y-5">
+ <div className="ak-leaf mt-5 grid gap-7 md:grid-cols-2"><section className="space-y-5">
+ <div className="ak-keeper print:hidden"><Image unoptimized src={"/univers/"+(ce?"esteban":u.level==="cm2"?"amis":u.subject==="maths"?"formes":u.subject==="arts"?"arts":"zoe")+".webp"} width={110} height={110} alt=""/><span>{ce?"Carnet de voyage":u.collectionTitle??"Les fiches de l’Académie"}</span></div>
  <p className="font-semibold text-jade">{u.level.toUpperCase()} conseillé · {subjectLabel(u.subject)} · {u.domain}{u.transcript?" · Environ 15 min":""}</p>
  {u.files[0].type==="fiche"&&u.keywords?.includes("Progression")&&<strong>Pour l’enseignant</strong>}
  <h1 className="font-serif text-4xl">{u.title}</h1><p>{u.objective}</p>

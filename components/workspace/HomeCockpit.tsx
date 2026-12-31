@@ -1,11 +1,12 @@
 "use client";
+import {Chapter} from "@/components/academy/Univers";
 
 import Link from "next/link";
 
 import { Icon, type IconName } from "@/components/icons/Icon";
 import { CheckRow } from "@/components/workspace/ui";
 import { MILESTONES_2026_2027 } from "@/content/direction/catalog";
-import { levelLabel } from "@/lib/workspace/curriculum";
+import { levelLabel } from "@/lib/workspace/levels";
 import { toggleMilestone, updateTask, useDirection } from "@/lib/workspace/direction";
 import { isDirector, isTeacher, useProfile } from "@/lib/workspace/profile";
 import { useActivity } from "@/lib/workspace/activity";
@@ -61,12 +62,12 @@ export function Cockpit() {
 
   return (
     <div className="grid gap-8">
-      <header>
+      <header><Chapter art="classe-mobile" label="Mon Académie">
         <h1 className="font-serif text-3xl font-semibold sm:text-4xl">{hour >= 18 ? "Bonsoir" : "Bonjour"}</h1>
         <p className="mt-1 text-muted">
           {profile.level ? `${levelLabel(profile.level)} · ` : ""}Période {period.id}
         </p>
-      </header>
+      </Chapter></header>
 
       {isTeacher(profile) ? (
         <section aria-labelledby="journee" className="rounded-2xl border border-line bg-panel-soft p-5 sm:p-6">

@@ -40,7 +40,7 @@ export function SiteHeader() {
   const workspaceActive = isGlobalNavItemActive(pathname, { href: "/mon-espace" });
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-background print:hidden">
+    <header className="ak-mast fixed inset-x-0 top-0 z-50 border-b border-line bg-background print:hidden">
       <nav
         className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8"
         aria-label="Navigation principale"
@@ -51,9 +51,9 @@ export function SiteHeader() {
           onClick={() => setIsOpen(false)}
         >
           <span className="grid size-9 shrink-0 place-items-center rounded-md border border-gold/40 bg-gold/10 text-[13px] font-black text-gold">
-            AK
+            <Icon name="book-open" className="size-5"/>
           </span>
-          <span className="hidden flex-col leading-none sm:flex">
+          <span className="flex flex-col leading-none">
             <span className="text-sm font-semibold tracking-[0.16em] text-foreground">ACADÉMIE</span>
             <span className="text-xs font-medium tracking-[0.22em] text-gold">KERBOEUF</span>
           </span>
