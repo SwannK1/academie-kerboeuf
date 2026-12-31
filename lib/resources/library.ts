@@ -61,40 +61,20 @@ export function getResource(id: string): ResourceUnit | undefined {
   return byId.get(id);
 }
 
-export const RESOURCE_SUBJECTS: { id: string; label: string }[] = [
-  { id: "francais", label: "Français" },
-  { id: "maths", label: "Maths" },
-  { id: "langage", label: "Langage" },
-  { id: "sciences", label: "Sciences" },
-  { id: "hg-emc", label: "Histoire-géo · EMC" },
-  { id: "langues", label: "Anglais" },
-  { id: "arts", label: "Arts" },
-  { id: "eps", label: "EPS" },
-];
+import {subjectLabel, FILE_TYPE_LABELS, RESOURCE_SUBJECTS, TYPE_FILTERS} from "./labels";
+export {subjectLabel, FILE_TYPE_LABELS, RESOURCE_SUBJECTS, TYPE_FILTERS};
 
-export function subjectLabel(id: string): string {
-  return RESOURCE_SUBJECTS.find((s) => s.id === id)?.label ?? id;
+export const PAGE_SIZE = 8;
+export function initialCatalogue(){
+ return {
+   pageSize: PAGE_SIZE,
+   first: publishedResources.slice(0,PAGE_SIZE),
+   count: publishedResources.length,
+   levels: RESOURCE_LEVELS.filter(l=>publishedResources.some(u=>u.level===l.id)),
+   subjects: RESOURCE_SUBJECTS.filter(s=>publishedResources.some(u=>u.subject===s.id)),
+   collections: getVisibleCollections().map(({id,title,count})=>({id,title,count})),
+ };
 }
-
-export const FILE_TYPE_LABELS: Record<ResourceFileType, string> = {
-  lecon: "Leçon",
-  exercices: "Exercices",
-  evaluation: "Évaluation",
-  atelier: "Fiche atelier",
-  grille: "Grille d'observation",
-  parent: "Fiche parent",
-  texte: "Texte à lire",
-  fiche: "Fiche",
-};
-
-/** Filtres de type proposés en chips, dans l'ordre d'usage. */
-export const TYPE_FILTERS: { id: ResourceFileType; label: string }[] = [
-  { id: "lecon", label: "Leçon" },
-  { id: "exercices", label: "Exercices" },
-  { id: "evaluation", label: "Évaluation" },
-  { id: "texte", label: "Texte à lire" },
-  { id: "atelier", label: "Atelier" },
-];
 
 export type Collection = {
   id: string;

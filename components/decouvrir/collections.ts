@@ -1,5 +1,6 @@
 export type Collection = { level:string; title:string; pages:[string,string,string][] };
-export const collections: Record<string,Collection> = {"laponie":{"level":"ce1","title":"Gaston et Esteban en Laponie","pages":[["f9a6099c76df3b12","Mon cahier de vacances","a"],
+export const collections: Record<string,Collection> = {"himalaya":{"level":"ce1","title":"L’Himalaya · Deux fiches par feuille","pages":[["133c6d3f5c15e6e2","Le message du voyageur · Repérer les phrases","f"],["2e2694cad69227ec","Le message du voyageur · Construire une phrase","f"],["cad107839089a7ee","Des mots à la phrase · Le refuge","f"],["6389aafd5576af61","Le sac des explorateurs · Les noms","f"],["9a1f8c084d4db441","Le sac des explorateurs · Les déterminants","f"],["973bb6c6e6fd54bd","Les nombres jusqu’à 1 000 · Composer et décomposer","m"],["538d16bcb8b045c1","Les nombres jusqu’à 1 000 · Le nombre mystère","m"],["12b0a045b632d78e","Les trésors de l’Himalaya · Suites et calculs","m"],["9287536f4265ccc0","Le goûter des explorateurs · Les partages","m"],["5cd829a9990339c4","Découvrir la moitié · Les collections","m"]]},
+"laponie":{"level":"ce1","title":"Gaston et Esteban en Laponie","pages":[["f9a6099c76df3b12","Mon cahier de vacances","a"],
 ["13b9a3dcbb7bd171","La valise de Gaston","f"],
 ["3581e532e0fc2b1b","Les préparatifs du voyage","m"],
 ["b5683f3af7e16994","Le train du Grand Nord","f"],

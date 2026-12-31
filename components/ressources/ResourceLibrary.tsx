@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Suspense, useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { defaultPrintFile, defaultProjectFile, printPdf } from "./print";
 import dynamic from "next/dynamic";
 const ResourcePanel = dynamic(()=>import("./ResourcePanel").then(m=>m.ResourcePanel));
@@ -11,27 +11,31 @@ import { RESOURCE_DRAG } from "@/lib/workspace/dnd";
 import { useActivity } from "@/lib/workspace/activity";
 import { Icon } from "@/components/icons/Icon";
 import { ActionMenu, Button, ChipGroup } from "@/components/workspace/ui";
-import {
-  FILE_TYPE_LABELS,
-  RESOURCE_SUBJECTS,
-  TYPE_FILTERS,
-  getResource,
-  getVisibleCollections,
-  publishedResources,
-  searchResources,
-  suggestResources,
-  subjectLabel,
-  type ResourceFileType,
-  type ResourceUnit,
-} from "@/lib/resources/library";
-import { RESOURCE_LEVELS, levelLabel, type ResourceLevel } from "@/lib/workspace/levels";
+import { FILE_TYPE_LABELS, RESOURCE_SUBJECTS, TYPE_FILTERS, subjectLabel } from "@/lib/resources/labels";
+import type { ResourceFileType, ResourceUnit, initialCatalogue } from "@/lib/resources/library";
+import { levelLabel, type ResourceLevel } from "@/lib/workspace/levels";
+type Initial = ReturnType<typeof initialCatalogue>;
+type Catalogue = typeof import("@/lib/resources/library");
 import { useProfile } from "@/lib/workspace/profile";
 import { dayLabel, formatShortDate } from "@/lib/workspace/school-year";
 const SessionResources=dynamic(()=>import("./SessionResources").then(m=>m.SessionResources));
 
-const PAGE = 8;
-
-const levelsWithResources = RESOURCE_LEVELS.filter((l) => publishedResources.some((u) => u.level === l.id));
+// The server supplies the first page. Load the complete index only for a
+// search, a saved profile, a deep link or a request for more cards.
+function useCatalogue(needed:boolean) {
+ const [data,setData]=useState<Catalogue|null>(null);
+ const [failed,setFailed]=useState(false);
+ const [attempt,retry]=useState(0);
+ useEffect(()=>{
+   if(!needed||data)return;
+   let current=true;
+   import("@/lib/resources/library").then(mod=>{
+     if(current)setData(mod);
+   }).catch(()=>{if(current)setFailed(true)});
+   return ()=>{current=false};
+ },[needed,data,attempt]);
+ return {data,failed,reload:()=>{setFailed(false);retry(n=>n+1)}};
+}
 
 // Keep the initial collection in the HTML. Only the URL observer needs client rendering.
 function QueryObserver({onChange}:{onChange:(query:string)=>void}) {
@@ -40,8 +44,7 @@ function QueryObserver({onChange}:{onChange:(query:string)=>void}) {
   return null;
 }
 
-const collections=getVisibleCollections();
-export function ResourceLibrary(){
+export function ResourceLibrary({initial}:{initial:Initial}){
  const [search,setSearch]=useState("");
  const params=useMemo(()=>new URLSearchParams(search),[search]);
  const profile=useProfile();
@@ -50,15 +53,18 @@ export function ResourceLibrary(){
  <Suspense fallback={null}><QueryObserver onChange={setSearch}/></Suspense>
  {params.has("notion")||params.has("seance")
   ? <SessionResources level={level??profile?.level??null} notionId={params.get("notion")} sessionId={params.get("seance")}/>
-  : <LibraryResults params={params}/>}
+  : <LibraryResults initial={initial} params={params}/>}
  </>;
 }
-export function LibraryResults({params,notion,session}:{
+export function LibraryResults({initial,params,notion,session}:{
+ initial:Initial;
  params:URLSearchParams;
  notion?: {label:string;domainLabel:string;subject?:string}|null;
  session?: {date:string;id:string;title:string}|null;
 }) {
 
+  const {levels:levelsWithResources,collections,first}=initial;
+  const PAGE=initial.pageSize;
   const typing = useRef(false);
   const [editing, setEditing] = useState(false);
   const profile = useProfile();
@@ -96,7 +102,7 @@ export function LibraryResults({params,notion,session}:{
     window.history.replaceState(null, "", "/ressources?" + search);
   }
 
-  function setParam(patch: Record<string, string | null>) {
+  const setParam=useCallback((patch: Record<string, string | null>) => {
     const next = new URLSearchParams(window.location.search);
     for (const [key, value] of Object.entries(patch)) {
       if (value === null) next.delete(key);
@@ -106,7 +112,7 @@ export function LibraryResults({params,notion,session}:{
     if (Object.keys(patch).some((key) => key !== "voir")) setLimit(PAGE);
     // These are local display filters. Next synchronises useSearchParams with native history.
     window.history.replaceState(null, "", `/ressources?${next.toString()}`);
-  }
+  },[PAGE]);
 
   useEffect(() => {
     if (!typing.current) return;
@@ -117,12 +123,16 @@ export function LibraryResults({params,notion,session}:{
       setParam({ q: query || null, voir: null });
     }, 250);
     return () => clearTimeout(handle);
-  }, [query]);
+  }, [query,setParam]);
 
   const format=params.get("format");
+  const needsIndex=Boolean(notion||level||subject||type||collection||favorites||viewing||format||q||params.has("recents")||limit>PAGE);
+  const {data,failed,reload}=useCatalogue(needsIndex);
+  const pending=needsIndex&&!data;
   const { results:matches, inferred } = useMemo(() => {
+    if (!data) return {results:first,inferred:{}};
     if (notion && level) {
-      const units = suggestResources({
+      const units = data.suggestResources({
         level,
         resourceSubject: notion.subject,
         domain: notion.domainLabel,
@@ -131,8 +141,8 @@ export function LibraryResults({params,notion,session}:{
       });
       return { results: units, inferred: {} };
     }
-    return searchResources({ q, level, subject, type, collection });
-  }, [notion, q, level, subject, type, collection]);
+    return data.searchResources({ q, level, subject, type, collection });
+  }, [data, first, notion, q, level, subject, type, collection]);
   const results=!format?matches:matches.filter(u=>format==="png"?u.png:format==="duo"?u.duo:format==="guide"?u.guide:true);
   const levelName = level ? levelLabel(level) : inferred.level ? levelLabel(inferred.level) : "Tous niveaux";
   const objectsFirst = Boolean(profile?.level);
@@ -145,11 +155,12 @@ export function LibraryResults({params,notion,session}:{
       ? results.filter((u) => favoriteIds.has(u.id))
       : results;
 
-  const subjectsHere = useMemo(()=>RESOURCE_SUBJECTS.filter((s) =>
-    publishedResources.some((u) => u.subject === s.id && (!level || u.level === level)),
-  ),[level]);
+  const subjectsHere = useMemo(()=>!data?initial.subjects:RESOURCE_SUBJECTS.filter((s) =>
+    data.publishedResources.some((u) => u.subject === s.id && (!level || u.level === level)),
+  ),[data,initial.subjects,level]);
 
-  const viewed = viewing ? getResource(viewing) : undefined;
+  const count=data?shown.length:initial.count;
+  const viewed = viewing ? data?.getResource(viewing) : undefined;
 
   return (
     <>
@@ -366,8 +377,9 @@ export function LibraryResults({params,notion,session}:{
         </div>
       ) : null}
 
+      {pending?<div role="status" className="mt-8 min-h-64">{failed?<button className="btn btn-primary" onClick={reload}>Réessayer le chargement des ressources</button>:"Recherche des ressources…"}</div>:<>
       <p className="mt-8 text-sm text-muted" aria-live="polite">
-        {shown.length} ressource{shown.length > 1 ? "s" : ""}
+        {count} ressource{count > 1 ? "s" : ""}
         {level ? ` · ${levelLabel(level)}` : ""}
         {q ? ` pour « ${q} »` : ""}
       </p>
@@ -375,13 +387,13 @@ export function LibraryResults({params,notion,session}:{
       <ul className="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {shown.slice(0, limit).map((unit) => (
           <li key={unit.id} className="min-w-0 library-card">
-            <ResourceCard unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} />
+            <Suspense><ResourceCard unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} /></Suspense>
           </li>
         ))}
       </ul>
-      {shown.length > limit ? (
+      {count > limit ? (
         <div className="mt-6 flex justify-center">
-          <Button onClick={() => setLimit((l) => l + PAGE)}>Voir plus ({shown.length - limit})</Button>
+          <Button onClick={() => setLimit((l) => l + PAGE)}>Voir plus ({count - limit})</Button>
         </div>
       ) : null}
       {!shown.length ? (
@@ -405,6 +417,7 @@ export function LibraryResults({params,notion,session}:{
         </div>
       ) : null}
 
+      </>}
       {viewed && <ResourcePanel unit={viewed} targetSessionId={session?.id ?? null} onClose={() => setParam({ voir: null })} onNavigate={(id) => setParam({ voir: id })} />}
     </>
   );

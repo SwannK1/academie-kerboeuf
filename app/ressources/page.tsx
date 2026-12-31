@@ -1,10 +1,10 @@
-import {Chapter} from "@/components/academy/Univers";
 import Link from "next/link";
+import {Chapter} from "@/components/academy/Univers";
 import { Suspense } from "react";
 import { ResourceLibrary } from "@/components/ressources/ResourceLibrary";
 import { Skeleton } from "@/components/workspace/ui";
 import { buildPageMetadata } from "@/content/seo";
-import { publishedResources } from "@/lib/resources/library";
+import { initialCatalogue, publishedResources } from "@/lib/resources/library";
 
 export const metadata = buildPageMetadata({
   title: "Ressources",
@@ -30,7 +30,7 @@ export default function RessourcesPage() {
         </p>
         <div className="mt-6 min-h-screen">
           <Suspense fallback={<div role="status" aria-label="Chargement des ressources"><Skeleton className="h-14" /><div className="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">{[1,2,3,4].map(n=><Skeleton key={n} className="h-72" />)}</div></div>}>
-            <ResourceLibrary />
+            <ResourceLibrary initial={initialCatalogue()} />
           </Suspense>
         </div>
         <nav aria-label="Parcourir par niveau" className="mt-16 border-t border-line pt-6 text-sm text-muted">
