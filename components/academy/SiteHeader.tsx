@@ -60,7 +60,7 @@ export function SiteHeader() {
         </Link>
 
         <div className="hidden items-center gap-1 md:flex">
-          <a href="/decouvrir/plan" className="hidden min-h-11 items-center gap-1 px-2 font-semibold text-jade lg:inline-flex"><Icon name="compass" className="size-4"/>Explorer</a>
+          <Link prefetch={false} href="/decouvrir/plan" onClick={()=>setIsOpen(false)} className="hidden min-h-11 items-center gap-1 px-2 font-semibold text-jade lg:inline-flex"><Icon name="compass" className="size-4"/>Explorer</Link>
           {headerNavigationItems.map((item) => {
             const active = isGlobalNavItemActive(pathname, item);
             return (
@@ -80,7 +80,7 @@ export function SiteHeader() {
         </div>
 
         <div className="flex items-center gap-1">
-          <a href="/decouvrir/plan" className="grid size-11 place-items-center text-jade lg:hidden" aria-label="Explorer l’école"><Icon name="compass" className="size-5"/></a>
+          <Link prefetch={false} href="/decouvrir/plan" onClick={()=>setIsOpen(false)} className="grid size-11 place-items-center text-jade lg:hidden" aria-label="Explorer l’école"><Icon name="compass" className="size-5"/></Link>
           <button
             type="button"
             onClick={() => setSearchOpen(true)}
@@ -122,7 +122,7 @@ export function SiteHeader() {
       {isOpen ? (
         <div id="mobile-navigation" className="border-t border-line bg-background px-4 py-3 shadow-xl md:hidden">
           <div className="mx-auto grid max-w-7xl gap-1">
-            <a href="/decouvrir/plan" className="px-3 py-3 font-semibold text-jade">Explorer l’école</a>
+            <Link prefetch={false} href="/decouvrir/plan" onClick={()=>setIsOpen(false)} className="px-3 py-3 font-semibold text-jade">Explorer l’école</Link>
             {mobileNavigationItems.map((item) => {
               const active = isGlobalNavItemActive(pathname, item);
               return (
