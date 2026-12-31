@@ -29,7 +29,7 @@ import { useProfile } from "@/lib/workspace/profile";
 import { dayLabel, formatShortDate } from "@/lib/workspace/school-year";
 const SessionResources=dynamic(()=>import("./SessionResources").then(m=>m.SessionResources));
 
-const PAGE = 12;
+const PAGE = 8;
 
 const levelsWithResources = RESOURCE_LEVELS.filter((l) => publishedResources.some((u) => u.level === l.id));
 
