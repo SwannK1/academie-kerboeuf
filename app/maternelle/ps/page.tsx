@@ -66,7 +66,7 @@ export default function PsPage() {
                 ressources prévues. Le site organise ; les PDF enseigneront.
               </p>
             </div>
-            <div className="grid grid-cols-4 gap-2 sm:min-w-[28rem]">
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-4 sm:min-w-[28rem]">
               <QuickMetric label="Domaines" value={psDomains.length} />
               <QuickMetric label="Séquences" value={sequenceCount} />
               <QuickMetric label="En cours" value={statusCounts["in-progress"]} />

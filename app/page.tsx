@@ -16,7 +16,7 @@ export default function Home(){
  <h1>Choisis ton niveau</h1></div>
  <form role="search" action="/ressources"><input type="search" name="q" placeholder="Une leçon, une notion…" aria-label="Rechercher une ressource"/><button>Chercher</button></form></div>
  {groups.map(([group,levels])=><section key={group}><h2>{group}</h2>
- <div className="index-levels">{levels.map(l=><Link key={l} prefetch={false} href={l==="ps"||l==="gs"?"/maternelle/"+l:"/decouvrir/"+l}>
+ <div className="index-levels">{levels.map(l=><Link key={l} prefetch={false} href={"/decouvrir/"+l}>
  <Image alt="" width={66} height={66} unoptimized src={"/images/academie-kerboeuf/recits/mini-"+preview[l]+".webp"}/>
  <strong>{l.length===2&&l.endsWith("e")?l:l.toUpperCase()}</strong><span aria-hidden="true">→</span>
  </Link>)}</div></section>)}

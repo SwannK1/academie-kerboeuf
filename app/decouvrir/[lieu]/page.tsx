@@ -1,6 +1,10 @@
+import {psDomains} from "@/content/levels/maternelle/ps-domains";
+import {msDomains} from "@/content/levels/maternelle/ms-domains";
+import {gsDomains} from "@/content/levels/maternelle/gs-domains";
+import {getPublicStatusKey} from "@/content/public-status";
 import Link from "next/link";
 import {notFound} from "next/navigation";
-import {places,at,gallery,notebooks} from "@/components/decouvrir/contenu";
+import {places,at,gallery,notebooks,sourcesCE1} from "@/components/decouvrir/contenu";
 import {Explorer} from "@/components/decouvrir/Explorer";
 import {Album} from "@/components/decouvrir/Carnet";
 import {buildPageMetadata} from "@/content/seo";
@@ -13,7 +17,8 @@ type Props={params:Promise<{lieu:string}>};
 const routes=new Map<string,string>(places.map(([id,title])=>[id,title]));
 routes.set("illustrations","Les illustrations");
 for(const [l,name,story] of notebooks) routes.set("carnet-"+l,name+" · "+story);
-const levels=RESOURCE_LEVELS.filter(l=>units.some(u=>u.level===l.id));
+const levels=RESOURCE_LEVELS;
+const nursery:Record<string,typeof psDomains>={ps:psDomains,ms:msDomains,gs:gsDomains};
 for(const level of levels){
  routes.set(level.id,level.label);
  for(const s of RESOURCE_SUBJECTS) if(units.some(u=>u.level===level.id&&u.subject===s.id))
@@ -57,18 +62,24 @@ export default async function Page({params}:Props){
  {isGallery&&<Link href={at("plan")} prefetch={false}>L’univers</Link>}</nav>
  <h1>{title}</h1>
  {isGallery||reader?<>{level==="ce1"&&<p>La page 29 manque dans les originaux disponibles.</p>}
- <Album folder={isGallery?"galerie":level} title={title} pages={isGallery?gallery.map((text,i)=>[String(i+1),text]):sheets(level)}/></>:subject?
+ <Album folder={isGallery?"galerie":level} title={title} pages={isGallery?gallery.flatMap((text,i):[string,string][]=>text?[[String(i+1),text]]:[]):sheets(level)}/></>:subject?
  <><p>{list.length} ressource{list.length>1?"s":""} · Choisis un document pour l’ouvrir.</p>
- <div className="index-files">{list.map(u=><article key={u.id}>
- <a className="first-file" href={u.files[0].href}><b>{u.title}</b><span>{u.domain} · {FILE_TYPE_LABELS[u.files[0].type]} ↗</span></a>
+ <div className="index-files">{list.map(u=>{
+ const originals=sourcesCE1[u.id]??[];
+ return <article key={u.id}>
+ <a className="first-file" href={originals.length?"/originaux/fiches-ce1/"+originals[0]+".png":u.files[0].href}><b>{u.title}</b><span>{u.domain} · {originals.length?"Image originale":FILE_TYPE_LABELS[u.files[0].type]} ↗</span></a>
+ {originals.slice(1).map((id,i)=><a key={id} href={"/originaux/fiches-ce1/"+id+".png"}>Image {i+2} ↗</a>)}
+ {originals.length>0&&<a href={u.files[0].href}>Adaptation PDF</a>}
  {u.files.slice(1).map(f=><a key={f.href} href={f.href}>{FILE_TYPE_LABELS[f.type]} ↗</a>)}
- <Link prefetch={false} href={"/ressources?niveau="+level+"&matiere="+subject+"&voir="+u.id}>Aperçu et options</Link></article>)}</div></>:
- <><h2>Choisis une matière</h2>
+ <Link prefetch={false} href={"/ressources?niveau="+level+"&matiere="+subject+"&voir="+u.id}>Aperçu et options</Link></article>})}</div></>:
+ <>{items.length>0&&<h2>Choisis une matière</h2>}
  <div className="index-notes">{RESOURCE_SUBJECTS.map(s=>{
  const count=items.filter(u=>u.subject===s.id).length;
  return count?<Link key={s.id} prefetch={false} href={at(level+"-"+s.id)}><b>{s.label}</b><span>{count} ressource{count>1?"s":""} →</span></Link>:null})}</div>
+ {nursery[level]&&<><h2>Domaines de maternelle</h2><div className="index-notes">{nursery[level].filter(d=>d.href&&getPublicStatusKey(d.status)!=="upcoming").map(d=><Link key={d.id} href={d.href!} prefetch={false}><b>{d.shortLabel}</b><span>Explorer le domaine →</span></Link>)}</div></>}
  {book&&<Link className="index-book" prefetch={false} href={at("carnet-"+level)}>Carnet de voyage · {book[1]} · {book[2]} →</Link>}
- <div className="index-tools"><Link prefetch={false} href={"/ressources?niveau="+level}>Recherche et filtres</Link>
- <Link prefetch={false} href={(level==="ms"?"/maternelle/":level.endsWith("e")?"/college/":"/primaire/")+level}>Espace {label}</Link></div></>}
+ <div className="index-tools">{items.length>0&&<Link prefetch={false} href={"/ressources?niveau="+level}>Recherche et filtres</Link>}
+ {["ps","ms","gs","cp","ce1","ce2","cm1","cm2"].includes(level)&&<Link prefetch={false} href={"/decouvrir/illustrations#p"+[48,47,46,45,41,42,43,44][["ps","ms","gs","cp","ce1","ce2","cm1","cm2"].indexOf(level)]}>Illustration {label}</Link>}
+ <Link prefetch={false} href={(nursery[level]?"/maternelle/":level.endsWith("e")?"/college/":"/primaire/")+level}>Espace {label}</Link></div></>}
  </main>;
 }
