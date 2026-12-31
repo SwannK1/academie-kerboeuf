@@ -56,6 +56,8 @@ export default async function Page({params}:Props){
  const list=items.filter(u=>u.subject===subject);
  const book=notebooks.find(b=>b[0]===level);
  const label=levels.find(l=>l.id===level)?.label;
+ const longLabel:Record<string,string>={ps:"petite section",ms:"moyenne section",gs:"grande section"};
+ const illustration=gallery.indexOf("Niveau "+(longLabel[level]??label))+1;
  return <main className="index-ak" id="contenu-principal">
  <nav aria-label="Retour"><Link href="/" prefetch={false}>← Niveaux</Link>
  {label&&(reader||subject)&&<Link href={at(level)} prefetch={false}>← {label} · Matières</Link>}
@@ -79,7 +81,7 @@ export default async function Page({params}:Props){
  {nursery[level]&&<><h2>Domaines de maternelle</h2><div className="index-notes">{nursery[level].filter(d=>d.href&&getPublicStatusKey(d.status)!=="upcoming").map(d=><Link key={d.id} href={d.href!} prefetch={false}><b>{d.shortLabel}</b><span>Explorer le domaine →</span></Link>)}</div></>}
  {book&&<Link className="index-book" prefetch={false} href={at("carnet-"+level)}>Carnet de voyage · {book[1]} · {book[2]} →</Link>}
  <div className="index-tools">{items.length>0&&<Link prefetch={false} href={"/ressources?niveau="+level}>Recherche et filtres</Link>}
- {["ps","ms","gs","cp","ce1","ce2","cm1","cm2"].includes(level)&&<Link prefetch={false} href={"/decouvrir/illustrations#p"+[48,47,46,45,41,42,43,44][["ps","ms","gs","cp","ce1","ce2","cm1","cm2"].indexOf(level)]}>Illustration {label}</Link>}
+ {illustration>0&&<Link prefetch={false} href={"/decouvrir/illustrations#p"+illustration}>Illustration {label}</Link>}
  <Link prefetch={false} href={(nursery[level]?"/maternelle/":level.endsWith("e")?"/college/":"/primaire/")+level}>Espace {label}</Link></div></>}
  </main>;
 }
