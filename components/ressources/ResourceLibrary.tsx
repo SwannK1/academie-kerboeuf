@@ -3,7 +3,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { defaultPrintFile, defaultProjectFile, printPdf } from "./print";
 import dynamic from "next/dynamic";
 const ResourcePanel = dynamic(()=>import("./ResourcePanel").then(m=>m.ResourcePanel));
@@ -33,19 +33,32 @@ const PAGE = 8;
 
 const levelsWithResources = RESOURCE_LEVELS.filter((l) => publishedResources.some((u) => u.level === l.id));
 
+// Keep the initial collection in the HTML. Only the URL observer needs client rendering.
+function QueryObserver({onChange}:{onChange:(query:string)=>void}) {
+  const params=useSearchParams();
+  useEffect(()=>onChange(params.toString()),[params,onChange]);
+  return null;
+}
+
+const collections=getVisibleCollections();
 export function ResourceLibrary(){
- const params=useSearchParams();
+ const [search,setSearch]=useState("");
+ const params=useMemo(()=>new URLSearchParams(search),[search]);
  const profile=useProfile();
  const level=params.get("niveau") as ResourceLevel|null;
- return params.has("notion")||params.has("seance")
+ return <>
+ <Suspense fallback={null}><QueryObserver onChange={setSearch}/></Suspense>
+ {params.has("notion")||params.has("seance")
   ? <SessionResources level={level??profile?.level??null} notionId={params.get("notion")} sessionId={params.get("seance")}/>
-  : <LibraryResults/>;
+  : <LibraryResults params={params}/>}
+ </>;
 }
-export function LibraryResults({notion,session}:{
+export function LibraryResults({params,notion,session}:{
+ params:URLSearchParams;
  notion?: {label:string;domainLabel:string;subject?:string}|null;
  session?: {date:string;id:string;title:string}|null;
 }) {
-  const params = useSearchParams();
+
   const router = useRouter();
   const profile = useProfile();
   const activity = useActivity();
@@ -61,6 +74,11 @@ export function LibraryResults({notion,session}:{
   const favorites = params.get("favoris") === "1";
   const viewing = params.get("voir");
   const q = params.get("q") ?? "";
+  const [lastQuery,setLastQuery]=useState(q);
+  if(lastQuery!==q){
+    setLastQuery(q);
+    setQuery(q);
+  }
 
   // Niveau du profil proposé par défaut, sans l'imposer (« tous » reste un clic).
   const level =
@@ -116,7 +134,7 @@ export function LibraryResults({notion,session}:{
   const subjectsHere = RESOURCE_SUBJECTS.filter((s) =>
     publishedResources.some((u) => u.subject === s.id && (!level || u.level === level)),
   );
-  const collections = getVisibleCollections();
+
   const viewed = viewing ? getResource(viewing) : undefined;
 
   return (
@@ -215,7 +233,7 @@ export function LibraryResults({notion,session}:{
         <Icon name="search" className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted" />
         <input
           ref={inputRef}
-          type="search"
+          type="search" name="q"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           aria-label="Que cherchez-vous ?"
@@ -239,7 +257,7 @@ export function LibraryResults({notion,session}:{
         <Icon name="search" className="pointer-events-none absolute left-4 top-1/2 h-5 w-5 -translate-y-1/2 text-muted" />
         <input
           ref={inputRef}
-          type="search"
+          type="search" name="q"
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           aria-label="Que cherchez-vous ?"
@@ -340,7 +358,7 @@ export function LibraryResults({notion,session}:{
 
       <ul className="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
         {shown.slice(0, limit).map((unit,index) => (
-          <li key={unit.id} className="min-w-0">
+          <li key={unit.id} className="min-w-0 library-card">
             <ResourceCard priority={index===0} unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} />
           </li>
         ))}

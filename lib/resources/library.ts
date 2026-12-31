@@ -197,13 +197,16 @@ export type ResourceQuery = {
 
 type Indexed = { unit: ResourceUnit; haystack: string; title: string };
 
-const INDEXED: Indexed[] = publishedResources.map((unit) => ({
+let index: Indexed[] | undefined;
+function searchIndex() {
+  return index ??= publishedResources.map((unit) => ({
   unit,
   title: normalize(unit.title),
   haystack: normalize(
     [unit.title, unit.domain, unit.objective, subjectLabel(unit.subject), unit.level, unit.keywords, unit.collectionTitle, unit.png?"png":"", unit.duo?"a4 duo":"", "pdf"].join(" "),
   ),
 }));
+}
 
 /**
  * Recherche plein texte tolérante (accents, casse). Les mots qui désignent un
@@ -227,8 +230,15 @@ export function searchResources(query: ResourceQuery): {
   const type = query.type ?? inferred.type;
   const collection = query.collection ? COLLECTIONS.find((c) => c.id === query.collection) : undefined;
 
+  if (!words.length) {
+    if (!level && !subject && !type && !collection) return { results: publishedResources.slice(), inferred };
+    return {results: publishedResources.filter(unit =>
+      (!level || unit.level === level) && (!subject || unit.subject === subject)
+      && (!type || unit.files.some(file => file.type === type))
+      && (!collection || collection.match(unit))), inferred};
+  }
   const scored: { unit: ResourceUnit; score: number }[] = [];
-  for (const item of INDEXED) {
+  for (const item of searchIndex()) {
     const { unit } = item;
     if (level && unit.level !== level) continue;
     if (subject && unit.subject !== subject) continue;

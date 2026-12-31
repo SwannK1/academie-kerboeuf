@@ -51,7 +51,11 @@ class Studio:
         self.home = home
         home.mkdir(parents=True, exist_ok=True, mode=0o700)
         self.lock = (home / ".lock").open("a")
-        fcntl.flock(self.lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        try:
+            fcntl.flock(self.lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError:
+            self.lock.close()
+            raise
         self.index = root / "content/studio.json"
         self.public = root / "public/studio"
         if self.public.is_symlink() or self.index.is_symlink():
@@ -79,7 +83,12 @@ class Studio:
             for page in src:
                 if page.first_annot or page.first_widget or page.get_links() or max(page.rect) > 1600:
                     raise ValueError("Retirer liens, annotations et champs ou vérifier le format des pages.")
-                out.new_page(width=page.rect.width, height=page.rect.height).show_pdf_page(page.rect, src, page.number)
+                # Normalize rotation before importing the page into its display rectangle.
+                if page.rotation:
+                    page.remove_rotation()
+                dest = out.new_page(width=page.rect.width, height=page.rect.height)
+                if page.get_contents():
+                    dest.show_pdf_page(page.rect, src, page.number)
             out.scrub()
             clean = out.tobytes(garbage=4, deflate=True)
             if len(clean) > LIMIT:
@@ -118,6 +127,14 @@ class Studio:
             if not prior.is_file() or not prior.name.endswith(digest(prior.read_bytes())[:16]+".pdf"):
                 raise ValueError("Version de diffusion modifiée. Vérifier le dépôt.")
         if version:
+            if version not in self.rows.get(rid, []):
+                raise ValueError("Version étrangère à cette fiche.")
+            if not fields or any(not isinstance(fields.get(k), str) or len(fields[k]) > 200 or
+                                 (k != "collectionTitle" and not fields[k].strip())
+                                 for k in ("title", "domain", "objective", "collectionTitle")):
+                raise ValueError("Vérifier le titre, la notion, l’objectif et la collection.")
+            if fields.get("level") not in LEVELS or fields.get("subject") not in SUBJECTS or fields.get("kind") not in TYPES:
+                raise ValueError("Niveau, matière ou type de document incorrect.")
             v = dict(version, fields=fields)
             data = self.proof(v).read_bytes()
             target = self.public / (rid + "-" + v["sha"][:16] + ".pdf")
@@ -137,7 +154,12 @@ class Studio:
                 self.rows[rid].append(v)
                 save(self.local, self.rows)
             save(target, data)
-        save(self.index, new)
+        try:
+            save(self.index, new)
+        except OSError:
+            if target and (not old or target != prior):
+                target.unlink(missing_ok=True)
+            raise
         self.before = self.catalog = new
         if old and prior != target:
             prior.unlink()
@@ -216,7 +238,11 @@ def edit(s, rid, v):
 
 def main():
     os.umask(0o077)
-    s = Studio()
+    try:
+        s = Studio()
+    except BlockingIOError:
+        dialog("info", "Le Studio est déjà ouvert. Reprendre la fenêtre existante.")
+        return
     while True:
         try:
             op = pick("Studio local · aucun envoi automatique", {
@@ -250,7 +276,7 @@ def main():
                     dialog("info", "Retrait local effectué. Redéployer pour modifier le site.")
                 continue
             if op == "restore":
-                n = pick("Choisir une version à vérifier", {i:v["fields"]["title"]+" · "+v["key"][:8]+" · "+v["fields"]["domain"] for i,v in enumerate(versions)})
+                n = pick("Choisir une version à vérifier", {i:str(i+1) + " · " + v["fields"]["title"]+" · "+v["key"][:8]+" · "+v["fields"]["domain"] for i,v in enumerate(versions)})
             if op == "replace":
                 selected = files()
                 if len(selected) != 1:

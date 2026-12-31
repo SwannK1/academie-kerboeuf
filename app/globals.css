@@ -732,3 +732,9 @@ header a[href="/"]{justify-content:center}
 body>a.fixed:focus-visible{min-height:44px;display:inline-flex;align-items:center}
 header a:focus-visible,header button:focus-visible,footer a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 }
+
+/* Keep offscreen cards in the accessibility tree and restore full layout for print. */
+@media screen {
+  body > footer { content-visibility: auto; contain-intrinsic-block-size: auto 340px; }
+  .library-card:nth-child(n+5) { content-visibility: auto; contain-intrinsic-block-size: auto 390px; }
+}

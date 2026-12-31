@@ -40,7 +40,7 @@ export function SiteHeader() {
   const workspaceActive = isGlobalNavItemActive(pathname, { href: "/mon-espace" });
 
   return (
-    <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-background/90 backdrop-blur-xl print:hidden">
+    <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-background print:hidden">
       <nav
         className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8"
         aria-label="Navigation principale"
