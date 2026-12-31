@@ -60,6 +60,7 @@ export function LibraryResults({params,notion,session}:{
 }) {
 
   const typing = useRef(false);
+  const [editing, setEditing] = useState(false);
   const profile = useProfile();
   const activity = useActivity();
   const [query, setQuery] = useState(params.get("q") ?? "");
@@ -77,7 +78,8 @@ export function LibraryResults({params,notion,session}:{
   const [lastQuery,setLastQuery]=useState(q);
   if(lastQuery!==q){
     setLastQuery(q);
-    setQuery(q);
+    if (!editing) setQuery(q);
+    if (q===query) setEditing(false);
   }
 
   // Niveau du profil proposé par défaut, sans l'imposer (« tous » reste un clic).
@@ -88,6 +90,7 @@ export function LibraryResults({params,notion,session}:{
 
   function resetFilters(search: string) {
     typing.current = false;
+    setEditing(false);
     setLimit(PAGE);
     setQuery("");
     window.history.replaceState(null, "", "/ressources?" + search);
@@ -106,14 +109,14 @@ export function LibraryResults({params,notion,session}:{
   }
 
   useEffect(() => {
-    if (!typing.current || query === q) return;
+    if (!typing.current) return;
+    if (query === (new URLSearchParams(location.search).get("q") ?? "")) { typing.current=false; return; }
     const handle = setTimeout(() => {
       if (!typing.current) return;
       typing.current = false;
       setParam({ q: query || null, voir: null });
     }, 250);
     return () => clearTimeout(handle);
-    // eslint-disable-next-line react-hooks/exhaustive-deps -- déclenché par la saisie uniquement
   }, [query]);
 
   const format=params.get("format");
@@ -247,7 +250,7 @@ export function LibraryResults({params,notion,session}:{
           ref={inputRef}
           type="search" name="q"
           value={query}
-          onChange={(event) => { typing.current = true; setQuery(event.target.value); }}
+          onChange={(event) => { typing.current = true; setEditing(event.target.value!==q); setQuery(event.target.value); }}
           aria-label="Que cherchez-vous ?"
           placeholder={objectsFirst ? "Rechercher une notion…" : "Que cherchez-vous ? « soustraction CE1 », « imparfait »…"}
           className={`w-full border border-line bg-panel-soft pl-12 pr-4 text-base placeholder:text-muted/70 focus:outline-2 focus:outline-gold ${objectsFirst ? "h-12 rounded-xl" : "h-14 rounded-2xl shadow-[0_12px_30px_-24px_rgba(43,36,32,0.5)]"}`}
@@ -272,7 +275,7 @@ export function LibraryResults({params,notion,session}:{
           ref={inputRef}
           type="search" name="q"
           value={query}
-          onChange={(event) => { typing.current = true; setQuery(event.target.value); }}
+          onChange={(event) => { typing.current = true; setEditing(event.target.value!==q); setQuery(event.target.value); }}
           aria-label="Que cherchez-vous ?"
           placeholder={objectsFirst ? "Rechercher une notion…" : "Que cherchez-vous ? « soustraction CE1 », « imparfait »…"}
           className={`w-full border border-line bg-panel-soft pl-12 pr-4 text-base placeholder:text-muted/70 focus:outline-2 focus:outline-gold ${objectsFirst ? "h-12 rounded-xl" : "h-14 rounded-2xl shadow-[0_12px_30px_-24px_rgba(43,36,32,0.5)]"}`}

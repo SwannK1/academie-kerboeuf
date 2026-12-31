@@ -243,6 +243,7 @@ export function Explorer({place}:{place:Place}){
   <nav aria-label="Les six espaces">{places.map(([id,label])=><Link key={id} prefetch={false} href={at(id)} aria-current={id===place?"page":undefined}>{id==="plan"?"Plan de l’école":label}</Link>)}</nav>
   <header><Picture name={img} first/><div><small>Académie Kerboeuf · {String(places.findIndex(x=>x[0]===place)+1).padStart(2,"0")} / 06</small><h1>{title}</h1><p>{intro}</p></div></header>
   {place==="plan"?<MapSchool done={done}/>:place==="voyage"?<Journey done={done}/>:place==="bibliotheque"?<Library/>:place==="compagnons"?<People done={done}/>:place==="cartable"?<Bag done={done}/>:<Adventures done={done}/>}
+  <div className="index-tools"><Link prefetch={false} href="/">Choisir un niveau</Link><Link prefetch={false} href="/decouvrir/illustrations">Les illustrations de l’Académie</Link></div>
   <p className="voy-privacy">{HERE}</p>
  </main>
 }

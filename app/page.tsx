@@ -1,120 +1,26 @@
-import {Frontispiece} from "@/components/academy/Univers";
 import Link from "next/link";
-import { Icon, type IconName } from "@/components/icons/Icon";
-import { StartWhenVisible } from "@/components/workspace/StartWhenVisible";
-import { HomeSwitch } from "@/components/workspace/HomeSwitch";
-import { getVisibleCollections, publishedResources } from "@/lib/resources/library";
-
-const TODAY_ACTIONS: { href: string; title: string; text: string; icon: IconName }[] = [
-  { href: "/ressources", title: "Trouver une ressource", text: "Leçons, exercices, évaluations prêts à imprimer.", icon: "search" },
-  { href: "/enseigner", title: "Préparer ma journée", text: "Votre emploi du temps est déjà là.", icon: "calendar" },
-  { href: "/enseigner/semaine", title: "Construire une séance", text: "Matière, notion, ressource : quelques clics.", icon: "presentation" },
-  { href: "/enseigner/periode", title: "Voir ma progression", text: "Ce qui est prévu, commencé, travaillé.", icon: "check-circle" },
-];
-
-const LEVEL_GROUPS: { title: string; levels: string[] }[] = [
-  { title: "Maternelle", levels: ["ps", "ms", "gs"] },
-  { title: "Élémentaire", levels: ["cp", "ce1", "ce2", "cm1", "cm2"] },
-  { title: "Collège", levels: ["6e", "5e", "4e", "3e"] },
-];
-
-export default function Home() {
-  const count = (levels: string[]) =>
-    publishedResources.filter((u) => levels.includes(u.level)).reduce((sum, u) => sum + u.files.length, 0);
-  const liaison = getVisibleCollections().find((c) => c.id === "liaison-cm2-6e");
-
-  return (
-    <main id="contenu-principal" className="ak-home px-4 pb-20 pt-24 sm:px-6 lg:px-8">
-      <div className="mx-auto max-w-7xl">
-        <HomeSwitch
-          landing={
-            <>
-        <Frontispiece count={publishedResources.length}/>
-        <section aria-labelledby="aujourdhui" className="mt-10">
-          <h2 id="aujourdhui" className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
-            Pour enseigner aujourd&apos;hui
-          </h2>
-          <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {TODAY_ACTIONS.map((action) => (
-              <li key={action.href}>
-                <Link prefetch={false}
-                  href={action.href}
-                  className="group flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5 transition hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-[0_18px_40px_-28px_rgba(43,36,32,0.6)]"
-                >
-                  <span className="grid size-10 place-items-center rounded-xl bg-gold/10 text-gold">
-                    <Icon name={action.icon} className="h-5 w-5" />
-                  </span>
-                  <span className="mt-4 font-serif text-xl font-semibold leading-snug">{action.title}</span>
-                  <span className="mt-1 text-sm leading-6 text-muted">{action.text}</span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <div className="mt-10">
-          <StartWhenVisible />
-        </div>
-
-        <section aria-labelledby="diriger" className="mt-10 rounded-2xl border border-line p-5 sm:p-6">
-          <div className="flex flex-wrap items-center justify-between gap-4">
-            <div>
-              <h2 id="diriger" className="font-serif text-2xl font-semibold">Direction d&apos;école</h2>
-              <p className="mt-1 text-sm text-muted">Savoir quoi préparer, anticiper et ne pas oublier. Sources officielles citées.</p>
-            </div>
-            <div className="flex flex-wrap gap-2">
-              <Link prefetch={false} href="/direction" className="btn btn-primary">Tableau de bord</Link>
-              <Link prefetch={false} href="/direction/reunions?nouveau=conseil-ecole" className="btn btn-secondary">Conseil d&apos;école</Link>
-              <Link prefetch={false} href="/direction/demarches/sortie" className="btn btn-secondary">Organiser une sortie</Link>
-            </div>
-          </div>
-        </section>
-
-        <section aria-labelledby="niveaux" className="mt-10">
-          <h2 id="niveaux" className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">Ressources par niveau</h2>
-          <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {LEVEL_GROUPS.map((group) => (
-              <li key={group.title}>
-                <section aria-label={group.title} className="ak-level flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5">
-                  <h3 className="font-serif text-xl font-semibold">{group.title}</h3>
-                  <ul className="mt-3 flex flex-wrap gap-2">
-                    {group.levels.filter(l=>publishedResources.some(u=>u.level===l)).map((level) => {
-                      const label = level.endsWith("e") ? level : level.toUpperCase();
-                      return (
-                        <li key={level}>
-                          <Link href={{ pathname: "/ressources", query: { niveau: level } }} prefetch={false}
-                            aria-label={`Ressources pour le niveau ${label}`}
-                            className="inline-flex min-h-11 min-w-11 items-center justify-center rounded-lg border border-line bg-panel px-3 text-sm font-semibold text-ink hover:underline focus-visible:outline-2 focus-visible:outline-offset-2">
-                            {label}
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                  <span className="mt-4 text-sm font-medium text-ink">{count(group.levels)} PDF pour ce cycle</span>
-                </section>
-              </li>
-            ))}
-            {liaison ? (
-              <li>
-                <Link prefetch={false} href="/ressources?collection=liaison-cm2-6e" className="flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5 transition hover:border-ink/25">
-                  <span className="font-serif text-xl font-semibold">Liaison CM2 → 6e</span>
-                  <span className="mt-1 text-sm text-muted">La continuité école-collège</span>
-                  <span className="mt-4 text-sm font-medium text-gold">{liaison.count} ressources</span>
-                </Link>
-              </li>
-            ) : null}
-          </ul>
-        </section>
-
-        <p className="mt-10 text-sm text-muted">
-          Sans inscription : vos préparations, favoris et récents restent sur cet appareil.{" "}
-          <Link prefetch={false} href="/mon-espace" className="underline decoration-ink/25 hover:text-foreground">Mon espace</Link>
-        </p>
-            </>
-          }
-        />
-      </div>
-    </main>
-  );
+import Image from "next/image";
+import {HomeSwitch} from "@/components/workspace/HomeSwitch";
+import {StartWhenVisible} from "@/components/workspace/StartWhenVisible";
+import {publishedResources} from "@/lib/resources/library";
+import {notebooks} from "@/components/decouvrir/contenu";
+const groups=[
+ ["Maternelle",["ps","ms","gs"]],
+ ["Élémentaire",["cp","ce1","ce2","cm1","cm2"]],
+ ["Collège",["6e","5e","4e","3e"]]
+] as const;
+const preview:Record<string,string>={ps:"formes",ms:"arts",gs:"amis",cp:"zoe",ce1:"gaston",ce2:"esteban",cm1:"noisette",cm2:"amis", "6e":"carte","5e":"explorer","4e":"formes","3e":"arts"};
+export default function Home(){
+ return <main className="index-ak" id="contenu-principal">
+ <div className="index-title"><div><p>Académie Kerboeuf · {publishedResources.length} ressources</p>
+ <h1>Choisis ton niveau</h1></div>
+ <form role="search" action="/ressources"><input type="search" name="q" placeholder="Une leçon, une notion…" aria-label="Rechercher une ressource"/><button>Chercher</button></form></div>
+ {groups.map(([group,levels])=><section key={group}><h2>{group}</h2>
+ <div className="index-levels">{levels.map(l=><Link key={l} prefetch={false} href={l==="ps"||l==="gs"?"/maternelle/"+l:"/decouvrir/"+l}>
+ <Image alt="" width={66} height={66} unoptimized src={"/images/academie-kerboeuf/recits/mini-"+preview[l]+".webp"}/>
+ <strong>{l.length===2&&l.endsWith("e")?l:l.toUpperCase()}</strong><span aria-hidden="true">→</span>
+ </Link>)}</div></section>)}
+ <section><h2>Carnets de voyage</h2><div className="index-notes">{notebooks.map(([l,name,story])=><Link href={"/decouvrir/carnet-"+l} prefetch={false} key={l}><b>{l.toUpperCase()} · {name}</b><span>{story} →</span></Link>)}</div></section>
+ <div className="index-tools">{[["/ressources","Toutes les ressources"],["/decouvrir/plan","L’univers"],["/decouvrir/illustrations","Les illustrations"],["/direction","Direction"],["/enseigner","Enseigner"],["/pochette","Ma pochette"],["/atelier-outils","Outils de classe"]].map(([href,title])=><Link key={href} href={href} prefetch={false}>{title}</Link>)}</div>
+ <details><summary>Mon tableau de bord</summary><HomeSwitch landing={<StartWhenVisible/>}/></details></main>
 }

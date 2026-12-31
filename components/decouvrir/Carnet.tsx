@@ -1,13 +1,14 @@
+"use client";
 import Link from "next/link";
 import Image from "next/image";
-import {useState} from "react";
+import {useEffect,useState} from "react";
 import {createLocalStore,useLocalStore} from "@/lib/workspace/store";
 import {places,dir,stops,at} from "./contenu";
 
 const names=["Manchot","Hérisson","Écureuil","Grenouille","Lynx","Castor"];
 const inks=["#185c73","#a04325","#714175","#2d6648","#8e3927","#234d80"];
 const icons=["⚓","▲","☀","♣","✦","☾"];
-const landscapes=["Le Vieux-Port","Les sommets de l’Atlas","La côte de Dakar","La forêt","La savane","Le lac au crépuscule"];
+
 const alias=createLocalStore("ak.passeport.v1",()=>"",v=>typeof v==="string"?v.slice(0,22):null);
 
 export function School({plan}:{plan:React.ReactNode}){
@@ -25,10 +26,7 @@ export function School({plan}:{plan:React.ReactNode}){
  </>;
 }
 export function Scenery({step}:{step:number}){
- return <div key={step} className="ak-postcard">
-   <Image src={"/exploration/escale-"+step+".svg"} width={600} height={234} alt={landscapes[step]} unoptimized loading="eager"/>
-   <Image src={dir+"mini-"+(step%2?"gaston":"esteban")+".webp"} alt={step%2?"Gaston":"Esteban"} width={100} height={100} unoptimized/>
- </div>;
+ return <Image alt="" key={step} width={600} height={300} unoptimized src={dir+["esteban","gaston","amis","noisette","carte","explorer"][step]+".webp"}/>;
 }
 export function Passport({done}:{done:string[]}){
  const nickname=useLocalStore(alias)??"";
@@ -49,4 +47,28 @@ export function Passport({done}:{done:string[]}){
  return <Link key={city} href={at("voyage")+"#escale"+i} prefetch={false} style={{color:won?inks[i]:"#665d51"}} className={won?"ink":""}>
  <span aria-hidden="true">{won?icons[i]:"·"}</span><b>{city}</b><em>{won?"Validé":"À explorer"}</em></Link>})}</div>
  </section>;
+}
+export function Album({pages,folder,title}:{pages:[string,string][];folder:string;title:string}){
+ const [index,select]=useState(0);
+ useEffect(()=>{
+  function read(){
+   const i=pages.findIndex(([id])=>"#p"+id===location.hash);
+   select(i<0?0:i);
+  }
+  read();window.addEventListener("hashchange",read);
+  return ()=>window.removeEventListener("hashchange",read);
+ },[pages]);
+ const [id,label]=pages[index]??pages[0];
+ const url="/originaux/"+folder+"/"+id+".png";
+ function move(i:number){
+  select(i);window.history.replaceState(null,"","#p"+pages[i][0]);
+ }
+ return <div className="index-reader">
+ <div className="index-bar"><button disabled={index===0} onClick={()=>move(index-1)} aria-label="Image précédente">←</button>
+ <select aria-label="Choisir une image" value={index} onChange={e=>move(Number(e.target.value))}>{pages.map(([file,text],i)=><option value={i} key={file}>{text}</option>)}</select>
+ <button disabled={index===pages.length-1} onClick={()=>move(index+1)} aria-label="Image suivante">→</button></div>
+ <div className="index-readtools"><a href={url}>Agrandir</a><a href={url} download={title+" - "+label+".png"}>Télécharger le PNG</a><button onClick={()=>window.print()}>Imprimer</button></div>
+ <a href={url} className="index-sheet"><Image key={id} src={url} alt={title+" · "+label} loading="eager" unoptimized width={1000} height={1400}/></a>
+ <div className="index-pages">{pages.map(([file,text],i)=><button type="button" key={file} aria-pressed={i===index} onClick={()=>{move(i);document.querySelector(".index-bar")?.scrollIntoView({block:"start"})}}>{text}</button>)}</div>
+ </div>;
 }
