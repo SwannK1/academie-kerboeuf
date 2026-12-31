@@ -3,6 +3,7 @@ import {places,at} from "@/components/decouvrir/contenu";
 import {Explorer} from "@/components/decouvrir/Explorer";
 import {buildPageMetadata} from "@/content/seo";
 import "./univers.css";
+import "../album.css";
 type Props={params:Promise<{lieu:string}>};
 export const generateStaticParams=()=>places.map(([lieu])=>({lieu}));
 export const dynamicParams=false;

@@ -1,0 +1,64 @@
+.voy .ak-campus{aspect-ratio:auto;background:radial-gradient(ellipse at 9% 1%,#fff5ce 0 6%,transparent 6.3%),linear-gradient(#8ac7d3,#ffeec7 68%,#9fb672 68%);padding:24px 3.5% 30px}
+.ak-choice{margin-bottom:14px}
+.ak-roof{position:relative;margin:0 -2%;height:clamp(74px,9vw,108px);background:repeating-linear-gradient(0deg,#233e45 0 3px,transparent 4px 13px),repeating-linear-gradient(100deg,#35575e 0 19px,#40656b 20px 36px);clip-path:polygon(0 100%,6% 33%,38% 33%,50% 0,62% 33%,94% 33%,100% 100%);border-bottom:7px solid #502f24}
+.ak-roof:before{content:"";position:absolute;inset:5px 35% 0;background:#f9d79c;clip-path:polygon(0 100%,50% 0,100% 100%)}
+.ak-roof i{position:absolute;height:55%;aspect-ratio:1;bottom:2%;left:50%;transform:translateX(-50%);border:4px solid #694632;box-shadow:0 0 0 3px #cf9959;border-radius:100%;background:radial-gradient(circle,#fffbe9 62%,transparent 63%),repeating-conic-gradient(#624428 0 4deg,#fffbe9 4deg 30deg)}
+.ak-roof i:before,.ak-roof i:after{content:"";position:absolute;bottom:50%;left:48%;background:#213d39;width:6%;height:37%;transform-origin:bottom;transform:rotate(44deg)}
+.ak-roof i:after{height:28%;transform:rotate(-60deg)}
+.ak-windows{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3%;padding:4% 3% 5%;border-block:10px solid #9a603d;background:linear-gradient(90deg,#6e3b2726 1%,transparent 12% 88%,#6e3b2726 99%),repeating-linear-gradient(0deg,#fff2c950 0 2px,transparent 2px 18px),repeating-linear-gradient(90deg,#df9962 0 36px,#e8a970 36px 72px);box-shadow:0 9px #f3cb8b,0 16px #84502f,inset 0 8px 18px #52261666}
+.ak-windows .ak-pane{width:100%;transform:none;position:relative;display:flex;justify-content:end;filter:none;background:#573622;border-radius:55% 55% 4px 4px/42% 42% 5px 5px;border:5px solid #ffe7b0;box-shadow:0 0 0 3px #a56442,0 8px 0 2px #70432b,0 16px 9px #6637204a}
+.ak-pane:before{content:"";position:absolute;top:-11px;width:20%;height:13%;background:#ffe5a7;clip-path:polygon(0 0,100% 0,86% 100%,14% 100%);z-index:1}
+.ak-windows .ak-pane img{width:100%;border-radius:55% 55% 0 0/54% 54% 0 0;aspect-ratio:.96;outline:0;border:4px solid #593527}
+.ak-windows .ak-pane strong{margin:0;width:100%;border-radius:3px;padding:5px 2px;font-size:clamp(.9rem,1.4vw,1.1rem);display:grid;place-items:center;min-height:54px}
+.ak-case{border:10px ridge #a36840;border-radius:16px;margin:20px 0 26px;background:repeating-linear-gradient(89deg,#502b1e,#623724 18px,#49291f 30px);box-shadow:inset 0 12px 24px #24170d}
+.ak-case .voy-shelves{margin:0;gap:0;padding:0 1%}
+.ak-case .voy-shelves button{position:relative;margin:18px 6% 20px;padding:0 0 10px 6px;border:0;border-left:7px double #b87941;border-radius:9px 5px 4px 9px;background:#ffe8b6;box-shadow:inset 0 -5px #edd09c,0 3px 6px #29120f;text-align:center;overflow:visible}
+.ak-case .voy-shelves button:after{content:"";position:absolute;bottom:-20px;left:-13%;right:-10%;height:20px;background:linear-gradient(#f6cc92 0 15%,#b17240 16% 55%,#7a4222 56% 68%,#281507 70%,transparent)}
+.ak-case .voy-shelves button[aria-pressed=true]{background:#11463b;outline:3px solid #ffdc72}
+.ak-case .voy-shelves img{border-radius:4px;margin:0 0 8px}
+.ak-case .voy-shelves span{display:grid;align-content:center;min-height:58px;overflow-wrap:anywhere}
+.ak-postcard{position:relative}
+.voy-world .ak-postcard img:first-child{width:100%;aspect-ratio:600/234}
+.voy-world .ak-postcard img+img{position:absolute;right:4%;bottom:9%;width:21%;aspect-ratio:1;border:4px solid #fff4cb;box-shadow:0 2px 5px #1c182056;border-radius:50%;margin:0}
+.ak-passport{display:grid;grid-template-columns:2fr 3fr;gap:24px;padding:26px;margin:20px 0;border:7px double #16473e;border-radius:18px;background:linear-gradient(90deg,#fff7da 39%,#e0cba6 40%,#fff9e6 41%);box-shadow:0 7px 16px #74452e1a}
+.ak-passport h2{margin:8px 0}
+.ak-passport p{font-size:.85rem}
+.ak-passport .ak-signed{font:italic 1.65rem Georgia;margin-bottom:10px;overflow-wrap:anywhere}
+.ak-passport input{width:100%;margin:8px 0;cursor:text}
+.ak-stamps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;align-content:center;justify-items:center}
+.ak-stamps a{display:grid;place-items:center;align-content:center;width:100%;max-width:122px;aspect-ratio:1;border-radius:50%;border:2px dashed;text-align:center;font-size:.88rem}
+.ak-stamps a.ink{border:4px double;outline:1px solid;outline-offset:3px;transform:rotate(-6deg)}
+.ak-stamps a.ink:nth-child(even){transform:rotate(6deg)}
+.ak-stamps span{font-size:1.55rem;line-height:1}
+.ak-stamps em{font-size:.76rem}
+@media(max-width:850px){
+.ak-windows{grid-template-columns:repeat(6,1fr);row-gap:24px;padding:24px 5%}
+.ak-windows .ak-pane{grid-column:span 2}
+.ak-windows .ak-pane:nth-child(4){grid-column:2/4}
+.ak-roof:before{inset-inline:21%}
+.ak-passport{grid-template-columns:1fr;background:#fff7e2}
+}
+@media(max-width:550px){
+.ak-windows{grid-template-columns:repeat(2,1fr);gap:18px 8%;padding:18px 7% 22px}
+.ak-windows .ak-pane:nth-child(n){grid-column:auto}
+.ak-windows .ak-pane:last-child{grid-column:1/3;width:47%;justify-self:center}
+.ak-windows .ak-pane img{aspect-ratio:1.42}
+.ak-windows .ak-pane strong{font-size:.82rem;min-height:43px}
+.ak-stamps{grid-template-columns:repeat(2,1fr)}
+.ak-passport{padding:14px}
+.ak-choice{justify-content:center}
+}
+@media(prefers-reduced-motion:no-preference){
+.ak-windows .ak-pane,.ak-case button,.voy-gallery article img{transition:transform .23s ease}
+.ak-windows .ak-pane:is(:hover,:focus-visible),.ak-case button:is(:hover,:focus-visible){transform:translateY(-5px)}
+.voy-gallery article:is(:hover,:focus-within) img{transform:scale(1.035)}
+.ak-postcard img+img{animation:arrival .45s ease-out}
+@keyframes arrival{from{transform:translateY(7px) rotate(9deg)}}
+}
+@media print{
+.ak-passport{display:grid;grid-template-columns:1fr 2fr;background:white;padding:10px;break-inside:avoid}
+.ak-passport :is(button,form),.ak-passport p:not(.ak-signed){display:none}
+.ak-stamps{grid-template-columns:repeat(3,1fr)}
+.ak-stamps a{max-width:25mm}
+.voy-medals img{width:15mm;height:15mm}
+}

@@ -1,6 +1,6 @@
 export const dir="/images/academie-kerboeuf/recits/";
 export const places=[
- ["plan","L’Académie","classe-mobile","Choisis une porte sur le plan de l’école."],
+ ["plan","L’Académie","classe-mobile","Ouvre une fenêtre pour entrer dans l’école."],
  ["bibliotheque","La bibliothèque","noisette","Explore les rayons de Noisette et garde tes fiches préférées."],
  ["voyage","Le Grand Voyage","esteban","Suis Esteban et Gaston de Marseille jusqu’en Afrique."],
  ["compagnons","Les personnages","amis","Découvre chaque compagnon et relève sa mission."],

@@ -130,7 +130,7 @@ export function LibraryResults({params,notion,session}:{
     }
     return searchResources({ q, level, subject, type, collection });
   }, [notion, q, level, subject, type, collection]);
-  const results=matches.filter(u=>format==="png"?u.png:format==="duo"?u.duo:format==="guide"?u.guide:true);
+  const results=!format?matches:matches.filter(u=>format==="png"?u.png:format==="duo"?u.duo:format==="guide"?u.guide:true);
   const levelName = level ? levelLabel(level) : inferred.level ? levelLabel(inferred.level) : "Tous niveaux";
   const objectsFirst = Boolean(profile?.level);
   const favoriteIds = new Set(activity?.favorites.filter((f) => f.kind === "ressource").map((f) => f.id));
@@ -142,9 +142,9 @@ export function LibraryResults({params,notion,session}:{
       ? results.filter((u) => favoriteIds.has(u.id))
       : results;
 
-  const subjectsHere = RESOURCE_SUBJECTS.filter((s) =>
+  const subjectsHere = useMemo(()=>RESOURCE_SUBJECTS.filter((s) =>
     publishedResources.some((u) => u.subject === s.id && (!level || u.level === level)),
-  );
+  ),[level]);
 
   const viewed = viewing ? getResource(viewing) : undefined;
 

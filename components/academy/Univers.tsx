@@ -33,7 +33,7 @@ export function Frontispiece({count}:{count:number}){
     <div className="ak-heading"><h2 id="ak-paths">À découvrir en classe</h2><i aria-hidden="true"/><Link prefetch={false} href="/pochette">Ma pochette <Icon name="arrow-right" className="size-4"/></Link></div>
     <ul>{paths.map(([img,title,desc,href],i)=><li key={img}>
       <Link href={href} prefetch={false}>
-        <span className="ak-photo"><Image src={"/images/academie-kerboeuf/recits/"+img+".webp"} alt="" width={560} height={360} unoptimized loading="lazy" fetchPriority="low"/><span aria-hidden="true">0{i+1}</span></span>
+        <span className="ak-photo"><Image src={"/images/academie-kerboeuf/recits/mini-"+img+".webp"} alt="" width={560} height={360} unoptimized loading="lazy" fetchPriority="low"/><span aria-hidden="true">0{i+1}</span></span>
         <span className="ak-card-text"><strong>{title}</strong><small>{desc}</small></span>
       </Link>
     </li>)}</ul>
@@ -43,7 +43,7 @@ export function Frontispiece({count}:{count:number}){
 
 export function Chapter({art,label,children}:{art:string;label:string;children:React.ReactNode}){
  return <div className="ak-chapter">
-  <Image src={"/images/academie-kerboeuf/recits/"+art+".webp"} alt="" width={580} height={386} unoptimized loading="eager"/>
+  <Image src={"/images/academie-kerboeuf/recits/mini-"+art+".webp"} alt="" width={580} height={386} unoptimized loading="eager"/>
   <div><p className="ak-label">{label}</p>{children}</div>
  </div>;
 }

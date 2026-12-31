@@ -842,3 +842,9 @@ header a:focus-visible,header button:focus-visible,footer a:focus-visible{outlin
 @media(max-width:480px){.ak-entrance{gap:4px 10px}.ak-entrance>a:first-child{padding:9px;font-size:.85rem}.ak-entrance .ak-shelf{font-size:.82rem}}
 @media(max-width:365px){.ak-mast nav{gap:1px}.ak-mast nav>a:first-child{gap:5px}.ak-mast nav>a:first-child>span:nth-child(2)>span{font-size:10px}}
 @media screen{.ak-home section[aria-labelledby=aujourdhui],.ak-home section[aria-labelledby=diriger],.ak-home section[aria-labelledby=niveaux]{content-visibility:auto;contain-intrinsic-block-size:auto 270px}}
+@media screen {
+  .ak-stops ~ div, .ak-leaf ~ section, #calcul, .ak-tales + section {
+    content-visibility:auto;
+    contain-intrinsic-block-size:auto 320px;
+  }
+}

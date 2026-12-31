@@ -1,4 +1,5 @@
 "use client";
+import {School,Passport,Scenery} from "./Carnet";
 import Image from "next/image";
 import Link from "next/link";
 import {useState,useEffect,useRef} from "react";
@@ -28,7 +29,7 @@ function awardCount(done:string[]){
 }
 function MapSchool({done}:{done:string[]}){
  return <>
-  <div className="voy-school">
+  <School plan={<div className="voy-school">
    <svg role="img" aria-label="Plan de l’école. Cinq chemins relient la cour aux portes illustrées." viewBox="0 0 1100 545" preserveAspectRatio="none">
     <defs>
       <g id="tree"><ellipse cx="0" cy="12" rx="18" ry="7" fill="#466f4438"/><path stroke="#705632" strokeWidth="5" d="M0 14V-15"/><circle cy="-11" r="15" fill="#36705a"/><circle cy="-19" cx="-4" r="11" fill="#6c995d"/></g>
@@ -48,7 +49,7 @@ function MapSchool({done}:{done:string[]}){
    {places.slice(1).map(([id,title,img],i)=><Link prefetch={false} key={id} href={at(id)} className={"voy-door door"+i}>
      <Picture name={img} first/><strong>{title}</strong>
    </Link>)}
-  </div>
+  </div>}/>
   <div className="voy-between"><span>{awardCount(done)} / 4 insignes remportés</span><Link prefetch={false} className="voy-cta" href={at("aventures")}>Rejoindre les aventures →</Link></div>
  </>;
 }
@@ -69,15 +70,24 @@ function Cards({books}:{books:ResourceUnit[]}){
   </article>
  })}</div>
 }
+const wordsFor=new WeakMap<ResourceUnit,string>();
+function keywords(u:ResourceUnit){
+ let value=wordsFor.get(u);
+ if(value===undefined){
+   value=normalize([u.title,u.level,u.domain,u.objective,u.collectionTitle,u.keywords,subjectLabel(u.subject)].join(" "));
+   wordsFor.set(u,value);
+ }
+ return value;
+}
 function Library(){
  const [shelf,setShelf]=useState(""),[level,setLevel]=useState(""),[query,setQuery]=useState(""),[n,setN]=useState(9);
  const terms=normalize(query).split(" ").filter(Boolean);
- const matches=units.filter(u=>(!shelf||u.subject===shelf)&&(!level||level===u.level)&&(!terms.length||terms.every(t=>normalize([u.title,u.level,u.domain,u.objective,u.collectionTitle,u.keywords,subjectLabel(u.subject)].join(" ")).includes(t))));
+ const matches=units.filter(u=>(!shelf||u.subject===shelf)&&(!level||level===u.level)&&(!terms.length||terms.every(t=>keywords(u).includes(t))));
  return <>
- <div className="voy-shelves">{RESOURCE_SUBJECTS.map(s=>{
+ <div className="ak-case"><div className="voy-shelves">{RESOURCE_SUBJECTS.map(s=>{
    const count=units.filter(u=>u.subject===s.id&&(!level||u.level===level)).length;
-   return <button key={s.id} aria-pressed={shelf===s.id} onClick={()=>{setShelf(shelf===s.id?"":s.id);setN(9)}}><Picture name={art[s.id]}/><span>{s.label} <small>({count})</small></span></button>
- })}</div>
+   return <button key={s.id} aria-pressed={shelf===s.id} onClick={()=>{setShelf(shelf===s.id?"":s.id);setN(9)}}><Picture name={"mini-"+art[s.id]}/><span>{s.label} <small>({count})</small></span></button>
+ })}</div></div>
  <div className="voy-filter"><input type="search" value={query} aria-label="Chercher sur les étagères" placeholder="Titre, mot ou notion…" onChange={e=>{setQuery(e.target.value);setN(9)}}/>
  <select value={level} aria-label="Classe" onChange={e=>{setLevel(e.target.value);setN(9)}}><option value="">Tous les niveaux</option>{levels.map(l=><option key={l.id} value={l.id}>{l.label}</option>)}</select>
  <button onClick={()=>{setQuery("");setLevel("");setShelf("");setN(9)}}>Tout afficher</button></div>
@@ -114,7 +124,15 @@ function go(id:string){
 function Journey({done}:{done:string[]}){
  const [step,setStep]=useState(0),[wide,setWide]=useState(false);
  const [city,region,ask,a,b,why,book]=stops[step],id="escale"+step;
- function move(i:number){setStep(i);document.getElementById("carnet")?.focus()}
+ useEffect(()=>{
+   function restore(){
+    const m=/^#escale([0-5])$/.exec(location.hash);
+    if(m){setStep(Number(m[1]));document.getElementById("carnet")?.focus()}
+   }
+   restore();window.addEventListener("hashchange",restore);
+   return ()=>window.removeEventListener("hashchange",restore);
+ },[]);
+ function move(i:number){window.history.replaceState(null,"","#escale"+i);setStep(i);document.getElementById("carnet")?.focus()}
  return <>
  <div className="voy-world">
   <div>
@@ -132,7 +150,7 @@ function Journey({done}:{done:string[]}){
    <div className="voy-stops">{stops.map(([name],i)=><button key={name} onClick={()=>move(i)} aria-pressed={i===step}>{i+1}. {name} {done.includes("escale"+i)?"✓":""}</button>)}</div>
   </div>
   <article id="carnet" tabIndex={-1}>
-   <Picture name={step%2?"gaston":"esteban"} first/>
+   <Scenery step={step}/>
    <small>Étape {step+1} / 6 · {region}</small><h2>{city}</h2>
    <Question key={id} id={id} ask={ask} options={[a,b]} answer={step%2} why={why} complete={done.includes(id)}
     next={()=>{const missing=stops.findIndex((_,i)=>!done.includes("escale"+i));if(missing<0)location.assign(at("cartable")+"#insignes");else move(step<5?step+1:missing)}}/>
@@ -209,6 +227,7 @@ function Bag({done}:{done:string[]}){
  return <>
   <div className="voy-between"><Link prefetch={false} className="voy-cta" href="/pochette">Ma pochette · {list.length} PDF →</Link><a className="voy-link" href="/cartable/index.html">Mes PDF hors connexion →</a>
   <button onClick={()=>window.print()}>Imprimer mon carnet</button></div>
+  <Passport done={done}/>
   <Awards done={done}/>
   <h2>Mes favoris · {liked.length}</h2>
   {!liked.length&&<p>Choisis « ☆ Favori » dans <Link prefetch={false} href={at("bibliotheque")}>la bibliothèque</Link> pour retrouver une fiche ici.</p>}
