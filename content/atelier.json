@@ -1,0 +1,4697 @@
+[
+  {
+    "id": "fonds-img-aller-au-present",
+    "title": "Aller au présent",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Choisir la forme du verbe aller qui convient au sujet.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/aller-au-present.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG exercices verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/aller-au-present.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-passe-present-ou-futur",
+    "title": "Passé, présent ou futur ?",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Classer des actions dans le temps.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/passe-present-ou-futur.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG exercices verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/passe-present-ou-futur.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-trouver-linfinitif",
+    "title": "Trouver l’infinitif",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Retrouver la forme du verbe donnée dans le dictionnaire.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/trouver-linfinitif.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG exercices verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/trouver-linfinitif.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-etre-avoir-ou-aller",
+    "title": "Être, avoir ou aller ?",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Distinguer trois verbes au présent.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/etre-avoir-ou-aller.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG exercices verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/etre-avoir-ou-aller.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-decouvrir-limparfait",
+    "title": "Découvrir l’imparfait",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Reconnaître et employer quelques formes de l’imparfait.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/decouvrir-limparfait.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG lecon verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/decouvrir-limparfait.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-avoir-au-present",
+    "title": "Avoir au présent",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Accorder le verbe avoir avec son sujet.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/avoir-au-present.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG Esteban Gaston exercices verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/avoir-au-present.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-etre-au-present",
+    "title": "Être au présent",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Employer les six formes du verbe être.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/etre-au-present.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG exercices verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/etre-au-present.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-distinguer-etre-et-avoir",
+    "title": "Distinguer être et avoir",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Identifier le verbe conjugué et retrouver son infinitif.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/distinguer-etre-et-avoir.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-verbes-en-action"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les verbes en action A5 PDF PNG lecon verbe A5",
+    "collectionTitle": "Les verbes en action",
+    "preview": "/atelier/images/distinguer-etre-et-avoir.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-accorder-le-determinant",
+    "title": "Accorder le déterminant",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Accorder le déterminant en genre et en nombre.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/accorder-le-determinant.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-dans-la-phrase"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Dans la phrase A5 PDF PNG exercices A5",
+    "collectionTitle": "Dans la phrase",
+    "preview": "/atelier/images/accorder-le-determinant.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-former-le-pluriel",
+    "title": "Former le pluriel",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Faire varier le nombre du déterminant et du nom.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/former-le-pluriel.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-dans-la-phrase"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Dans la phrase A5 PDF PNG lecon A5",
+    "collectionTitle": "Dans la phrase",
+    "preview": "/atelier/images/former-le-pluriel.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-enquete-sur-la-phrase",
+    "title": "Enquête sur la phrase",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Repérer la phrase, le déterminant, le nom et le verbe.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/enquete-sur-la-phrase.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-dans-la-phrase"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Dans la phrase A5 PDF PNG exercices A5",
+    "collectionTitle": "Dans la phrase",
+    "preview": "/atelier/images/enquete-sur-la-phrase.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-singulier-ou-pluriel",
+    "title": "Singulier ou pluriel ?",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Identifier le nombre d’un groupe nominal.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/singulier-ou-pluriel.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-dans-la-phrase"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Dans la phrase A5 PDF PNG exercices A5",
+    "collectionTitle": "Dans la phrase",
+    "preview": "/atelier/images/singulier-ou-pluriel.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-du-pluriel-au-singulier",
+    "title": "Du pluriel au singulier",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Transformer les groupes nominaux au singulier.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/du-pluriel-au-singulier.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-dans-la-phrase"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Dans la phrase A5 PDF PNG exercices A5",
+    "collectionTitle": "Dans la phrase",
+    "preview": "/atelier/images/du-pluriel-au-singulier.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-trois-types-de-phrases",
+    "title": "Trois types de phrases",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Différencier les types déclaratif, interrogatif et impératif.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/trois-types-de-phrases.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-dans-la-phrase"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Dans la phrase A5 PDF PNG lecon A5",
+    "collectionTitle": "Dans la phrase",
+    "preview": "/atelier/images/trois-types-de-phrases.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-trouver-le-sujet",
+    "title": "Trouver le sujet",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Repérer le sujet d’un verbe d’action.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/trouver-le-sujet.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-dans-la-phrase"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Dans la phrase A5 PDF PNG lecon A5",
+    "collectionTitle": "Dans la phrase",
+    "preview": "/atelier/images/trouver-le-sujet.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-la-carte-oubliee",
+    "title": "La carte oubliée",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Retrouver un renseignement dans un récit et justifier sa réponse.",
+    "files": [
+      {
+        "type": "texte",
+        "href": "/atelier/images/la-carte-oubliee.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-esteban-et-gaston-la-carte-oubliee"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Esteban et Gaston · La carte oubliée A5 PDF PNG Esteban Gaston texte Esteban Gaston épisode 17 A5",
+    "collectionTitle": "Esteban et Gaston · La carte oubliée",
+    "preview": "/atelier/images/la-carte-oubliee.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-le-symbole-du-vieux-livre",
+    "title": "Le symbole du vieux livre",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Retrouver un renseignement dans un récit et justifier sa réponse.",
+    "files": [
+      {
+        "type": "texte",
+        "href": "/atelier/images/le-symbole-du-vieux-livre.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-esteban-et-gaston-la-carte-oubliee"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Esteban et Gaston · La carte oubliée A5 PDF PNG Esteban Gaston texte Esteban Gaston épisode 18 A5",
+    "collectionTitle": "Esteban et Gaston · La carte oubliée",
+    "preview": "/atelier/images/le-symbole-du-vieux-livre.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-la-boite-cachee",
+    "title": "La boîte cachée",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Retrouver un renseignement dans un récit et justifier sa réponse.",
+    "files": [
+      {
+        "type": "texte",
+        "href": "/atelier/images/la-boite-cachee.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-esteban-et-gaston-la-carte-oubliee"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Esteban et Gaston · La carte oubliée A5 PDF PNG Esteban Gaston texte Esteban Gaston épisode 19 A5",
+    "collectionTitle": "Esteban et Gaston · La carte oubliée",
+    "preview": "/atelier/images/la-boite-cachee.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-le-secret-de-la-boite",
+    "title": "Le secret de la boîte",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Retrouver un renseignement dans un récit et justifier sa réponse.",
+    "files": [
+      {
+        "type": "texte",
+        "href": "/atelier/images/le-secret-de-la-boite.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-esteban-et-gaston-la-carte-oubliee"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Esteban et Gaston · La carte oubliée A5 PDF PNG Esteban Gaston texte Esteban Gaston épisode 20 A5",
+    "collectionTitle": "Esteban et Gaston · La carte oubliée",
+    "preview": "/atelier/images/le-secret-de-la-boite.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-jouer-avec-les-lettres",
+    "title": "Jouer avec les lettres",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Discriminer des syllabes et reconnaître les mots dans deux écritures.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/jouer-avec-les-lettres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-lire-pas-a-pas"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Lire pas à pas A5 PDF PNG exercices A5",
+    "collectionTitle": "Lire pas à pas",
+    "preview": "/atelier/images/jouer-avec-les-lettres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-lire-avec-precision",
+    "title": "Lire avec précision",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Lire des mots isolés puis des phrases avec précision.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/lire-avec-precision.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-lire-pas-a-pas"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Lire pas à pas A5 PDF PNG atelier A5",
+    "collectionTitle": "Lire pas à pas",
+    "preview": "/atelier/images/lire-avec-precision.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-objets-de-la-classe",
+    "title": "Les objets de la classe",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/les-objets-de-la-classe.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/les-objets-de-la-classe.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-dans-ma-boite",
+    "title": "Dans ma boîte",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/dans-ma-boite.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/dans-ma-boite.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-sur-le-chemin-de-lecole",
+    "title": "Sur le chemin de l’école",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/sur-le-chemin-de-lecole.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/sur-le-chemin-de-lecole.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-une-carte-secrete",
+    "title": "Une carte secrète",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/une-carte-secrete.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/une-carte-secrete.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-un-signal",
+    "title": "Un signal",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/un-signal.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/un-signal.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-au-marche",
+    "title": "Au marché",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/au-marche.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/au-marche.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-dans-le-jardin",
+    "title": "Dans le jardin",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/dans-le-jardin.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/dans-le-jardin.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-sur-une-branche",
+    "title": "Sur une branche",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Copier en cursive en respectant les espaces entre les mots.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/sur-une-branche.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/sur-une-branche.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-bilan-des-nombres-a-deux-chiffres",
+    "title": "Bilan des nombres à deux chiffres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Lire, décomposer, comparer et additionner des nombres à deux chiffres.",
+    "files": [
+      {
+        "type": "evaluation",
+        "href": "/atelier/images/bilan-des-nombres-a-deux-chiffres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG evaluation additions A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/bilan-des-nombres-a-deux-chiffres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-retenues-pas-a-pas",
+    "title": "Les retenues pas à pas",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Poser des additions en alignant les dizaines et les unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/les-retenues-pas-a-pas.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices additions A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/les-retenues-pas-a-pas.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-une-dizaine-de-plus",
+    "title": "Une dizaine de plus",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Poser des additions en alignant les dizaines et les unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/une-dizaine-de-plus.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices additions A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/une-dizaine-de-plus.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-des-additions-a-verifier",
+    "title": "Des additions à vérifier",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Poser des additions en alignant les dizaines et les unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/des-additions-a-verifier.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices additions A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/des-additions-a-verifier.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-calculer-en-colonnes",
+    "title": "Calculer en colonnes",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Poser des additions en alignant les dizaines et les unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/calculer-en-colonnes.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices additions A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/calculer-en-colonnes.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-completer-une-addition",
+    "title": "Compléter une addition",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Poser des additions en alignant les dizaines et les unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/completer-une-addition.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices additions A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/completer-une-addition.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-calcul-en-autonomie",
+    "title": "Calcul en autonomie",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Poser des additions en alignant les dizaines et les unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/calcul-en-autonomie.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices additions A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/calcul-en-autonomie.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-nombres-et-les-calculs",
+    "title": "Les nombres et les calculs",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Réinvestir les petits calculs et les décompositions.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/les-nombres-et-les-calculs.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/les-nombres-et-les-calculs.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-comprendre-la-retenue",
+    "title": "Comprendre la retenue",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Comprendre pourquoi dix unités deviennent une dizaine.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/comprendre-la-retenue.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG lecon A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/comprendre-la-retenue.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-enlever-et-comparer",
+    "title": "Enlever et comparer",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Utiliser une soustraction pour trouver un reste ou un écart.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/enlever-et-comparer.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG lecon A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/enlever-et-comparer.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-former-dix-avec-deux-nombres",
+    "title": "Former dix avec deux nombres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Retrouver les couples de nombres dont la somme est dix.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/former-dix-avec-deux-nombres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/former-dix-avec-deux-nombres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-reperer-un-angle-droit",
+    "title": "Repérer un angle droit",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Contrôler un angle droit avec une équerre.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/reperer-un-angle-droit.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-formes-et-mesures"
+    ],
+    "domain": "Géométrie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Formes et mesures A5 PDF PNG exercices A5",
+    "collectionTitle": "Formes et mesures",
+    "preview": "/atelier/images/reperer-un-angle-droit.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-nommer-les-figures",
+    "title": "Nommer les figures",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Identifier carré, rectangle, cercle et triangle.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/nommer-les-figures.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-formes-et-mesures"
+    ],
+    "domain": "Géométrie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Formes et mesures A5 PDF PNG exercices A5",
+    "collectionTitle": "Formes et mesures",
+    "preview": "/atelier/images/nommer-les-figures.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-plier-pour-verifier-la-symetrie",
+    "title": "Plier pour vérifier la symétrie",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Vérifier qu’un pli peut former un axe de symétrie.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/plier-pour-verifier-la-symetrie.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-formes-et-mesures"
+    ],
+    "domain": "Géométrie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Formes et mesures A5 PDF PNG atelier A5",
+    "collectionTitle": "Formes et mesures",
+    "preview": "/atelier/images/plier-pour-verifier-la-symetrie.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-euros-et-centimes",
+    "title": "Euros et centimes",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Comprendre que cent centimes valent un euro.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/euros-et-centimes.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-au-petit-marche"
+    ],
+    "domain": "Monnaie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Au petit marché A5 PDF PNG lecon A5",
+    "collectionTitle": "Au petit marché",
+    "preview": "/atelier/images/euros-et-centimes.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-compter-la-monnaie",
+    "title": "Compter la monnaie",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Additionner des pièces de même unité.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/compter-la-monnaie.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-au-petit-marche"
+    ],
+    "domain": "Monnaie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Au petit marché A5 PDF PNG exercices A5",
+    "collectionTitle": "Au petit marché",
+    "preview": "/atelier/images/compter-la-monnaie.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-monnaie-en-autonomie",
+    "title": "Monnaie en autonomie",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Composer une somme et déterminer ce qui reste.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/monnaie-en-autonomie.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-au-petit-marche"
+    ],
+    "domain": "Monnaie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Au petit marché A5 PDF PNG exercices A5",
+    "collectionTitle": "Au petit marché",
+    "preview": "/atelier/images/monnaie-en-autonomie.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-achats-de-gaston",
+    "title": "Les achats de Gaston",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Choisir une somme suffisante pour payer un achat.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/les-achats-de-gaston.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-au-petit-marche"
+    ],
+    "domain": "Monnaie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Au petit marché A5 PDF PNG exercices A5",
+    "collectionTitle": "Au petit marché",
+    "preview": "/atelier/images/les-achats-de-gaston.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-payer-le-prix-exact",
+    "title": "Payer le prix exact",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Trouver les pièces et billets nécessaires pour payer un prix.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/payer-le-prix-exact.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-au-petit-marche"
+    ],
+    "domain": "Monnaie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Au petit marché A5 PDF PNG exercices A5",
+    "collectionTitle": "Au petit marché",
+    "preview": "/atelier/images/payer-le-prix-exact.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-mesurer-a-la-regle",
+    "title": "Mesurer à la règle",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Mesurer et tracer des segments en centimètres. Imprimer le PDF à taille réelle. Vérifier que le segment B mesure 6 cm.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/mesurer-a-la-regle.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-formes-et-mesures"
+    ],
+    "domain": "Longueurs",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Formes et mesures A5 PDF PNG exercices A5",
+    "collectionTitle": "Formes et mesures",
+    "preview": "/atelier/images/mesurer-a-la-regle.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-tracer-et-comparer",
+    "title": "Tracer et comparer",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Mesurer et tracer des segments en centimètres. Imprimer le PDF à taille réelle. Vérifier que le segment B mesure 6 cm.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/tracer-et-comparer.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-formes-et-mesures"
+    ],
+    "domain": "Longueurs",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Formes et mesures A5 PDF PNG exercices A5",
+    "collectionTitle": "Formes et mesures",
+    "preview": "/atelier/images/tracer-et-comparer.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-le-defi-des-longueurs",
+    "title": "Le défi des longueurs",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Mesurer et tracer des segments en centimètres. Imprimer le PDF à taille réelle. Vérifier que le segment B mesure 6 cm.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/le-defi-des-longueurs.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-formes-et-mesures"
+    ],
+    "domain": "Longueurs",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Formes et mesures A5 PDF PNG exercices A5",
+    "collectionTitle": "Formes et mesures",
+    "preview": "/atelier/images/le-defi-des-longueurs.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-le-zero-de-la-regle",
+    "title": "Le zéro de la règle",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Mesurer et tracer des segments en centimètres. Imprimer le PDF à taille réelle. Vérifier que le segment B mesure 6 cm.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/le-zero-de-la-regle.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-formes-et-mesures"
+    ],
+    "domain": "Longueurs",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Formes et mesures A5 PDF PNG exercices A5",
+    "collectionTitle": "Formes et mesures",
+    "preview": "/atelier/images/le-zero-de-la-regle.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-decouvrir-la-centaine",
+    "title": "Découvrir la centaine",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Comprendre le groupement de dix dizaines en une centaine.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/images/decouvrir-la-centaine.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG lecon A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/decouvrir-la-centaine.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-autour-de-cent",
+    "title": "Autour de cent",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Lire et décomposer des nombres proches de cent.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/autour-de-cent.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/autour-de-cent.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-comparer-les-nombres",
+    "title": "Comparer les nombres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Comparer les dizaines avant les unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/comparer-les-nombres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/comparer-les-nombres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-ranger-des-nombres",
+    "title": "Ranger des nombres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Ranger des nombres du plus petit au plus grand.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/ranger-des-nombres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/ranger-des-nombres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-decomposer-en-dizaines-et-unites",
+    "title": "Décomposer en dizaines et unités",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Décomposer un nombre en dizaines et unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/decomposer-en-dizaines-et-unites.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/decomposer-en-dizaines-et-unites.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-jouer-avec-les-petits-nombres",
+    "title": "Jouer avec les petits nombres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Compléter des suites et calculer jusqu’à dix.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/jouer-avec-les-petits-nombres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-laboratoire-des-nombres"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le laboratoire des nombres A5 PDF PNG exercices A5",
+    "collectionTitle": "Le laboratoire des nombres",
+    "preview": "/atelier/images/jouer-avec-les-petits-nombres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-billes-et-les-livres",
+    "title": "Les billes et les livres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Choisir entre addition et soustraction pour résoudre un problème.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/les-billes-et-les-livres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-enquetes-de-gaston"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les enquêtes de Gaston A5 PDF PNG Esteban Gaston exercices additions A5",
+    "collectionTitle": "Les enquêtes de Gaston",
+    "preview": "/atelier/images/les-billes-et-les-livres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-collections-des-deux-amis",
+    "title": "Les collections des deux amis",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Choisir entre addition et soustraction pour résoudre un problème.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/les-collections-des-deux-amis.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-les-enquetes-de-gaston"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Les enquêtes de Gaston A5 PDF PNG Esteban Gaston exercices additions A5",
+    "collectionTitle": "Les enquêtes de Gaston",
+    "preview": "/atelier/images/les-collections-des-deux-amis.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-dans-quel-ordre",
+    "title": "Dans quel ordre ?",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Ranger des événements selon leur chronologie.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/dans-quel-ordre.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-une-journee-avec-esteban"
+    ],
+    "domain": "Le temps et l’espace",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Une journée avec Esteban A5 PDF PNG exercices A5",
+    "collectionTitle": "Une journée avec Esteban",
+    "preview": "/atelier/images/dans-quel-ordre.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-le-calendrier-doctobre-2026",
+    "title": "Le calendrier d’octobre 2026",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Utiliser un jour repère pour trouver une date.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/le-calendrier-doctobre-2026.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-une-journee-avec-esteban"
+    ],
+    "domain": "Le temps et l’espace",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Une journée avec Esteban A5 PDF PNG Esteban Gaston exercices A5",
+    "collectionTitle": "Une journée avec Esteban",
+    "preview": "/atelier/images/le-calendrier-doctobre-2026.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-a-gauche-ou-a-droite",
+    "title": "À gauche ou à droite ?",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Repérer des positions sur une ligne orientée.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/images/a-gauche-ou-a-droite.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-une-journee-avec-esteban"
+    ],
+    "domain": "Le temps et l’espace",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Une journée avec Esteban A5 PDF PNG exercices A5",
+    "collectionTitle": "Une journée avec Esteban",
+    "preview": "/atelier/images/a-gauche-ou-a-droite.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-mon-animal-fantastique",
+    "title": "Mon animal fantastique",
+    "level": "ce1",
+    "subject": "arts",
+    "objective": "Combiner des formes animales et imaginer un habitat.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/mon-animal-fantastique.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-latelier-des-creatures"
+    ],
+    "domain": "Arts plastiques",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "L’atelier des créatures A5 PDF PNG atelier A5",
+    "collectionTitle": "L’atelier des créatures",
+    "preview": "/atelier/images/mon-animal-fantastique.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-rimes-du-voyage",
+    "title": "Les rimes du voyage",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Repérer des rimes et composer deux vers à partir du voyage d’Esteban et Gaston.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/les-rimes-du-voyage.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-lire-pas-a-pas"
+    ],
+    "domain": "Poésie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Lire pas à pas A5 PDF PNG Esteban Gaston atelier A5",
+    "collectionTitle": "Lire pas à pas",
+    "preview": "/atelier/images/les-rimes-du-voyage.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-img-les-lettres-de-lalphabet",
+    "title": "Les lettres de l’alphabet",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Écrire des lettres minuscules et majuscules en cursive à partir du modèle du professeur.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/images/les-lettres-de-lalphabet.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-le-carnet-de-copie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Le carnet de copie A5 PDF PNG atelier A5",
+    "collectionTitle": "Le carnet de copie",
+    "preview": "/atelier/images/les-lettres-de-lalphabet.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-cm-portrait-felix",
+    "title": "Qui est Félix ?",
+    "level": "cm2",
+    "subject": "francais",
+    "objective": "Relever des indices dans un portrait et justifier une réponse.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/portrait-felix.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "felix-hector"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes Félix et Hector au CM2 Je suis Félix, un lynx de CM2. Je joue au badminton et je dévore des récits d’aventure. Dans ma chambre, les maquettes côtoient les cartes et les carnets d’indices. Face à une énigme difficile, je note mes essais et je change de stratégie. Un jour, je voudrais construire un village miniature. A5",
+    "collectionTitle": "Félix et Hector au CM2",
+    "preview": "/atelier/cm2/portrait-felix.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-atelier-hector",
+    "title": "L’atelier d’Hector",
+    "level": "cm2",
+    "subject": "maths",
+    "objective": "Calculer une somme et contrôler sa vraisemblance.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/atelier-hector.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "felix-hector"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes Félix et Hector au CM2 Hector le castor prépare un atelier de construction. Il reçoit 1 235 planchettes, puis 2 456 autres. Félix annonce un total de 3 091. Hector lui demande de vérifier. A5",
+    "collectionTitle": "Félix et Hector au CM2",
+    "preview": "/atelier/cm2/atelier-hector.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-etiquettes",
+    "title": "Les étiquettes du musée",
+    "level": "cm2",
+    "subject": "maths",
+    "objective": "Passer des chiffres aux lettres et repérer une classe oubliée.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/etiquettes.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "felix-hector"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes Félix et Hector au CM2 Félix écrit les étiquettes d’une exposition. Lis chaque nombre par classes avant de l’aider. A5",
+    "collectionTitle": "Félix et Hector au CM2",
+    "preview": "/atelier/cm2/etiquettes.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-chiffre-place",
+    "title": "Chaque chiffre à sa place",
+    "level": "cm2",
+    "subject": "maths",
+    "objective": "Décomposer un entier selon la position des chiffres.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/chiffre-place.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "felix-hector"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes Félix et Hector au CM2 Hector décompose un nombre en additionnant les valeurs de ses chiffres non nuls. 845 000 = 800 000 + 40 000 + 5 000 A5",
+    "collectionTitle": "Félix et Hector au CM2",
+    "preview": "/atelier/cm2/chiffre-place.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-reserves",
+    "title": "La carte des réserves",
+    "level": "cm2",
+    "subject": "maths",
+    "objective": "Comparer, ranger et encadrer de grands nombres.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/reserves.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "felix-hector"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes Félix et Hector au CM2 Voici les superficies de quatre réserves imaginaires. Pins  4 479 000 ha      ·      Lacs  4 196 000 ha Dunes  2 870 000 ha   ·      Îles  4 500 000 ha A5",
+    "collectionTitle": "Félix et Hector au CM2",
+    "preview": "/atelier/cm2/reserves.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-carnet-indices",
+    "title": "Le carnet d’indices",
+    "level": "cm2",
+    "subject": "francais",
+    "objective": "Sélectionner et organiser les informations essentielles.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/carnet-indices.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "felix-hector"
+    ],
+    "domain": "Méthodologie",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes Félix et Hector au CM2 Félix prépare une maquette du quartier pour vendredi. Mardi, il emprunte un livre sur les oiseaux. Mercredi, il découpe les maisons en carton. Jeudi, il les colle sur le plan avant de tracer les rues. A5",
+    "collectionTitle": "Félix et Hector au CM2",
+    "preview": "/atelier/cm2/carnet-indices.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-cerf-volant",
+    "title": "Le cerf-volant perdu",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Identifier le lieu, le moment et la cause d’une action.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/cerf-volant.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Ce matin, un petit renard entre dans le parc. Il porte un imperméable car il pleut. Il cherche son cerf-volant rouge. Soudain, il aperçoit une longue ficelle dans les branches du grand chêne. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/cerf-volant.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-cle-du-pont",
+    "title": "La clé du pont",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Écrire la suite cohérente d’un récit court.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/cle-du-pont.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Écriture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Un petit renard marche près d’un pont. Dans l’herbe, il voit une clé dorée. Il la ramasse et regarde autour de lui. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/cle-du-pont.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-mots-renard",
+    "title": "Le renard court",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Identifier le déterminant, le nom et le verbe.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/mots-renard.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Le renard court. Une grenouille saute. Les oiseaux chantent. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/mots-renard.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-temps-renard",
+    "title": "La traversée du renard",
+    "level": "ce2",
+    "subject": "francais",
+    "objective": "Transformer une phrase en changeant le temps et le nombre.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/temps-renard.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Conjugaison",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Aujourd’hui, le petit renard traverse la forêt. Le verbe « traverser » est au présent. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/temps-renard.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-mots-foret",
+    "title": "Les mots de la forêt",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Classer des mots selon leur sens.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/mots-foret.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie renard  ·  chêne  ·  clairière  ·  écureuil sentier  ·  fougère  ·  automne  ·  hiver A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/mots-foret.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-genres",
+    "title": "À la bibliothèque",
+    "level": "ce2",
+    "subject": "francais",
+    "objective": "Reconnaître un conte, un documentaire et une scène de théâtre.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/genres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Lecture",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie A. Il était une fois un renard qui parlait aux étoiles. B. Le renard est un mammifère. Il nourrit ses petits avec son lait. C. LE RENARD (à voix basse) — Qui est là ? LA CHOUETTE — C’est moi ! A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/genres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-cubes",
+    "title": "Les cubes de Gaston",
+    "level": "cp",
+    "subject": "maths",
+    "objective": "Relier une addition et une soustraction.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/cubes.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Gaston a 5 cubes. Il reçoit 3 cubes. Prends des cubes pour faire comme lui. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/cubes.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-dizaine",
+    "title": "Un paquet de dix",
+    "level": "cp",
+    "subject": "maths",
+    "objective": "Grouper des objets par dix et repérer les unités restantes.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/dizaine.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Prends 14 jetons. Fais un paquet de 10. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/dizaine.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-centaine",
+    "title": "Le nombre 132",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Distinguer centaines, dizaines et unités.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/centaine.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Une plaque vaut 100. Une barre vaut 10. Un cube vaut 1. Lina prend une plaque, trois barres et deux cubes. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/centaine.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-calcul-astuce",
+    "title": "Ajouter en deux étapes",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Décomposer le second terme pour calculer mentalement.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/calcul-astuce.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Gaston calcule 27 + 15. Il ajoute d’abord 10, puis 5. 27 + 10 = 37          37 + 5 = 42 A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/calcul-astuce.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-doubles",
+    "title": "Doubler deux fois",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Identifier une règle de calcul et la poursuivre.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/doubles.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Félix cherche la suite qui double à chaque étape. A.   2, 4, 6      /      B.   2, 5, 8      /      C.   2, 4, 8 A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/doubles.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-bibliotheque",
+    "title": "Les livres de la classe",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Identifier les données utiles et écrire une phrase de réponse.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/bibliotheque.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Dans la bibliothèque, il y a 24 livres. Félix ajoute 8 livres sur les étagères. Combien y a-t-il de livres maintenant ? A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/bibliotheque.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-minibus",
+    "title": "La sortie de la classe",
+    "level": "ce2",
+    "subject": "maths",
+    "objective": "Justifier le nombre de véhicules nécessaires.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/minibus.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Pour une sortie, 22 élèves doivent monter dans des minibus. Chaque minibus peut accueillir 8 élèves. Les adultes disposent de places séparées. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/minibus.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-potager",
+    "title": "Les plants du potager",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Comparer deux longueurs et calculer un écart.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/potager.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Mesures",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Le premier plant mesure 35 cm. Le second mesure 50 cm. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/potager.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-regle",
+    "title": "La règle d’Esteban",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Tracer des segments à la règle graduée.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/regle.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Géométrie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Utilise ta règle. Aligne le zéro sur le point de départ. Marque l’autre extrémité avant de tracer. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/regle.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-territoires",
+    "title": "De l’école à la région",
+    "level": "cm1",
+    "subject": "hg-emc",
+    "objective": "Distinguer plusieurs échelles géographiques.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/territoires.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Géographie",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie L’école de Mila se trouve dans le quartier du Parc. Ce quartier appartient à une ville. La ville fait partie d’une région. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/territoires.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-cycle-eau",
+    "title": "Le voyage de l’eau",
+    "level": "cm1",
+    "subject": "sciences",
+    "objective": "Relier évaporation, condensation et précipitations.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/cycle-eau.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "L’eau",
+    "cycle": "Cycle 3",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Sous l’effet de la chaleur, une partie de l’eau du lac s’évapore. Quand l’air humide se refroidit, de la vapeur d’eau se condense en minuscules gouttelettes. Elles forment un nuage. Certaines grossissent et tombent sous forme de pluie. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/cycle-eau.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-cm-lumiere",
+    "title": "Une plante dans le noir",
+    "level": "ce2",
+    "subject": "sciences",
+    "objective": "Repérer la seule condition qui change dans une expérience.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/cm2/lumiere.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "scenes-academie"
+    ],
+    "domain": "Le vivant",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Fiche A5 PNG PDF 15 minutes La classe de l’Académie Gaston compare deux jeunes plants identiques. Il leur donne autant d’eau, la même terre et la même température. Le plant A reçoit la lumière du jour. Le plant B reste dans le noir. Après quelques jours, les feuilles du plant B pâlissent. A5",
+    "collectionTitle": "La classe de l’Académie",
+    "preview": "/atelier/cm2/lumiere.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true,
+    "couleur": true
+  },
+  {
+    "id": "fonds-pdf-laccord-sujet-verbe",
+    "title": "L’accord sujet-verbe",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Accorder le verbe avec le sujet.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/laccord-sujet-verbe.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/laccord-sujet-verbe.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-decouvrir-ladjectif",
+    "title": "Découvrir l’adjectif",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Repérer le mot qui précise le nom.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/decouvrir-ladjectif.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/decouvrir-ladjectif.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-le-determinant-et-le-nom",
+    "title": "Le déterminant et le nom",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Associer déterminants et noms.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/le-determinant-et-le-nom.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/le-determinant-et-le-nom.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-masculin-et-feminin",
+    "title": "Masculin et féminin",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Classer des noms selon leur genre.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/masculin-et-feminin.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/masculin-et-feminin.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-completer-le-groupe-nominal",
+    "title": "Compléter le groupe nominal",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Changer le nombre du groupe nominal.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/completer-le-groupe-nominal.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/completer-le-groupe-nominal.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-linfinitif-du-verbe",
+    "title": "L’infinitif du verbe",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Retrouver l’infinitif d’un verbe conjugué.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/linfinitif-du-verbe.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/linfinitif-du-verbe.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-la-majuscule-et-le-point",
+    "title": "La majuscule et le point",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Ponctuer une phrase déclarative.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/la-majuscule-et-le-point.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Esteban A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/la-majuscule-et-le-point.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-le-genre-des-noms",
+    "title": "Le genre des noms",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Évaluer la reconnaissance du genre.",
+    "files": [
+      {
+        "type": "evaluation",
+        "href": "/atelier/pdf/le-genre-des-noms.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Évaluation A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/le-genre-des-noms.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-former-le-pluriel-des-noms",
+    "title": "Former le pluriel des noms",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Repérer les noms qui changent au pluriel.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/former-le-pluriel-des-noms.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/former-le-pluriel-des-noms.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-une-phrase-complete",
+    "title": "Une phrase complète",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Repérer et produire une phrase complète.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/une-phrase-complete.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/une-phrase-complete.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-reconnaitre-un-nom",
+    "title": "Reconnaître un nom",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Identifier des noms communs et propres.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/reconnaitre-un-nom.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/reconnaitre-un-nom.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-singulier-ou-pluriel",
+    "title": "Singulier ou pluriel",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Identifier le nombre d’un nom.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/singulier-ou-pluriel.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grammaire"
+    ],
+    "domain": "Grammaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Grammaire",
+    "preview": "/atelier/pdf/singulier-ou-pluriel.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-choisir-entre-e-et-er",
+    "title": "Choisir entre é et er",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Distinguer infinitif et participe passé.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/choisir-entre-e-et-er.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/choisir-entre-e-et-er.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-g-ou-ge-pour-le-son-de-girafe",
+    "title": "G ou ge pour le son de girafe",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Conserver le son de g devant a et o.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/g-ou-ge-pour-le-son-de-girafe.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/g-ou-ge-pour-le-son-de-girafe.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-mots-invariables",
+    "title": "Les mots invariables",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Mémoriser des mots invariables.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-mots-invariables.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/les-mots-invariables.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-m-devant-m-b-ou-p",
+    "title": "M devant m, b ou p",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Repérer la lettre qui suit m.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/m-devant-m-b-ou-p.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/m-devant-m-b-ou-p.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-dans-le-sac-de-gaston",
+    "title": "Dans le sac de Gaston",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Choisir m ou n dans des mots courants.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/dans-le-sac-de-gaston.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Gaston A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/dans-le-sac-de-gaston.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-le-pluriel-en-s",
+    "title": "Le pluriel en s",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Écrire les marques du pluriel.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/le-pluriel-en-s.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/le-pluriel-en-s.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-la-regle-du-m-en-contexte",
+    "title": "La règle du m en contexte",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Appliquer une régularité orthographique.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/la-regle-du-m-en-contexte.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/la-regle-du-m-en-contexte.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-entre-deux-voyelles-s-ou-ss",
+    "title": "Entre deux voyelles, s ou ss",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Choisir s ou ss selon le son entendu.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/entre-deux-voyelles-s-ou-ss.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-orthographe"
+    ],
+    "domain": "Orthographe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Orthographe",
+    "preview": "/atelier/pdf/entre-deux-voyelles-s-ou-ss.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-choisir-le-mot-precis",
+    "title": "Choisir le mot précis",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Relever des précisions dans un texte.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/choisir-le-mot-precis.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/choisir-le-mot-precis.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-classer-les-mots",
+    "title": "Classer les mots",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Regrouper des mots par catégorie.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/classer-les-mots.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/classer-les-mots.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-des-mots-nouveaux-a-lecole",
+    "title": "Des mots nouveaux à l’école",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Associer un mot à une définition.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/des-mots-nouveaux-a-lecole.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/des-mots-nouveaux-a-lecole.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-le-pont-de-bois",
+    "title": "Le pont de bois",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Déduire le sens de prudemment.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/le-pont-de-bois.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/le-pont-de-bois.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-etre-aux-anges",
+    "title": "Être aux anges",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Comprendre une expression imagée.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/etre-aux-anges.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/etre-aux-anges.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-la-famille-de-lire",
+    "title": "La famille de lire",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Relier des mots de la même famille.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/la-famille-de-lire.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston Rosa A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/la-famille-de-lire.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-liens-entre-les-mots",
+    "title": "Les liens entre les mots",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Évaluer familles de mots, synonymes et contraires.",
+    "files": [
+      {
+        "type": "evaluation",
+        "href": "/atelier/pdf/les-liens-entre-les-mots.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Évaluation A5 PNG PDF Rosa A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/les-liens-entre-les-mots.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-mots-contraires",
+    "title": "Les mots contraires",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Comprendre la notion de sens opposé.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-mots-contraires.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/les-mots-contraires.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-synonymes",
+    "title": "Les synonymes",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Reconnaître deux mots de sens proche.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-synonymes.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Gaston Rosa A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/les-synonymes.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-deux-familles-de-mots",
+    "title": "Deux familles de mots",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Classer les mots par famille.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/deux-familles-de-mots.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/deux-familles-de-mots.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-ranger-les-mots-de-a-a-z",
+    "title": "Ranger les mots de A à Z",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Comparer la première lettre différente.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/ranger-les-mots-de-a-a-z.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/ranger-les-mots-de-a-a-z.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-lordre-alphabetique",
+    "title": "L’ordre alphabétique",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Utiliser l’alphabet pour classer des mots.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/lordre-alphabetique.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/lordre-alphabetique.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-dans-le-couloir",
+    "title": "Dans le couloir",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Comprendre un adverbe grâce au contexte.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/dans-le-couloir.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/dans-le-couloir.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-synonymes-ou-contraires",
+    "title": "Synonymes ou contraires",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Distinguer sens proches et sens opposés.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/synonymes-ou-contraires.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Gaston Rosa A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/synonymes-ou-contraires.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-le-livre-et-le-carnet",
+    "title": "Le livre et le carnet",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Trouver un contraire dans un texte.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/le-livre-et-le-carnet.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/le-livre-et-le-carnet.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-le-livre-retrouve",
+    "title": "Le livre retrouvé",
+    "level": "ce1",
+    "subject": "francais",
+    "objective": "Trouver un synonyme dans un texte.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/le-livre-retrouve.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vocabulaire"
+    ],
+    "domain": "Vocabulaire",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Vocabulaire",
+    "preview": "/atelier/pdf/le-livre-retrouve.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-laddition-sans-retenue",
+    "title": "L’addition sans retenue",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Poser une addition en colonnes.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/laddition-sans-retenue.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-calcul"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Calcul",
+    "preview": "/atelier/pdf/laddition-sans-retenue.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-calculer-de-tete",
+    "title": "Calculer de tête",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Utiliser les doubles et le passage par 10.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/calculer-de-tete.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-calcul"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Calcul",
+    "preview": "/atelier/pdf/calculer-de-tete.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-complements-a-10",
+    "title": "Les compléments à 10",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Trouver le nombre qui manque pour faire 10.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-complements-a-10.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-calcul"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Calcul",
+    "preview": "/atelier/pdf/les-complements-a-10.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-doubles",
+    "title": "Les doubles",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Calculer le double d’un nombre.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-doubles.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-calcul"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Calcul",
+    "preview": "/atelier/pdf/les-doubles.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-moities",
+    "title": "Les moitiés",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Partager une quantité en deux parts égales.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-moities.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-calcul"
+    ],
+    "domain": "Calcul",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Calcul",
+    "preview": "/atelier/pdf/les-moities.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-figures-planes",
+    "title": "Les figures planes",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Reconnaître des figures d’après leurs propriétés.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-figures-planes.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-geometrie"
+    ],
+    "domain": "Géométrie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Géométrie",
+    "preview": "/atelier/pdf/les-figures-planes.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-point-ligne-et-segment",
+    "title": "Point, ligne et segment",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Tracer un segment entre deux points.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/point-ligne-et-segment.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-geometrie"
+    ],
+    "domain": "Géométrie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Géométrie",
+    "preview": "/atelier/pdf/point-ligne-et-segment.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-utiliser-la-regle",
+    "title": "Utiliser la règle",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Tracer un trait droit avec précision.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/utiliser-la-regle.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-geometrie"
+    ],
+    "domain": "Géométrie",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Géométrie",
+    "preview": "/atelier/pdf/utiliser-la-regle.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-mesurer-le-temps",
+    "title": "Mesurer le temps",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Relier les unités de durée.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/mesurer-le-temps.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grandeurs-et-mesures"
+    ],
+    "domain": "Grandeurs et mesures",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Grandeurs et mesures",
+    "preview": "/atelier/pdf/mesurer-le-temps.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-payer-en-euros",
+    "title": "Payer en euros",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Additionner des pièces et des billets.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/payer-en-euros.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-grandeurs-et-mesures"
+    ],
+    "domain": "Grandeurs et mesures",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Gaston A5",
+    "collectionTitle": "CE1 · Grandeurs et mesures",
+    "preview": "/atelier/pdf/payer-en-euros.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-ajouter-ou-retirer-10",
+    "title": "Ajouter ou retirer 10",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Modifier une quantité d’une dizaine.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/ajouter-ou-retirer-10.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/ajouter-ou-retirer-10.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-comparer-deux-nombres",
+    "title": "Comparer deux nombres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Utiliser les signes <, > et =.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/comparer-deux-nombres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/comparer-deux-nombres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-construire-des-nombres",
+    "title": "Construire des nombres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Composer un nombre à trois chiffres.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/construire-des-nombres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/construire-des-nombres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-dizaines-et-unites",
+    "title": "Dizaines et unités",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Échanger dix unités contre une dizaine.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/dizaines-et-unites.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/dizaines-et-unites.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-mon-gabarit-de-numeration",
+    "title": "Mon gabarit de numération",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Décomposer puis comparer deux nombres.",
+    "files": [
+      {
+        "type": "exercices",
+        "href": "/atelier/pdf/mon-gabarit-de-numeration.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Exercices A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/mon-gabarit-de-numeration.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-nombres-jusqua-69",
+    "title": "Les nombres jusqu’à 69",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Lire et écrire les dizaines jusqu’à 69.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-nombres-jusqua-69.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/les-nombres-jusqua-69.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-nombres-jusqua-99",
+    "title": "Les nombres jusqu’à 99",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Lire et décomposer les nombres de 70 à 99.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/les-nombres-jusqua-99.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/les-nombres-jusqua-99.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-ranger-les-nombres",
+    "title": "Ranger les nombres",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Ordonner des nombres à deux chiffres.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/ranger-les-nombres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-numeration"
+    ],
+    "domain": "Numération",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Numération",
+    "preview": "/atelier/pdf/ranger-les-nombres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-lire-un-tableau",
+    "title": "Lire un tableau",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Extraire et comparer deux données.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/lire-un-tableau.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-problemes"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Problèmes",
+    "preview": "/atelier/pdf/lire-un-tableau.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-un-probleme-additif",
+    "title": "Un problème additif",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Trouver la quantité après un ajout.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/un-probleme-additif.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-problemes"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Problèmes",
+    "preview": "/atelier/pdf/un-probleme-additif.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-resoudre-un-probleme",
+    "title": "Résoudre un problème",
+    "level": "ce1",
+    "subject": "maths",
+    "objective": "Sélectionner les données utiles et calculer.",
+    "files": [
+      {
+        "type": "lecon",
+        "href": "/atelier/pdf/resoudre-un-probleme.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-problemes"
+    ],
+    "domain": "Problèmes",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Leçon et application A5 PNG PDF Esteban Gaston A5",
+    "collectionTitle": "CE1 · Problèmes",
+    "preview": "/atelier/pdf/resoudre-un-probleme.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-je-me-calme-et-je-repars",
+    "title": "Je me calme et je repars",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Identifier une stratégie pour retrouver le calme.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/je-me-calme-et-je-repars.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF Gaston A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/je-me-calme-et-je-repars.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-mots-qui-font-du-bien",
+    "title": "Les mots qui font du bien",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Adapter une formule de politesse à la situation.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/les-mots-qui-font-du-bien.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/les-mots-qui-font-du-bien.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-ma-table-est-prete",
+    "title": "Ma table est prête",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Organiser le matériel nécessaire.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/ma-table-est-prete.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/ma-table-est-prete.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-mes-activites-calmes",
+    "title": "Mes activités calmes",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Choisir une activité autonome.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/mes-activites-calmes.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/mes-activites-calmes.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-prendre-soin-du-materiel",
+    "title": "Prendre soin du matériel",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Utiliser et ranger le matériel collectif.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/prendre-soin-du-materiel.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/prendre-soin-du-materiel.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-regles-de-la-classe",
+    "title": "Les règles de la classe",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Relier un droit à une règle de vie.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/les-regles-de-la-classe.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/les-regles-de-la-classe.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-respecter-les-autres",
+    "title": "Respecter les autres",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Proposer une réponse respectueuse.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/respecter-les-autres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/respecter-les-autres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-metiers-de-la-semaine",
+    "title": "Les métiers de la semaine",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Répartir des responsabilités au sein de la classe.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/les-metiers-de-la-semaine.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/les-metiers-de-la-semaine.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-equipes-de-la-classe",
+    "title": "Les équipes de la classe",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Organiser la rotation des missions.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/les-equipes-de-la-classe.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/les-equipes-de-la-classe.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-roles-de-latelier",
+    "title": "Les rôles de l’atelier",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Répartir quatre rôles dans un groupe.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/les-roles-de-latelier.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/les-roles-de-latelier.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-choisir-le-volume-de-sa-voix",
+    "title": "Choisir le volume de sa voix",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Adapter le volume de la voix à l’activité.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/choisir-le-volume-de-sa-voix.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/choisir-le-volume-de-sa-voix.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-quand-jai-fini-mon-travail",
+    "title": "Quand j’ai fini mon travail",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Relire son travail avant de passer à autre chose.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/quand-jai-fini-mon-travail.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/quand-jai-fini-mon-travail.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-mon-metier-en-classe",
+    "title": "Mon métier en classe",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Décrire et évaluer une responsabilité.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/mon-metier-en-classe.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/mon-metier-en-classe.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-ma-roue-des-emotions",
+    "title": "Ma roue des émotions",
+    "level": "ce1",
+    "subject": "hg-emc",
+    "objective": "Nommer une émotion et exprimer un besoin.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/ma-roue-des-emotions.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-vie-de-classe"
+    ],
+    "domain": "Vie de classe",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF Esteban A5",
+    "collectionTitle": "CE1 · Vie de classe",
+    "preview": "/atelier/pdf/ma-roue-des-emotions.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-mon-cahier-du-monde",
+    "title": "Mon cahier du monde",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Personnaliser la première page du cahier.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/mon-cahier-du-monde.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-questionner-le-monde"
+    ],
+    "domain": "Questionner le monde",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Questionner le monde",
+    "preview": "/atelier/pdf/mon-cahier-du-monde.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-la-date-et-la-meteo",
+    "title": "La date et la météo",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Distinguer ce que l’on observe de la date.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/la-date-et-la-meteo.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-questionner-le-monde"
+    ],
+    "domain": "Questionner le monde",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Questionner le monde",
+    "preview": "/atelier/pdf/la-date-et-la-meteo.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-le-coin-sciences",
+    "title": "Le coin sciences",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Observer et décrire un objet.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/le-coin-sciences.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-questionner-le-monde"
+    ],
+    "domain": "Questionner le monde",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Questionner le monde",
+    "preview": "/atelier/pdf/le-coin-sciences.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-proteger-la-nature",
+    "title": "Protéger la nature",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Relier un geste à son effet sur le milieu.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/proteger-la-nature.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-questionner-le-monde"
+    ],
+    "domain": "Questionner le monde",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Questionner le monde",
+    "preview": "/atelier/pdf/proteger-la-nature.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-se-reperer-sur-un-plan",
+    "title": "Se repérer sur un plan",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Décrire un trajet à l’aide de repères.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/se-reperer-sur-un-plan.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-questionner-le-monde"
+    ],
+    "domain": "Questionner le monde",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Questionner le monde",
+    "preview": "/atelier/pdf/se-reperer-sur-un-plan.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-avant-maintenant-apres",
+    "title": "Avant, maintenant, après",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Ordonner des événements.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/avant-maintenant-apres.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-questionner-le-monde"
+    ],
+    "domain": "Questionner le monde",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF Esteban A5",
+    "collectionTitle": "CE1 · Questionner le monde",
+    "preview": "/atelier/pdf/avant-maintenant-apres.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-mener-une-experience",
+    "title": "Mener une expérience",
+    "level": "ce1",
+    "subject": "sciences",
+    "objective": "Formuler une hypothèse et observer le résultat.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/mener-une-experience.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-questionner-le-monde"
+    ],
+    "domain": "Questionner le monde",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Questionner le monde",
+    "preview": "/atelier/pdf/mener-une-experience.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-english-with-esteban",
+    "title": "English with Esteban",
+    "level": "ce1",
+    "subject": "langues",
+    "objective": "Saluer et répondre à une question simple.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/english-with-esteban.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-anglais"
+    ],
+    "domain": "Anglais",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Anglais",
+    "preview": "/atelier/pdf/english-with-esteban.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-arts-plastiques-en-sept-seances",
+    "title": "Arts plastiques en sept séances",
+    "level": "ce1",
+    "subject": "arts",
+    "objective": "Construire une progression autour des formes et des couleurs.",
+    "files": [
+      {
+        "type": "fiche",
+        "href": "/atelier/pdf/arts-plastiques-en-sept-seances.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-arts-plastiques"
+    ],
+    "domain": "Arts plastiques",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Progression A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Arts plastiques",
+    "preview": "/atelier/pdf/arts-plastiques-en-sept-seances.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-cooperer-en-eps",
+    "title": "Coopérer en EPS",
+    "level": "ce1",
+    "subject": "eps",
+    "objective": "Organiser une progression de jeux collectifs.",
+    "files": [
+      {
+        "type": "fiche",
+        "href": "/atelier/pdf/cooperer-en-eps.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-eps"
+    ],
+    "domain": "EPS",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Progression A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · EPS",
+    "preview": "/atelier/pdf/cooperer-en-eps.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-les-regles-en-eps",
+    "title": "Les règles en EPS",
+    "level": "ce1",
+    "subject": "eps",
+    "objective": "Comprendre les règles d’un jeu collectif.",
+    "files": [
+      {
+        "type": "atelier",
+        "href": "/atelier/pdf/les-regles-en-eps.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-eps"
+    ],
+    "domain": "EPS",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Atelier A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · EPS",
+    "preview": "/atelier/pdf/les-regles-en-eps.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  },
+  {
+    "id": "fonds-pdf-ecouter-et-chanter-ensemble",
+    "title": "Écouter et chanter ensemble",
+    "level": "ce1",
+    "subject": "arts",
+    "objective": "Organiser une progression musicale en sept séances.",
+    "files": [
+      {
+        "type": "fiche",
+        "href": "/atelier/pdf/ecouter-et-chanter-ensemble.pdf",
+        "pages": 1
+      }
+    ],
+    "collections": [
+      "ce1-education-musicale"
+    ],
+    "domain": "Éducation musicale",
+    "cycle": "Cycle 2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "keywords": "Progression A5 PNG PDF  A5",
+    "collectionTitle": "CE1 · Éducation musicale",
+    "preview": "/atelier/pdf/ecouter-et-chanter-ensemble.jpg",
+    "png": true,
+    "guide": true,
+    "duo": true
+  }
+]

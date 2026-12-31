@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import type { ReactNode } from "react";
+
 import { Icon, type IconName } from "@/components/icons/Icon";
 import { CheckRow } from "@/components/workspace/ui";
 import { MILESTONES_2026_2027 } from "@/content/direction/catalog";
@@ -24,14 +24,7 @@ const ALREADY_ON_COCKPIT = new Set(["/", "/enseigner", "/direction", ...QUICK.ma
 
 const KIND_ICON: Record<string, IconName> = { ressource: "book-open", outil: "grid", page: "calendar" };
 
-/** Accueil : page explicative pour un nouveau venu, cockpit dès que le profil est connu. */
-export function HomeSwitch({ landing }: { landing: ReactNode }) {
-  const profile = useProfile();
-  if (!profile?.role) return <>{landing}</>;
-  return <Cockpit />;
-}
-
-function Cockpit() {
+export function Cockpit() {
   const profile = useProfile();
   const teach = useTeach();
   const direction = useDirection();

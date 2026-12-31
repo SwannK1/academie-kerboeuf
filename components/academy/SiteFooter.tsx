@@ -17,7 +17,7 @@ export function SiteFooter() {
     <footer className="border-t border-ink/10 bg-panel/70 px-4 py-10 sm:px-6 lg:px-8 print:hidden">
       <div className="mx-auto grid max-w-7xl gap-8 lg:grid-cols-[1fr_auto_auto_auto]">
         <div>
-          <Link
+          <Link prefetch={false}
             href="/"
             className="inline-flex items-center gap-3 rounded-md focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"
           >
@@ -47,7 +47,7 @@ export function SiteFooter() {
             </h2>
             <div className="mt-4 grid gap-3">
               {section.links.map((link) => (
-                <Link
+                <Link prefetch={false}
                   key={link.href}
                   href={link.href}
                   className="rounded-sm text-sm font-medium text-muted transition hover:text-foreground focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gold"

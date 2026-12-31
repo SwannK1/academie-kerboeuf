@@ -12,7 +12,7 @@ export default function AtelierPage() {
   return (
     <main id="contenu-principal" className="mx-auto max-w-5xl px-4 pb-20 pt-24 sm:px-8">
       <div className="mb-7 print:hidden">
-        <Link className="inline-flex min-h-11 items-center font-semibold text-gold underline" href="/enseigner/outils">← Outils enseignants</Link>
+        <Link prefetch={false} className="inline-flex min-h-11 items-center font-semibold text-gold underline" href="/enseigner/outils">← Outils enseignants</Link>
         <h1 className="font-serif text-4xl font-semibold sm:text-5xl">Atelier de classe</h1>
         <nav aria-label="Dans l’atelier" className="mt-4 flex flex-wrap gap-2">
           <a className="btn btn-secondary" href="#minuteur">Minuteur</a>

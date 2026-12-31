@@ -6,7 +6,7 @@ import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { Icon } from "@/components/icons/Icon";
 import { FILE_TYPE_LABELS, normalize, searchResources, subjectLabel } from "@/lib/resources/library";
-import { RESOURCE_LEVELS, levelLabel } from "@/lib/workspace/curriculum";
+import { RESOURCE_LEVELS, levelLabel } from "@/lib/workspace/levels";
 import { TEACHER_TOOLS } from "@/content/teacher-tools";
 
 /** Raccourcis vers les écrans de travail, trouvables par mots-clés. */

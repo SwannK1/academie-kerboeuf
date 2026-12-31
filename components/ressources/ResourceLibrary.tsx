@@ -4,7 +4,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ResourcePanel, defaultPrintFile, defaultProjectFile, printPdf } from "@/components/ressources/ResourcePanel";
+import { defaultPrintFile, defaultProjectFile, printPdf } from "./print";
+import dynamic from "next/dynamic";
+const ResourcePanel = dynamic(()=>import("./ResourcePanel").then(m=>m.ResourcePanel));
 import { RESOURCE_DRAG } from "@/lib/workspace/dnd";
 import { useActivity } from "@/lib/workspace/activity";
 import { Icon } from "@/components/icons/Icon";
@@ -22,20 +24,30 @@ import {
   type ResourceFileType,
   type ResourceUnit,
 } from "@/lib/resources/library";
-import { RESOURCE_LEVELS, findNotion, getSubject, isTeachLevel, levelLabel, type ResourceLevel } from "@/lib/workspace/curriculum";
+import { RESOURCE_LEVELS, levelLabel, type ResourceLevel } from "@/lib/workspace/levels";
 import { useProfile } from "@/lib/workspace/profile";
 import { dayLabel, formatShortDate } from "@/lib/workspace/school-year";
-import { sessionTitle, useTeach } from "@/lib/workspace/teach";
+const SessionResources=dynamic(()=>import("./SessionResources").then(m=>m.SessionResources));
 
-const PAGE = 24;
+const PAGE = 12;
 
 const levelsWithResources = RESOURCE_LEVELS.filter((l) => publishedResources.some((u) => u.level === l.id));
 
-export function ResourceLibrary() {
+export function ResourceLibrary(){
+ const params=useSearchParams();
+ const profile=useProfile();
+ const level=params.get("niveau") as ResourceLevel|null;
+ return params.has("notion")||params.has("seance")
+  ? <SessionResources level={level??profile?.level??null} notionId={params.get("notion")} sessionId={params.get("seance")}/>
+  : <LibraryResults/>;
+}
+export function LibraryResults({notion,session}:{
+ notion?: {label:string;domainLabel:string;subject?:string}|null;
+ session?: {date:string;id:string;title:string}|null;
+}) {
   const params = useSearchParams();
   const router = useRouter();
   const profile = useProfile();
-  const teach = useTeach();
   const activity = useActivity();
   const [query, setQuery] = useState(params.get("q") ?? "");
   const [limit, setLimit] = useState(PAGE);
@@ -48,7 +60,6 @@ export function ResourceLibrary() {
   const collection = params.get("collection");
   const favorites = params.get("favoris") === "1";
   const viewing = params.get("voir");
-  const targetSession = params.get("seance");
   const q = params.get("q") ?? "";
 
   // Niveau du profil proposé par défaut, sans l'imposer (« tous » reste un clic).
@@ -76,13 +87,12 @@ export function ResourceLibrary() {
     // eslint-disable-next-line react-hooks/exhaustive-deps -- déclenché par la saisie uniquement
   }, [query]);
 
-  const notionId = params.get("notion");
-  const notion = notionId && level && isTeachLevel(level) ? findNotion(level, notionId) : null;
-  const { results, inferred } = useMemo(() => {
+  const format=params.get("format");
+  const { results:matches, inferred } = useMemo(() => {
     if (notion && level) {
       const units = suggestResources({
         level,
-        resourceSubject: getSubject(notion.subjectId).resourceSubject,
+        resourceSubject: notion.subject,
         domain: notion.domainLabel,
         text: notion.label,
         limit: 12,
@@ -91,6 +101,7 @@ export function ResourceLibrary() {
     }
     return searchResources({ q, level, subject, type, collection });
   }, [notion, q, level, subject, type, collection]);
+  const results=matches.filter(u=>format==="png"?u.png:format==="duo"?u.duo:format==="guide"?u.guide:true);
   const levelName = level ? levelLabel(level) : inferred.level ? levelLabel(inferred.level) : "Tous niveaux";
   const objectsFirst = Boolean(profile?.level);
   const favoriteIds = new Set(activity?.favorites.filter((f) => f.kind === "ressource").map((f) => f.id));
@@ -107,14 +118,13 @@ export function ResourceLibrary() {
   );
   const collections = getVisibleCollections();
   const viewed = viewing ? getResource(viewing) : undefined;
-  const session = targetSession && teach ? teach.sessions.find((s) => s.id === targetSession) : undefined;
 
   return (
     <>
       {session ? (
         <div className="mb-5 flex flex-wrap items-center justify-between gap-3 rounded-xl border border-gold/30 bg-gold/[0.06] px-4 py-3 text-sm">
           <span>
-            Ajout à la séance <strong>{sessionTitle(session)}</strong> · {dayLabel(session.date)} {formatShortDate(session.date)}
+            Ajout à la séance <strong>{session.title}</strong> · {dayLabel(session.date)} {formatShortDate(session.date)}
           </span>
           <Link href="/enseigner/semaine" className="font-semibold text-gold hover:underline">
             Retour à la semaine
@@ -298,22 +308,21 @@ export function ResourceLibrary() {
         </>
       )}
 
-      {!q && !collection && collections.length ? (
-        <section aria-labelledby="collections" className="mt-8">
-          <h2 id="collections" className="text-xs font-semibold uppercase tracking-[0.14em] text-muted">
-            Collections
-          </h2>
-          <div className="mt-2 flex flex-wrap gap-2">
-            {collections.map((c) => (
-              <button key={c.id} type="button" onClick={() => setParam({ collection: c.id, niveau: null, tous: "1" })} className="rounded-xl border border-line bg-panel-soft px-4 py-2.5 text-left transition hover:border-ink/25">
-                <span className="block text-sm font-semibold">{c.title}</span>
-                <span className="text-xs text-muted">{c.count} ressources</span>
-              </button>
-            ))}
-          </div>
-        </section>
-      ) : null}
-
+      <div className="mt-4 flex flex-wrap items-end gap-3">
+        <label className="grid min-w-0 max-w-full gap-1 text-sm font-semibold">Collection
+          <select className="field max-w-full sm:max-w-xs" value={collection??""} onChange={e=>setParam({collection:e.target.value||null,tous:"1",niveau:null})}>
+            <option value="">Toutes les collections</option>
+            {collections.map(c=><option key={c.id} value={c.id}>{c.title} ({c.count})</option>)}
+          </select>
+        </label>
+        <label className="grid min-w-0 max-w-full gap-1 text-sm font-semibold">Format ou complément
+          <select className="field" value={format??""} onChange={e=>setParam({format:e.target.value||null})}>
+            <option value="">Tous les PDF</option><option value="png">Image PNG</option>
+            <option value="duo">Deux fiches sur A4</option><option value="guide">Avec guide séparé</option>
+          </select>
+        </label>
+        <button type="button" className="btn btn-quiet min-h-11" onClick={()=>{setQuery("");router.replace("/ressources?tous=1",{scroll:false})}}>Tout effacer</button>
+      </div>
       {collection ? (
         <div className="mt-6 flex items-center gap-3 text-sm">
           <span className="font-semibold">{collections.find((c) => c.id === collection)?.title}</span>
@@ -330,9 +339,9 @@ export function ResourceLibrary() {
       </p>
 
       <ul className="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {shown.slice(0, limit).map((unit) => (
+        {shown.slice(0, limit).map((unit,index) => (
           <li key={unit.id} className="min-w-0">
-            <ResourceCard unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} />
+            <ResourceCard priority={index===0} unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} />
           </li>
         ))}
       </ul>
@@ -355,19 +364,19 @@ export function ResourceLibrary() {
                 Toutes les ressources {subjectLabel(subject)}
               </button>
             ) : null}
-            <button type="button" className="btn btn-quiet" onClick={() => router.replace("/ressources?tous=1")}>
+            <button type="button" className="btn btn-quiet" onClick={() => {setQuery("");router.replace("/ressources?tous=1")}}>
               Effacer les filtres
             </button>
           </div>
         </div>
       ) : null}
 
-      <ResourcePanel unit={viewed} targetSessionId={session?.id ?? null} onClose={() => setParam({ voir: null })} onNavigate={(id) => setParam({ voir: id })} />
+      {viewed && <ResourcePanel unit={viewed} targetSessionId={session?.id ?? null} onClose={() => setParam({ voir: null })} onNavigate={(id) => setParam({ voir: id })} />}
     </>
   );
 }
 
-function ResourceCard({ unit, favorite, onOpen }: { unit: ResourceUnit; favorite: boolean; onOpen: () => void }) {
+function ResourceCard({ unit, priority, favorite, onOpen }: { priority:boolean;unit: ResourceUnit; favorite: boolean; onOpen: () => void }) {
   const printFile = defaultPrintFile(unit);
   const projectFile = defaultProjectFile(unit);
   return (
@@ -381,7 +390,7 @@ function ResourceCard({ unit, favorite, onOpen }: { unit: ResourceUnit; favorite
       >
         <span className="relative block aspect-[4/3] w-full overflow-hidden border-b border-line bg-white">
           {unit.preview ? (
-            <Image src={unit.preview} alt="" fill sizes="(min-width: 1280px) 22vw, (min-width: 640px) 45vw, 90vw" className="object-cover object-top transition group-hover:scale-[1.02]" />
+            <Image loading={priority?"eager":"lazy"} fetchPriority={priority?"high":"auto"} src={unit.preview} alt="" fill sizes="(min-width: 1280px) 22vw, (min-width: 640px) 45vw, 90vw" className="object-cover object-top transition group-hover:scale-[1.02]" />
           ) : null}
           {favorite ? (
             <span className="absolute right-2 top-2 grid size-7 place-items-center rounded-full bg-background/90 text-gold">

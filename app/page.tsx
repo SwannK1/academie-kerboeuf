@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Icon, type IconName } from "@/components/icons/Icon";
 import { Onboarding } from "@/components/workspace/Onboarding";
-import { HomeSwitch } from "@/components/workspace/HomeCockpit";
+import { HomeSwitch } from "@/components/workspace/HomeSwitch";
 import { getVisibleCollections, publishedResources } from "@/lib/resources/library";
 
 const TODAY_ACTIONS: { href: string; title: string; text: string; icon: IconName }[] = [
@@ -38,10 +38,12 @@ export default function Home() {
           <button className="btn btn-primary px-4">Chercher</button>
         </form>
         <div className="mt-4 flex flex-wrap gap-x-6 text-sm font-semibold text-jade">
-        <Link className="py-3 underline" href="/voyage">Le grand voyage · CE1</Link>
-        <Link className="py-3 underline" href="/atelier-outils">Outils de classe</Link>
-        <Link className="py-3 underline" href="/pochette">Ma pochette</Link>
-        <Link className="py-3 underline" href="/a-propos-academie">À propos</Link></div>
+        <Link prefetch={false} className="py-3 underline" href="/voyage">Le grand voyage · CE1</Link>
+        <Link prefetch={false} className="py-3 underline" href="/ressources?collection=ce1-esteban-et-gaston-la-carte-oubliee">La carte oubliée · CE1</Link>
+        <Link prefetch={false} className="py-3 underline" href="/ressources?collection=felix-hector">Félix et Hector · CM2</Link>
+        <Link prefetch={false} className="py-3 underline" href="/atelier-outils">Outils de classe</Link>
+        <Link prefetch={false} className="py-3 underline" href="/pochette">Ma pochette</Link>
+        <Link prefetch={false} className="py-3 underline" href="/a-propos-academie">À propos</Link></div>
         <section aria-labelledby="aujourdhui" className="mt-10">
           <h2 id="aujourdhui" className="text-xs font-semibold uppercase tracking-[0.16em] text-muted">
             Pour enseigner aujourd&apos;hui
@@ -49,7 +51,7 @@ export default function Home() {
           <ul className="mt-3 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {TODAY_ACTIONS.map((action) => (
               <li key={action.href}>
-                <Link
+                <Link prefetch={false}
                   href={action.href}
                   className="group flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5 transition hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-[0_18px_40px_-28px_rgba(43,36,32,0.6)]"
                 >
@@ -75,9 +77,9 @@ export default function Home() {
               <p className="mt-1 text-sm text-muted">Savoir quoi préparer, anticiper et ne pas oublier. Sources officielles citées.</p>
             </div>
             <div className="flex flex-wrap gap-2">
-              <Link href="/direction" className="btn btn-primary">Tableau de bord</Link>
-              <Link href="/direction/reunions?nouveau=conseil-ecole" className="btn btn-secondary">Conseil d&apos;école</Link>
-              <Link href="/direction/demarches/sortie" className="btn btn-secondary">Organiser une sortie</Link>
+              <Link prefetch={false} href="/direction" className="btn btn-primary">Tableau de bord</Link>
+              <Link prefetch={false} href="/direction/reunions?nouveau=conseil-ecole" className="btn btn-secondary">Conseil d&apos;école</Link>
+              <Link prefetch={false} href="/direction/demarches/sortie" className="btn btn-secondary">Organiser une sortie</Link>
             </div>
           </div>
         </section>
@@ -90,7 +92,7 @@ export default function Home() {
                 <section aria-label={group.title} className="flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5">
                   <h3 className="font-serif text-xl font-semibold">{group.title}</h3>
                   <ul className="mt-3 flex flex-wrap gap-2">
-                    {group.levels.map((level) => {
+                    {group.levels.filter(l=>publishedResources.some(u=>u.level===l)).map((level) => {
                       const label = level.endsWith("e") ? level : level.toUpperCase();
                       return (
                         <li key={level}>
@@ -109,7 +111,7 @@ export default function Home() {
             ))}
             {liaison ? (
               <li>
-                <Link href="/ressources?collection=liaison-cm2-6e" className="flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5 transition hover:border-ink/25">
+                <Link prefetch={false} href="/ressources?collection=liaison-cm2-6e" className="flex h-full flex-col rounded-2xl border border-line bg-panel-soft p-5 transition hover:border-ink/25">
                   <span className="font-serif text-xl font-semibold">Liaison CM2 → 6e</span>
                   <span className="mt-1 text-sm text-muted">La continuité école-collège</span>
                   <span className="mt-4 text-sm font-medium text-gold">{liaison.count} ressources</span>
@@ -121,7 +123,7 @@ export default function Home() {
 
         <p className="mt-10 text-sm text-muted">
           Sans inscription : vos préparations, favoris et récents restent sur cet appareil.{" "}
-          <Link href="/mon-espace" className="underline decoration-ink/25 hover:text-foreground">Mon espace</Link>
+          <Link prefetch={false} href="/mon-espace" className="underline decoration-ink/25 hover:text-foreground">Mon espace</Link>
         </p>
             </>
           }

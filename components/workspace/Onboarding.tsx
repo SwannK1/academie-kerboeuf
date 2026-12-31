@@ -5,7 +5,7 @@ import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { Icon } from "@/components/icons/Icon";
 import { Button, ChipGroup, Skeleton } from "@/components/workspace/ui";
-import { TEACH_LEVELS, levelLabel, type TeachLevel } from "@/lib/workspace/curriculum";
+import { TEACH_LEVELS, levelLabel, type TeachLevel } from "@/lib/workspace/levels";
 import { updateProfile, useProfile, type Role, type SchoolType } from "@/lib/workspace/profile";
 import { useActivity } from "@/lib/workspace/activity";
 

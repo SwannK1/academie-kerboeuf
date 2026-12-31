@@ -1,7 +1,7 @@
 "use client";
 
 import { createLocalStore, isRecord, useLocalStore } from "@/lib/workspace/store";
-import { isTeachLevel, type TeachLevel } from "@/lib/workspace/curriculum";
+import { isTeachLevel, type TeachLevel } from "@/lib/workspace/levels";
 import type { Zone } from "@/lib/workspace/school-year";
 import { recordRecent } from "@/lib/workspace/activity";
 

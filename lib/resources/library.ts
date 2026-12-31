@@ -7,10 +7,11 @@
  * pour le travail éditorial mais ne sortent jamais d'ici.
  */
 
+import atelier from "@/content/atelier.json";
 import voyage from "@/content/voyage.json";
 import studio from "@/content/studio.json";
 import rawIndex from "@/content/resource-index.generated.json";
-import { RESOURCE_LEVELS, type ResourceLevel } from "@/lib/workspace/curriculum";
+import { RESOURCE_LEVELS, type ResourceLevel } from "@/lib/workspace/levels";
 
 export type ResourceFileType =
   | "lecon"
@@ -38,13 +39,17 @@ export type ResourceUnit = {
   preview: string | null;
   collections: string[];
   status: ResourceStatus;
+  png?: boolean;
+  guide?: boolean;
+  duo?: boolean;
+  couleur?: boolean;
   transcript?: string[][];
   keywords?: string;
   collectionTitle?: string;
   validatedAt: string;
 };
 
-const ALL = [...voyage, ...studio, ...rawIndex] as ResourceUnit[];
+const ALL = [...voyage.map(u=>({...u,png:true,guide:true,duo:true})), ...studio, ...atelier, ...rawIndex] as ResourceUnit[];
 
 export const publishedResources: ResourceUnit[] = ALL.filter(
   (unit) => unit.status === "publiee" && unit.files.length > 0,
@@ -106,7 +111,7 @@ export type Collection = {
  */
 export const COLLECTIONS: Collection[] = [
   {id:"voyage",title:"Le grand voyage d’Esteban et Gaston",description:"Trois dictées puis un défi de calcul au port.",match:unit=>unit.collections.includes("voyage")},
-  ...Array.from(new Map((studio as ResourceUnit[]).filter(u=>u.collectionTitle && u.collections.length).map(u=>[u.collections[0],u.collectionTitle!])).entries()).map(([id,title])=>({id,title,description:title,match:(unit:ResourceUnit)=>unit.collections.includes(id)})),
+  ...Array.from(new Map(([...studio,...atelier] as ResourceUnit[]).filter(u=>u.collectionTitle && u.collections.length).map(u=>[u.collections[0],u.collectionTitle!])).entries()).map(([id,title])=>({id,title,description:title,match:(unit:ResourceUnit)=>unit.collections.includes(id)})),
   {
     id: "liaison-cm2-6e",
     title: "Liaison CM2 → 6e",
@@ -196,7 +201,7 @@ const INDEXED: Indexed[] = publishedResources.map((unit) => ({
   unit,
   title: normalize(unit.title),
   haystack: normalize(
-    [unit.title, unit.domain, unit.objective, subjectLabel(unit.subject), unit.level, unit.keywords, unit.collectionTitle, "pdf"].join(" "),
+    [unit.title, unit.domain, unit.objective, subjectLabel(unit.subject), unit.level, unit.keywords, unit.collectionTitle, unit.png?"png":"", unit.duo?"a4 duo":"", "pdf"].join(" "),
   ),
 }));
 

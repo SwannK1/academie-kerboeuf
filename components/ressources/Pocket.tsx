@@ -1,23 +1,12 @@
 "use client";
-import {useState,useSyncExternalStore} from "react";
+import {useState} from "react";
 import Link from "next/link";
 import {publishedResources,FILE_TYPE_LABELS} from "@/lib/resources/library";
+const guides=new Set(publishedResources.filter(u=>u.guide).map(u=>u.files[0].href));
 const catalog=new Map(publishedResources.flatMap(u=>u.files.map(f=>[f.href,u.level.toUpperCase()+" · "+u.title+" · "+FILE_TYPE_LABELS[f.type]] as const)));
-const key="ak.pochette.1";
-function subscribe(fn:()=>void){window.addEventListener("storage",fn);window.addEventListener(key,fn);return ()=>{window.removeEventListener("storage",fn);window.removeEventListener(key,fn)}}
-function read(){try{return localStorage.getItem(key)||"[]"}catch{return "[]"}}
-function useList(){
- const raw=useSyncExternalStore(subscribe,read,()=>"[]");
- try{return Array.from(new Set((JSON.parse(raw) as string[]).filter(f=>catalog.has(f))))}catch{return []}
-}
-function save(files:string[]){try{localStorage.setItem(key,JSON.stringify(files));window.dispatchEvent(new Event(key))}catch{alert("Stockage local indisponible. Autorisez le stockage pour conserver votre sélection.")}}
-export function Pick({href}:{href:string}){
- const files=useList(),on=files.includes(href);
- return <><button className="btn btn-primary px-4 min-h-11" aria-pressed={on} onClick={()=>save(on?files.filter(f=>f!==href):[...files,href])}>{on?"Retirer de la pochette":"Ajouter à ma pochette"}</button>
- <Link className="py-3 underline" href="/pochette">Ma pochette ({files.length})</Link></>
-}
+import {useList,save} from "./Pick";
 export function Pocket(){
- const files=useList(),[msg,status]=useState(""),[busy,setBusy]=useState(false);
+ const files=useList().filter(f=>catalog.has(f)),[msg,status]=useState(""),[busy,setBusy]=useState(false);
  const move=(i:number,j:number)=>{const a=[...files];[a[i],a[j]]=[a[j],a[i]];save(a)};
  async function keep(f:string){
  try{
@@ -45,13 +34,13 @@ export function Pocket(){
  const link=document.createElement("a");link.href=URL.createObjectURL(new Blob([new Uint8Array(await out.save())],{type:"application/pdf"}));link.download="ma-pochette.pdf";link.click();setTimeout(()=>URL.revokeObjectURL(link.href),30000);status("PDF prêt pour l’impression.");
  }catch{status("Assemblage impossible. Utilisez les liens individuels ci-dessous.")}finally{setBusy(false)}
  }
- return <div className="space-y-5"><p>Sélection conservée dans ce navigateur sur cet appareil. Les guides du voyage restent séparés.</p>
+ return <div className="space-y-5"><p>Sélection conservée dans ce navigateur sur cet appareil. Les corrigés liés aux fiches se téléchargent séparément. Si vous ajoutez vous-même un guide, il figurera dans la pochette.</p>
  <Link className="inline-block py-3 underline" href="/ressources">Choisir des ressources</Link> · <a className="underline" href="/cartable/index.html">Ouvrir le cartable hors connexion</a>
  {!files.length?<p>Ouvrez une fiche et choisissez « Ajouter à ma pochette ».</p>:<>
  <ol>{files.map((f,i)=><li className="border-t border-line py-4" key={f}><a href={f} download className="font-semibold underline">{i+1}. {catalog.get(f)} (PDF)</a>
  <div className="flex flex-wrap gap-4">{i>0&&<button className="py-3" onClick={()=>move(i,i-1)}>Monter</button>}{i+1<files.length&&<button className="py-3" onClick={()=>move(i,i+1)}>Descendre</button>}<button className="py-3" onClick={()=>save(files.filter(x=>x!==f))}>Retirer</button>
  {!f.startsWith("/studio/")&&<button className="py-3 underline" onClick={()=>keep(f)}>Enregistrer hors connexion</button>}
- {f.startsWith("/voyage/")&&<a className="py-3 underline" download href={f.replace(".pdf","-guide.pdf")}>Guide enseignant</a>}</div></li>)}</ol>
+ {guides.has(f)&&<a className="py-3 underline" download href={f.replace(".pdf","-guide.pdf")}>Guide enseignant</a>}</div></li>)}</ol>
  <button disabled={busy} className="btn btn-primary px-4 py-3" onClick={combine}>Télécharger la pochette en PDF</button></>}
  <p role="status">{msg}</p></div>
 }

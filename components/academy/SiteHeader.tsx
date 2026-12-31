@@ -5,7 +5,8 @@ import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
 
 import { Icon } from "@/components/icons/Icon";
-import { SearchDialog } from "@/components/workspace/SearchDialog";
+import dynamic from "next/dynamic";
+const SearchDialog = dynamic(() => import("@/components/workspace/SearchDialog").then(m=>m.SearchDialog));
 import {
   headerNavigationItems,
   isGlobalNavItemActive,
@@ -44,7 +45,7 @@ export function SiteHeader() {
         className="mx-auto flex h-16 w-full max-w-7xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8"
         aria-label="Navigation principale"
       >
-        <Link
+        <Link prefetch={false}
           href="/"
           className="flex min-w-0 items-center gap-3 rounded-md"
           onClick={() => setIsOpen(false)}
@@ -62,7 +63,7 @@ export function SiteHeader() {
           {headerNavigationItems.map((item) => {
             const active = isGlobalNavItemActive(pathname, item);
             return (
-              <Link
+              <Link prefetch={false}
                 key={item.href}
                 href={item.href}
                 aria-current={active ? "page" : undefined}
@@ -87,7 +88,7 @@ export function SiteHeader() {
             <span className="sr-only sm:not-sr-only sm:text-sm">Recherche</span>
             <kbd className="hidden rounded border border-line px-1.5 text-[11px] text-muted lg:inline">/</kbd>
           </button>
-          <Link
+          <Link prefetch={false}
             href="/mon-espace"
             aria-current={workspaceActive ? "page" : undefined}
             className={`hidden h-10 items-center gap-2 rounded-md px-3 text-sm font-medium transition md:flex ${
@@ -122,7 +123,7 @@ export function SiteHeader() {
             {mobileNavigationItems.map((item) => {
               const active = isGlobalNavItemActive(pathname, item);
               return (
-                <Link
+                <Link prefetch={false}
                   key={item.href}
                   href={item.href}
                   aria-current={active ? "page" : undefined}
@@ -139,7 +140,7 @@ export function SiteHeader() {
         </div>
       ) : null}
 
-      <SearchDialog open={searchOpen} onClose={() => setSearchOpen(false)} />
+      {searchOpen && <SearchDialog open onClose={() => setSearchOpen(false)} />}
     </header>
   );
 }
