@@ -65,10 +65,10 @@ for corr in [False,True]:
  for j,(a,b) in enumerate(blocks):
   y=[460,327,145][j];line(str(j+1)+'    '+a,y,15,'B');para(b,y-23)
  for x,n,v in zip([28,150,272],['millions','milliers','unités'],['2','450','000']):
-  c.rect(x,357,118,43);line(n,384,12);c.drawCentredString(x+59,364,v)
+  c.rect(x,357,118,43);c.setFont('B',12);c.drawCentredString(x+59,384,n);c.setFont('R',14);c.drawCentredString(x+59,364,v)
  for y,n,r in [(235,'5704002','5 704 002'),(190,'32006040','32 006 040')]:
   line(n,y);c.line(150,y-5,390,y-5)
-  if corr:line(r,y,14,'B')
+  if corr:c.setFont('B',14);c.drawString(155,y,r)
  c.line(28,75,390,75)
  if corr:line('3 008 020',82,14,'B')
  line('L’ACADÉMIE KERBOEUF     /     MATHÉMATIQUES',21,10,'B');c.save()
