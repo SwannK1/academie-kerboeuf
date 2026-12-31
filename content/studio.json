@@ -1,1 +1,25 @@
-[]
+[
+  {
+    "title": "Trois dictées en Afrique · Guide enseignant",
+    "level": "ce1",
+    "objective": "Préparer les dictées d’Esteban et Gaston au Cameroun, au Kenya et en Ouganda avec des aides adaptées.",
+    "domain": "Orthographe",
+    "subject": "francais",
+    "collectionTitle": "Le grand voyage · Guides de dictée",
+    "id": "studio-bc5150fbd1124141",
+    "cycle": "2",
+    "status": "publiee",
+    "validatedAt": "2026-12-31",
+    "preview": null,
+    "collections": [
+      "studio-le-grand-voyage-guides-de-dictee"
+    ],
+    "files": [
+      {
+        "type": "atelier",
+        "pages": 3,
+        "href": "/studio/studio-bc5150fbd1124141-d78be3a072340b09.pdf"
+      }
+    ]
+  }
+]
