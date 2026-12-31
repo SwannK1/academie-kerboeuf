@@ -1,3 +1,4 @@
+import {Suspense} from "react";
 import type { Metadata } from "next";
 import { Archivo, Source_Serif_4 } from "next/font/google";
 import { SiteFooter } from "@/components/academy/SiteFooter";
@@ -68,10 +69,10 @@ export default function RootLayout({
         >
           Aller au contenu principal
         </a>
-        <SiteHeader />
+        <Suspense><SiteHeader /></Suspense>
         {children}
-        <SiteFooter />
-        <Toaster />
+        <Suspense><SiteFooter /></Suspense>
+        <Suspense><Toaster /></Suspense>
       </body>
     </html>
   );

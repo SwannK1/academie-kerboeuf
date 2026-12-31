@@ -1,3 +1,4 @@
+import {Suspense} from "react";
 import {Chapter} from "@/components/academy/Univers";
 import Link from "next/link";
 import { buildPageMetadata } from "@/content/seo";
@@ -22,10 +23,10 @@ export default function AtelierPage() {
         <Link prefetch={false} className="btn btn-secondary" href="/decouvrir/aventures">Les aventures</Link></nav>
       </div>
       <div className="mb-5 grid gap-5 md:grid-cols-2 print:hidden">
-        <Timer />
-        <Fluence />
+        <Suspense><Timer /></Suspense>
+        <Suspense><Fluence /></Suspense>
       </div>
-      <Calcul />
+      <Suspense><Calcul /></Suspense>
     </main>
   );
 }
