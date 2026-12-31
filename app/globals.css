@@ -820,3 +820,16 @@ header a:focus-visible,header button:focus-visible,footer a:focus-visible{outlin
 }
 @media (max-width:410px){.ak-caption h1 br{display:block}.ak-caption h1 em:before{content:""}.ak-caption h1{font-size:2.55rem}.ak-caption .ak-label{font-size:.55rem}.ak-caption input::placeholder{font-size:.8rem}}
 @media print{.ak-cover,.ak-chapter,.ak-route,.ak-leaf{color:#111;background:white;box-shadow:none}.ak-chapter>img,.ak-cover picture,.ak-cover:before,.ak-chapter:before{display:none}.ak-chapter h1,.ak-chapter .text-muted,.ak-caption *{color:#111}}
+/* Cadrage de la couverture, dont le bas de planche porte un repère de maquette. */
+@media(min-width:761px){.ak-cover picture img{height:110%;object-position:55% 40%}}
+@media(max-width:760px){.ak-cover picture{aspect-ratio:2.16;overflow:hidden}.ak-cover picture img{object-position:center top}.ak-caption{margin-top:-1%}
+.ak-chapter{margin:0 0 12px}.ak-chapter+.ak-links{gap:4px 14px;font-size:.88rem}.ak-chapter+.ak-links a{padding:10px 0}
+.ak-links+div{margin-top:12px}.ak-home .ak-tales ul{gap:12px}
+.ak-heading h2{text-wrap:balance}.ak-heading a{gap:3px}
+}
+.ak-home #aujourdhui,.ak-home #niveaux>h2{font:600 1.65rem/1.2 var(--font-serif);text-transform:none;letter-spacing:-.02em;color:var(--ak-pine);margin-bottom:16px}
+.ak-home section[aria-labelledby=diriger]{background:#f5ebd7}
+.ak-home section[aria-labelledby=aujourdhui] a{background:var(--ak-paper)}
+.ak-home #diriger,.ak-home #niveaux h3{color:var(--ak-pine)}
+.ak-leaf .btn-primary,.ak-home .btn-primary,#minuteur .btn-primary,#fluence .btn-primary,#calcul .btn-primary{background:var(--ak-pine);color:var(--ak-paper)}
+.ak-leaf .btn-primary:hover,.ak-home .btn-primary:hover,#minuteur .btn-primary:hover,#fluence .btn-primary:hover,#calcul .btn-primary:hover{background:#245d4f}

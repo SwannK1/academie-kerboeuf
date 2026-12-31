@@ -18,7 +18,7 @@ export function Frontispiece({count}:{count:number}){
     </picture>
     <div className="ak-caption">
       <p className="ak-label"><Icon name="book-open" className="size-5"/> La bibliothèque des professeurs</p>
-      <h1 id="titre-academie">L’Académie<br/><em>Kerboeuf</em></h1>
+      <h1 id="titre-academie" aria-label="L’Académie Kerboeuf">L’Académie<br/><em>Kerboeuf</em></h1>
       <p className="ak-intro">Des histoires à suivre, des fiches à imprimer et des outils pour préparer sa classe.</p>
       <form action="/ressources" role="search">
         <Icon name="search" className="size-5 shrink-0"/>
