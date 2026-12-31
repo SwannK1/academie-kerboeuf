@@ -25,7 +25,8 @@ export function Frontispiece({count}:{count:number}){
         <input name="q" aria-label="Rechercher une ressource" placeholder="Dictée CE1, fractions CM2…"/>
         <button type="submit" aria-label="Chercher"><Icon name="arrow-right" className="size-5"/></button>
       </form>
-      <Link prefetch={false} href="/ressources" className="ak-shelf">Parcourir les {count} ressources <Icon name="arrow-right" className="size-4"/></Link>
+      <div className="ak-entrance"><a href="/decouvrir/plan"><Icon name="compass" className="size-5"/>Explorer l’école</a>
+      <Link prefetch={false} href="/ressources" className="ak-shelf">{count} ressources →</Link></div>
     </div>
   </section>
   <section aria-labelledby="ak-paths" className="ak-tales">

@@ -26,7 +26,7 @@ export default async function Page(props:Props){
  {u.transcript && <p>{u.subject==="francais"?"Après la lecture des mots, cachez le modèle et dictez le texte du guide. En famille, un adulte peut lire la dictée.":ce?"Prévoir un crayon et rappeler le regroupement de dix unités en une dizaine.":"Relire le tableau des classes avant de travailler en autonomie."}</p>}
  <div className="flex flex-wrap items-center gap-4"><a className="btn btn-primary px-4 py-3" download href={pdf}>PDF A5 · {u.files[0].pages} page</a><a href={pdf} target="_blank" rel="noopener" className="py-3 underline">Ouvrir et imprimer</a>
  {u.duo&&<a download href={base+"-duo.pdf"} className="py-3 underline">PDF · 2 fiches sur A4</a>}{u.png&&<a download href={base+".png"} className="py-3 underline">Image PNG</a>}{u.couleur&&<a className="underline py-3" href={base+"-couleur.pdf"} download>Version couleur · PDF</a>}
- <Pick href={pdf}/></div>
+ <Pick href={pdf}/><a className="py-3 underline" href={ce?"/decouvrir/voyage":"/decouvrir/aventures"}>{ce?"Carte du voyage":"Les aventures"}</a></div>
  {u.guide&&<aside className="rounded-xl border border-line p-4"><b>Pour l’enseignant</b><br/><a className="inline-block py-3 underline" href={base+"-guide.pdf"} download>Guide et correction · PDF séparé</a></aside>}
  <details><summary className="cursor-pointer py-3 font-semibold">Lire la fiche en texte</summary>{lines.map(([a,b],i)=><div key={i} className="mb-3"><strong>{a}</strong><p>{b}</p></div>)}</details>
  {next&&<Link prefetch={false} className="block py-3 underline" href={"/fiches/"+next.id}>Étape suivante · {next.title}</Link>}</section>

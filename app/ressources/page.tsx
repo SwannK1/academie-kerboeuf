@@ -23,6 +23,7 @@ export default function RessourcesPage() {
         <p className="mt-2 max-w-2xl text-muted">
           {publishedResources.length} ressources · {files} PDF
           </p></Chapter><p className="ak-links flex flex-wrap gap-x-5 font-semibold text-jade">
+          <a className="py-3 underline" href="/decouvrir/bibliotheque">Rayons illustrés</a>
           <Link prefetch={false} className="py-3 underline" href="/voyage">Le grand voyage</Link>
           <Link prefetch={false} className="py-3 underline" href="/pochette">Ma pochette</Link>
           <Link prefetch={false} className="py-3 underline" href="/atelier-outils">Outils de classe</Link>

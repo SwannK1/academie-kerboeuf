@@ -833,3 +833,12 @@ header a:focus-visible,header button:focus-visible,footer a:focus-visible{outlin
 .ak-home #diriger,.ak-home #niveaux h3{color:var(--ak-pine)}
 .ak-leaf .btn-primary,.ak-home .btn-primary,#minuteur .btn-primary,#fluence .btn-primary,#calcul .btn-primary{background:var(--ak-pine);color:var(--ak-paper)}
 .ak-leaf .btn-primary:hover,.ak-home .btn-primary:hover,#minuteur .btn-primary:hover,#fluence .btn-primary:hover,#calcul .btn-primary:hover{background:#245d4f}
+.ak-entrance{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;margin-top:12px}
+.ak-entrance>a:first-child,.ak-pass{display:inline-flex;align-items:center;gap:9px;min-height:44px;background:#ffe1a3;color:#123e36;border:1px solid #d5b372;padding:9px 14px;font-weight:650;font-size:.95rem;border-radius:12px}
+.ak-entrance>a:first-child:hover,.ak-pass:hover{background:#ffcf74}
+.ak-entrance .ak-shelf{margin:0}.ak-pass{margin:14px 0}
+.ak-entrance>a:focus-visible{outline:3px solid white}
+@media(min-width:761px){.ak-cover picture img{height:110%;object-position:58% center}.ak-caption{padding-block:36px 32px}}
+@media(max-width:480px){.ak-entrance{gap:4px 10px}.ak-entrance>a:first-child{padding:9px;font-size:.85rem}.ak-entrance .ak-shelf{font-size:.82rem}}
+@media(max-width:365px){.ak-mast nav{gap:1px}.ak-mast nav>a:first-child{gap:5px}.ak-mast nav>a:first-child>span:nth-child(2)>span{font-size:10px}}
+@media screen{.ak-home section[aria-labelledby=aujourdhui],.ak-home section[aria-labelledby=diriger],.ak-home section[aria-labelledby=niveaux]{content-visibility:auto;contain-intrinsic-block-size:auto 270px}}

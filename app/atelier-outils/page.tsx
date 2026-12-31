@@ -19,7 +19,7 @@ export default function AtelierPage() {
           <a className="btn btn-secondary" href="#minuteur">Minuteur</a>
           <a className="btn btn-secondary" href="#fluence">Fluence</a>
           <a className="btn btn-secondary" href="#calcul">Calcul mental</a>
-        </nav>
+        <a className="btn btn-secondary" href="/decouvrir/aventures">Les aventures</a></nav>
       </div>
       <div className="mb-5 grid gap-5 md:grid-cols-2 print:hidden">
         <Timer />

@@ -1,0 +1,85 @@
+.voy{--pine:#103e36;--paper:#fffdf6;--honey:#ffdb91;--rule:#ddcba7;max-width:1180px;margin:auto;padding:84px 30px 80px;color:var(--pine)}
+.voy *{min-width:0}
+.voy p{line-height:1.55;text-wrap:pretty}
+.voy small{font-weight:600;letter-spacing:.045em;font-size:.81rem;color:#765021}
+.voy nav,.voy-choices,.voy-filter,.voy-between,.voy-stops{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.voy button,.voy nav a,.voy .voy-cta,.voy input,.voy select,.voy-choices a{min-height:44px;border-radius:12px;display:inline-flex;align-items:center;justify-content:center;line-height:1.25;padding:10px 15px;font-weight:600;text-align:center;border:1px solid var(--rule);background:var(--paper);color:var(--pine);cursor:pointer}
+.voy a:hover{text-decoration:underline}
+.voy button:hover,.voy nav a:hover,.voy-choices a:hover{background:#ffedc8}
+.voy button[aria-pressed=true],.voy nav a[aria-current],.voy .voy-cta{background:var(--pine);border-color:var(--pine);color:white}
+.voy .voy-cta:hover{background:#225547;color:var(--honey)}
+.voy h1,.voy h2,.voy h3{line-height:1.13;font-family:var(--font-serif);font-weight:600;letter-spacing:-.025em}
+.voy h1{font-size:clamp(2rem,4.4vw,3.8rem);margin:7px 0}
+.voy h2{font-size:clamp(1.65rem,3vw,2.2rem);margin:26px 0 15px}
+.voy h3{font-size:1.32rem;margin:6px 0}
+.voy>nav{justify-content:space-between;margin-bottom:16px;gap:6px}
+.voy>nav a{font-size:.92rem;border-color:transparent;background:transparent}
+.voy>header{position:relative;isolation:isolate;border-radius:24px;overflow:hidden;padding:32px 4.5%;color:white;background:var(--pine);margin-bottom:24px}
+.voy>header>div{max-width:57%}
+.voy>header small{color:var(--honey);text-transform:uppercase;letter-spacing:.15em;font-size:.71rem}
+.voy>header>img{position:absolute;inset:0 0 0 auto;width:48%;height:100%;object-fit:cover;object-position:center 42%;z-index:-2}
+.voy>header:before,.voy>header:after{position:absolute;content:"";inset:0;pointer-events:none;z-index:-1;background:linear-gradient(90deg,var(--pine) 52%,transparent 77%)}
+.voy>header:after{inset:8px;background:none;border:1px solid #ffdb9180;border-radius:18px}
+.voy-school{position:relative;aspect-ratio:1100/545;background:linear-gradient(135deg,#d6e5bb,#f7edc4 48%,#c0d8a8);border:4px solid var(--paper);border-radius:24px;box-shadow:0 0 0 1px var(--rule),0 10px 22px -12px #63492855;overflow:hidden}
+.voy-school svg{width:100%;height:100%;position:absolute;inset:0}
+.voy-door{position:absolute;display:flex;flex-direction:column;align-items:center;transform:translate(-50%,-50%);width:23%;text-align:center;filter:drop-shadow(0 6px 4px #57422d38)}
+.voy-door img{object-fit:cover;width:56%;aspect-ratio:1.18;border-radius:60% 60% 8px 8px;border:5px solid var(--paper);outline:2px solid #aa7342}
+.voy-door strong{display:block;color:white;background:var(--pine);font:600 clamp(.9rem,1.65vw,1.25rem)/1.2 var(--font-serif);min-height:44px;padding:10px 17px;border-radius:12px;border:2px solid var(--honey);margin-top:-9px;position:relative}
+.voy-door:hover strong{background:#883e21}
+.door0{left:16%;top:24%}.door1{left:50%;top:21%}.door2{left:84%;top:24%}.door3{left:25%;top:76%}.door4{left:75%;top:76%}
+.voy-between{justify-content:space-between;margin:22px 0}
+.voy-between a:not(.voy-cta),.voy-link,.voy-books a,.voy p a,.voy small a{text-decoration:underline;font-weight:600}
+.voy-link{display:block;padding:12px 0;min-height:44px;margin-top:8px}
+.voy-privacy{padding-top:18px;border-top:1px solid var(--rule);font-size:.88rem;margin-top:28px;color:#625341}
+.voy-shelves,.voy-medals,.voy-gallery,.voy-books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:18px 0}
+.voy-shelves button{display:block;padding:0 0 12px;overflow:hidden;border-bottom:6px solid #a87b4c}
+.voy-shelves button img,.voy-gallery img,.voy-world article img,.voy-mission img{width:100%;aspect-ratio:2.5;object-fit:cover;object-position:center 40%;margin-bottom:11px}
+.voy-shelves span{display:block;padding:0 6px}
+.voy-shelves small{color:inherit}
+.voy-filter input{cursor:text;flex:1;text-align:left;font-weight:400}
+.voy-gallery,.voy-books{grid-template-columns:repeat(3,minmax(0,1fr))}
+.voy-books article,.voy-gallery article,.voy-world article,.voy-mission,.voy-list section,.voy-medals a{border:1px solid var(--rule);border-radius:18px;background:var(--paper);padding:20px;box-shadow:0 6px 20px -8px #5539141f;overflow-wrap:anywhere}
+.voy-books article,.voy-gallery article,.voy-gallery article>div{display:flex;flex-direction:column}
+.voy-books p,.voy-gallery article p{margin-bottom:14px}
+.voy-choices{margin-top:auto;gap:6px}
+.voy-choices button,.voy-choices a{padding:7px 10px;font-size:.85rem}
+.voy-gallery article{overflow:hidden;padding:0}
+.voy-gallery img{aspect-ratio:1.67;margin:0}
+.voy-gallery article>div{padding:21px;flex:1}
+.voy-gallery h2,.voy-world article h2,.voy-mission h2{margin-top:5px}
+.voy-gallery .voy-cta{margin-top:auto}
+.voy-world,.voy-quest{display:grid;grid-template-columns:1.1fr 1fr;gap:23px;align-items:start}
+.voy-world .voy-between{margin:0 0 10px}
+.voy-sea{background:#87b9bd;border-radius:22px;display:block;width:100%;margin-bottom:8px;box-shadow:inset 0 0 15px #47828f66}
+.voy-stops{margin-top:16px;gap:7px}
+.voy-world article,.voy-mission,#insignes{scroll-margin-top:85px}
+.voy-world article img,.voy-mission img{border-radius:12px;aspect-ratio:2.65}
+.voy-test p{font-size:1.12rem}
+.voy-options{display:grid;gap:8px;margin:16px 0}
+.voy-options button{justify-content:flex-start;text-align:left}
+.voy-options button:disabled{cursor:default}
+.voy-test [role=status]:not(:empty){padding:12px 15px;border-radius:12px;background:#f7ecd5;color:#623914;margin:14px 0}
+.voy-quest{grid-template-columns:1fr 1.65fr}
+.voy-list{display:grid;gap:12px}
+.voy-list section{padding:14px 16px}
+.voy-list button{display:flex;width:100%;margin-top:6px;justify-content:flex-start;text-align:left;border-color:transparent;background:#f8f2e7}
+.voy-medals a{text-align:center;display:grid;justify-items:center;gap:7px}
+.voy-medals img{width:87px;height:87px;object-fit:cover;border-radius:50%;border:5px solid var(--paper);outline:2px dashed #9b7234}
+.voy-medals .won{background:#fff0c1;border-color:#ad7532}
+.voy-medals .won img{outline:4px double #855410}
+.voy-medals strong{margin-top:8px;font:600 1.2rem var(--font-serif)}
+@media(max-width:940px){
+ .voy>nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.voy-shelves,.voy-books,.voy-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.voy-world,.voy-quest{grid-template-columns:1fr 1fr}.voy-medals{grid-template-columns:1fr 1fr}
+}
+@media(max-width:720px){
+ .voy{padding:76px 15px 40px}.voy>nav a{padding:5px;font-size:.82rem}.voy>nav{gap:2px}
+ .voy>header{padding:20px;margin-bottom:15px}.voy>header>div{max-width:70%}.voy>header small{font-size:.57rem;letter-spacing:.03em}.voy>header p{font-size:.89rem}.voy>header h1{font-size:clamp(1.47rem,5.9vw,2.25rem)}
+ .voy>header:before{background:linear-gradient(90deg,var(--pine) 57%,#103e36cd 65%,transparent 90%)}
+ .voy-school{aspect-ratio:.86}.voy-door{width:45%}.voy-door img{width:68%}.voy-door strong{padding:10px 8px;font-size:.95rem}
+ .door0{left:25%;top:19%}.door1{left:50%;top:50%}.door2{left:75%;top:19%}.door3{left:25%;top:81%}.door4{left:75%;top:81%}
+ .voy-gallery,.voy-books,.voy-world,.voy-quest{grid-template-columns:1fr}.voy-shelves,.voy-medals{gap:9px}
+ .voy-shelves img{aspect-ratio:1.9!important}.voy-shelves button{font-size:.88rem}.voy-filter input{flex:1 0 100%}
+ .voy-filter select,.voy-filter button{padding:8px;font-size:.9rem}.voy-quest .voy-mission{grid-row:1}
+ .voy-medals a{padding:14px 7px}.voy-list button{min-height:46px}.voy-world article,.voy-mission{padding:15px}
+}
+@media print{body:has(.voy) :is(.ak-mast,footer,.voy>nav,.voy-between,.voy-privacy,.voy-choices){display:none!important}.voy{padding:0}.voy>header{background:white;color:black;padding:5px}.voy>header small{color:black}.voy>header img,.voy>header:before{display:none}.voy-medals{grid-template-columns:repeat(4,1fr)}.voy article,.voy-medals{break-inside:avoid}.voy-books{grid-template-columns:1fr 1fr}}

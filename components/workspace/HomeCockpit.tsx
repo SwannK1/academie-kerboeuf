@@ -67,7 +67,7 @@ export function Cockpit() {
         <p className="mt-1 text-muted">
           {profile.level ? `${levelLabel(profile.level)} · ` : ""}Période {period.id}
         </p>
-      </Chapter></header>
+      </Chapter><a href="/decouvrir/plan" className="ak-pass">Explorer l’école →</a></header>
 
       {isTeacher(profile) ? (
         <section aria-labelledby="journee" className="rounded-2xl border border-line bg-panel-soft p-5 sm:p-6">

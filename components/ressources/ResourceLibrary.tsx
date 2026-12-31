@@ -94,10 +94,12 @@ export function LibraryResults({params,notion,session}:{
     }
     // Une prévisualisation ne change pas les résultats déjà affichés avec « Voir plus ».
     if (Object.keys(patch).some((key) => key !== "voir")) setLimit(PAGE);
-    router.replace(`/ressources?${next.toString()}`, { scroll: false });
+    // These are local display filters. Next synchronises useSearchParams with native history.
+    window.history.replaceState(null, "", `/ressources?${next.toString()}`);
   }
 
   useEffect(() => {
+    if (query === q) return;
     const handle = setTimeout(() => {
       if (query !== q) setParam({ q: query || null, voir: null });
     }, 250);
