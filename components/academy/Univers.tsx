@@ -13,8 +13,8 @@ export function Frontispiece({count}:{count:number}){
  return <>
   <section className="ak-cover" aria-labelledby="titre-academie">
     <picture>
-      <source media="(max-width:760px)" srcSet="/univers/classe-mobile.webp"/>
-      <Image unoptimized fetchPriority="high" loading="eager" src="/univers/classe.webp" alt="Les cinq compagnons de l’Académie réunis autour d’un livre dans leur classe." width={1500} height={750}/>
+      <source media="(max-width:760px)" srcSet="/images/academie-kerboeuf/recits/classe-mobile.webp"/>
+      <Image unoptimized fetchPriority="high" loading="eager" src="/images/academie-kerboeuf/recits/classe.webp" alt="Les cinq compagnons de l’Académie réunis autour d’un livre dans leur classe." width={1500} height={750}/>
     </picture>
     <div className="ak-caption">
       <p className="ak-label"><Icon name="book-open" className="size-5"/> La bibliothèque des professeurs</p>
@@ -25,14 +25,14 @@ export function Frontispiece({count}:{count:number}){
         <input name="q" aria-label="Rechercher une ressource" placeholder="Dictée CE1, fractions CM2…"/>
         <button type="submit" aria-label="Chercher"><Icon name="arrow-right" className="size-5"/></button>
       </form>
-      <Link prefetch={false} href="/ressources" className="ak-shelf">Parcourir les {count} ressources <span aria-hidden="true">→</span></Link>
+      <Link prefetch={false} href="/ressources" className="ak-shelf">Parcourir les {count} ressources <Icon name="arrow-right" className="size-4"/></Link>
     </div>
   </section>
   <section aria-labelledby="ak-paths" className="ak-tales">
-    <div className="ak-heading"><h2 id="ak-paths">À découvrir en classe</h2><i aria-hidden="true"/><Link prefetch={false} href="/pochette">Ma pochette <span aria-hidden="true">↗</span></Link></div>
+    <div className="ak-heading"><h2 id="ak-paths">À découvrir en classe</h2><i aria-hidden="true"/><Link prefetch={false} href="/pochette">Ma pochette <Icon name="arrow-right" className="size-4"/></Link></div>
     <ul>{paths.map(([img,title,desc,href],i)=><li key={img}>
       <Link href={href} prefetch={false}>
-        <span className="ak-photo"><Image src={"/univers/"+img+".webp"} alt="" width={560} height={360} unoptimized loading="lazy" fetchPriority="low"/><span aria-hidden="true">0{i+1}</span></span>
+        <span className="ak-photo"><Image src={"/images/academie-kerboeuf/recits/"+img+".webp"} alt="" width={560} height={360} unoptimized loading="lazy" fetchPriority="low"/><span aria-hidden="true">0{i+1}</span></span>
         <span className="ak-card-text"><strong>{title}</strong><small>{desc}</small></span>
       </Link>
     </li>)}</ul>
@@ -42,7 +42,7 @@ export function Frontispiece({count}:{count:number}){
 
 export function Chapter({art,label,children}:{art:string;label:string;children:React.ReactNode}){
  return <div className="ak-chapter">
-  <Image src={"/univers/"+art+".webp"} alt="" width={580} height={386} unoptimized loading="eager"/>
+  <Image src={"/images/academie-kerboeuf/recits/"+art+".webp"} alt="" width={580} height={386} unoptimized loading="eager"/>
   <div><p className="ak-label">{label}</p>{children}</div>
  </div>;
 }
