@@ -43,7 +43,8 @@ export function Frontispiece({count}:{count:number}){
 
 export function Chapter({art,label,children}:{art:string;label:string;children:React.ReactNode}){
  return <div className="ak-chapter">
-  <Image src={"/images/academie-kerboeuf/recits/mini-"+art+".webp"} alt="" width={580} height={386} unoptimized loading="eager"/>
+  {/* eslint-disable-next-line @next/next/no-img-element -- WebP déjà dimensionné */}
+  <img src={"/images/academie-kerboeuf/recits/mini-"+art+".webp"} alt="" width={580} height={386} loading="eager" fetchPriority="high" decoding="async"/>
   <div><p className="ak-label">{label}</p>{children}</div>
  </div>;
 }

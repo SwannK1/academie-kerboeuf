@@ -373,9 +373,9 @@ export function LibraryResults({params,notion,session}:{
       </p>
 
       <ul className="mt-3 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
-        {shown.slice(0, limit).map((unit,index) => (
+        {shown.slice(0, limit).map((unit) => (
           <li key={unit.id} className="min-w-0 library-card">
-            <ResourceCard priority={index===0} unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} />
+            <ResourceCard unit={unit} favorite={favoriteIds.has(unit.id)} onOpen={() => setParam({ voir: unit.id })} />
           </li>
         ))}
       </ul>
@@ -410,7 +410,7 @@ export function LibraryResults({params,notion,session}:{
   );
 }
 
-function ResourceCard({ unit, priority, favorite, onOpen }: { priority:boolean;unit: ResourceUnit; favorite: boolean; onOpen: () => void }) {
+function ResourceCard({ unit, favorite, onOpen }: { unit: ResourceUnit; favorite: boolean; onOpen: () => void }) {
   const printFile = defaultPrintFile(unit);
   const projectFile = defaultProjectFile(unit);
   return (
@@ -424,7 +424,7 @@ function ResourceCard({ unit, priority, favorite, onOpen }: { priority:boolean;u
       >
         <span className="relative block aspect-[4/3] w-full overflow-hidden border-b border-line bg-white">
           {unit.preview ? (
-            <Image loading={priority?"eager":"lazy"} fetchPriority={priority?"high":"auto"} src={unit.preview} alt="" fill sizes="(min-width: 1280px) 22vw, (min-width: 640px) 45vw, 90vw" className="object-cover object-top transition group-hover:scale-[1.02]" />
+            <Image loading="lazy" src={unit.preview} alt="" fill sizes="(min-width: 1280px) 22vw, (min-width: 640px) 45vw, 90vw" className="object-cover object-top transition group-hover:scale-[1.02]" />
           ) : null}
           {favorite ? (
             <span className="absolute right-2 top-2 grid size-7 place-items-center rounded-full bg-background/90 text-gold">

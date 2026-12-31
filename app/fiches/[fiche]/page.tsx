@@ -1,4 +1,4 @@
-import Image from "next/image";
+/* eslint-disable @next/next/no-img-element -- Aperçus déjà dimensionnés, sans traitement client */
 import Link from "next/link";
 import {notFound} from "next/navigation";
 import {publishedResources,subjectLabel} from "@/lib/resources/library";
@@ -19,7 +19,7 @@ export default async function Page(props:Props){
  <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify({"@context":"https://schema.org","@type":"LearningResource",name:u.title,description:u.objective,inLanguage:"fr",educationalLevel:u.level.toUpperCase(),url:getAbsoluteUrl("/fiches/"+u.id)})}}/>
  <Link prefetch={false} href={back} className="underline">{ce?"Le grand voyage":u.collectionTitle??"Ressources "+u.level.toUpperCase()}</Link>
  <div className="ak-leaf mt-5 grid gap-7 md:grid-cols-2"><section className="space-y-5">
- <div className="ak-keeper print:hidden"><Image unoptimized src={"/images/academie-kerboeuf/recits/mini-"+(ce?"esteban":u.level==="cm2"?"amis":u.subject==="maths"?"formes":u.subject==="arts"?"arts":"zoe")+".webp"} width={110} height={110} alt=""/><span>{ce?"Carnet de voyage":u.collectionTitle??"Les fiches de l’Académie"}</span></div>
+ <div className="ak-keeper print:hidden"><img decoding="async" fetchPriority="low" src={"/images/academie-kerboeuf/recits/mini-"+(ce?"esteban":u.level==="cm2"?"amis":u.subject==="maths"?"formes":u.subject==="arts"?"arts":"zoe")+".webp"} width={110} height={110} alt=""/><span>{ce?"Carnet de voyage":u.collectionTitle??"Les fiches de l’Académie"}</span></div>
  <p className="font-semibold text-jade">{u.level.toUpperCase()} conseillé · {subjectLabel(u.subject)} · {u.domain}{u.transcript?" · Environ 15 min":""}</p>
  {u.files[0].type==="fiche"&&u.keywords?.includes("Progression")&&<strong>Pour l’enseignant</strong>}
  <h1 className="font-serif text-4xl">{u.title}</h1><p>{u.objective}</p>
@@ -30,4 +30,4 @@ export default async function Page(props:Props){
  {u.guide&&<aside className="rounded-xl border border-line p-4"><b>Pour l’enseignant</b><br/><a className="inline-block py-3 underline" href={base+"-guide.pdf"} download>Guide et correction · PDF séparé</a></aside>}
  <details><summary className="cursor-pointer py-3 font-semibold">Lire la fiche en texte</summary>{lines.map(([a,b],i)=><div key={i} className="mb-3"><strong>{a}</strong><p>{b}</p></div>)}</details>
  {next&&<Link prefetch={false} className="block py-3 underline" href={"/fiches/"+next.id}>Étape suivante · {next.title}</Link>}</section>
- <a href={u.png?base+".png":pdf}><Image loading="eager" fetchPriority="high" unoptimized src={base+".jpg"} width={670} height={950} alt={"Agrandir la fiche "+u.title+". Texte accessible dans la rubrique Lire la fiche."} className="w-full rounded-xl border border-line shadow-md"/></a></div></main>}
+ <a href={u.png?base+".png":pdf}><img loading="eager" fetchPriority="high" decoding="async" src={base+".jpg"} width={670} height={950} alt={"Agrandir la fiche "+u.title+". Texte accessible dans la rubrique Lire la fiche."} className="w-full rounded-xl border border-line shadow-md"/></a></div></main>}

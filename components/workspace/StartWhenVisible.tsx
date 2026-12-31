@@ -1,28 +1,24 @@
 "use client";
-import {useEffect,useRef,useState} from "react";
+
+import { useState } from "react";
 import dynamic from "next/dynamic";
 
-const Start = dynamic(()=>import("./Onboarding").then(m=>m.Onboarding));
+const HomeSwitch = dynamic(() => import("./HomeSwitch").then((m) => m.HomeSwitch), {
+  loading: () => <p role="status">Ouverture du tableau de bord…</p>,
+});
 
-/** Keep the optional profile editor off the initial rendering path. */
-export function StartWhenVisible(){
- const section=useRef<HTMLDivElement>(null);
- const [active,setActive]=useState(false);
- useEffect(()=>{
-   const el=section.current;
-   if(!el)return;
-   if(!("IntersectionObserver" in window)){
-     const timer=setTimeout(()=>setActive(true),0);
-     return ()=>clearTimeout(timer);
-   }
-   const observer=new IntersectionObserver(entries=>{
-     if(entries.some(entry=>entry.isIntersecting)){
-       observer.disconnect();
-       setActive(true);
-     }
-   },{rootMargin:"240px"});
-   observer.observe(el);
-   return ()=>observer.disconnect();
- },[]);
- return <div ref={section} className="min-h-48">{active?<Start/>:<button type="button" className="btn btn-secondary" onClick={()=>setActive(true)}>Configurer mon espace</button>}</div>;
+/** Un panneau déjà déplié avant le démarrage de React doit aussi fonctionner.
+ * Garder le formulaire monté ensuite permet de le replier sans perdre la saisie.
+ */
+export function StartWhenVisible() {
+  const [started, setStarted] = useState(false);
+  return (
+    <details
+      ref={(el) => { if (el?.open) setStarted(true); }}
+      onToggle={(event) => { if (event.currentTarget.open) setStarted(true); }}
+    >
+      <summary>Mon tableau de bord</summary>
+      {started && <HomeSwitch />}
+    </details>
+  );
 }

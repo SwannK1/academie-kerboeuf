@@ -1,12 +1,17 @@
 "use client";
+
 import dynamic from "next/dynamic";
-import type {ReactNode} from "react";
-import {useProfile} from "@/lib/workspace/profile";
-const Cockpit=dynamic(()=>import("./HomeCockpit").then(m=>m.Cockpit));
-/** Accueil : page explicative pour un nouveau venu, cockpit dès que le profil est connu. */
-export function HomeSwitch({ landing }: { landing: ReactNode }) {
-  const profile = useProfile();
-  if (!profile?.role) return <>{landing}</>;
-  return <Cockpit />;
+import { useProfile } from "@/lib/workspace/profile";
+
+function Opening() {
+  return <p role="status">Ouverture du tableau de bord…</p>;
 }
 
+const Cockpit = dynamic(() => import("./HomeCockpit").then((m) => m.Cockpit), { loading: Opening });
+const Onboarding = dynamic(() => import("./Onboarding").then((m) => m.Onboarding), { loading: Opening });
+
+export function HomeSwitch() {
+  const profile = useProfile();
+  if (!profile) return <Opening />;
+  return profile.role ? <Cockpit /> : <Onboarding />;
+}
